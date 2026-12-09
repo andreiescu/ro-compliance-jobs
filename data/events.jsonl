@@ -450,3 +450,7 @@
 {"ts": "2026-12-08T07:41:59+00:00", "job_id": "f7c646bc7266", "type": "NEW", "diff": {}, "notified": true, "silent": false}
 {"ts": "2026-12-08T07:41:59+00:00", "job_id": "a84c0a2630cc", "type": "REACTIVATED", "diff": {"via": "ats"}, "notified": true, "silent": false}
 {"ts": "2026-12-08T07:41:59+00:00", "job_id": "6abf1eb3371a", "type": "NEW", "diff": {}, "notified": true, "silent": false}
+{"ts": "2026-12-09T05:45:32+00:00", "job_id": "ecd6bcefc8ed", "type": "NEW", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-09T05:45:32+00:00", "job_id": "934788f98902", "type": "REACTIVATED", "diff": {"via": "workday"}, "notified": false, "silent": false}
+{"ts": "2026-12-09T05:45:32+00:00", "job_id": "07407f08c9e9", "type": "NEW", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-09T05:45:32+00:00", "job_id": "d8f26790201c", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
