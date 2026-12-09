@@ -454,3 +454,12 @@
 {"ts": "2026-12-09T05:45:32+00:00", "job_id": "934788f98902", "type": "REACTIVATED", "diff": {"via": "workday"}, "notified": false, "silent": false}
 {"ts": "2026-12-09T05:45:32+00:00", "job_id": "07407f08c9e9", "type": "NEW", "diff": {}, "notified": false, "silent": false}
 {"ts": "2026-12-09T05:45:32+00:00", "job_id": "d8f26790201c", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-09T20:58:38+00:00", "job_id": "a48dda8ecae8", "type": "NEW", "diff": {}, "notified": true, "silent": false}
+{"ts": "2026-12-09T20:58:38+00:00", "job_id": "be96edc192d3", "type": "NEW", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-09T20:58:38+00:00", "job_id": "37072b9da9f3", "type": "NEW", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-09T20:58:38+00:00", "job_id": "4c09e5203bd1", "type": "NEW", "diff": {}, "notified": true, "silent": false}
+{"ts": "2026-12-09T20:58:38+00:00", "job_id": "8942369cced4", "type": "NEW", "diff": {}, "notified": true, "silent": false}
+{"ts": "2026-12-09T20:58:38+00:00", "job_id": "dc6ddd05cb08", "type": "NEW", "diff": {}, "notified": true, "silent": false}
+{"ts": "2026-12-09T20:58:38+00:00", "job_id": "61bb0bafa3d4", "type": "NEW", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-09T20:58:38+00:00", "job_id": "57f0d5a8a0ac", "type": "NEW", "diff": {}, "notified": true, "silent": false}
+{"ts": "2026-12-09T20:58:38+00:00", "job_id": "bb981c96d167", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}

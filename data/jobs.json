@@ -1186,12 +1186,12 @@
    "id": "18e63ef5fd16",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-11-19T21:35:58+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4482800025": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-22T19:40:24+00:00",
-     "last_seen": "2026-11-19T21:35:58+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4482800025",
      "source": "linkedin",
@@ -1200,7 +1200,7 @@
     }
    },
    "location": "Bucharest, Romania",
-   "posted": "2026-11-13",
+   "posted": "2026-12-05",
    "primary": "linkedin:4482800025",
    "remote": false,
    "remote_ro": false,
@@ -1258,12 +1258,12 @@
    "id": "19bac6559e9d",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-11-19T21:35:58+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4473859624": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-22T19:40:24+00:00",
-     "last_seen": "2026-11-19T21:35:58+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4473859624",
      "source": "linkedin",
@@ -1272,7 +1272,7 @@
     }
    },
    "location": "Bucharest, Bucharest, Romania",
-   "posted": "2026-11-15",
+   "posted": "2026-12-07",
    "primary": "linkedin:4473859624",
    "remote": false,
    "remote_ro": false,
@@ -1401,6 +1401,7 @@
    "listings": {
     "linkedin:4494344225": {
      "first_seen": "2026-11-25T12:57:46+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4494344225",
@@ -1465,12 +1466,12 @@
    "id": "1c970a78ff0c",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-11-19T03:28:16+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4455798557": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-26T15:17:19+00:00",
-     "last_seen": "2026-11-19T03:28:16+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4455798557",
      "source": "linkedin",
@@ -1480,7 +1481,7 @@
     "linkedin:4487535037": {
      "first_seen": "2026-11-04T22:41:09+00:00",
      "last_checked": "2026-11-22T19:40:24+00:00",
-     "last_seen": "2026-11-11T21:59:04+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4487535037",
      "source": "linkedin",
@@ -1489,7 +1490,7 @@
     }
    },
    "location": "Iaşi, Iaşi, Romania",
-   "posted": "2026-11-12",
+   "posted": "2026-12-09",
    "primary": "linkedin:4455798557",
    "remote": false,
    "remote_ro": false,
@@ -1515,6 +1516,7 @@
    "listings": {
     "linkedin:4493615632": {
      "first_seen": "2026-11-23T21:26:01+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4493615632",
@@ -1546,12 +1548,12 @@
    "id": "1eb1c0f29f46",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-11-19T21:35:58+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4453429805": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-22T19:40:24+00:00",
-     "last_seen": "2026-11-19T21:35:58+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4453429805",
      "source": "linkedin",
@@ -1560,7 +1562,7 @@
     }
    },
    "location": "Bucharest, Bucharest, Romania",
-   "posted": "2026-11-13",
+   "posted": "2026-12-05",
    "primary": "linkedin:4453429805",
    "remote": false,
    "remote_ro": false,
@@ -1583,7 +1585,7 @@
    "listings": {
     "ai_sweep:92f57143e0b9": {
      "first_seen": "2026-11-08T12:04:27+00:00",
-     "last_checked": "2026-12-08T07:41:59+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-08T12:04:27+00:00",
      "misses": 0,
      "native_id": "92f57143e0b9",
@@ -2001,7 +2003,7 @@
    "id": "23a8437f5cb1",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4474327785": {
      "first_seen": "2026-10-29T15:23:53+00:00",
@@ -2015,6 +2017,7 @@
     },
     "linkedin:4494124604": {
      "first_seen": "2026-11-25T12:57:46+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4494124604",
@@ -2022,9 +2025,18 @@
      "status": "open",
      "url": "https://ro.linkedin.com/jobs/view/compliance-level-2-controller-at-societe-generale-global-solution-centre-romania-4494124604"
     },
+    "linkedin:4498568215": {
+     "first_seen": "2026-12-09T20:58:38+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
+     "misses": 0,
+     "native_id": "4498568215",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/compliance-level-2-controller-at-societe-generale-4498568215"
+    },
     "sg:26000HW1": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "26000HW1",
      "source": "sg",
@@ -2235,11 +2247,11 @@
    "id": "2b2225db08f7",
    "is_core": false,
    "last_changed": "2026-11-03T15:08:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:greenhouse:okx:8176146003": {
      "first_seen": "2026-11-03T15:08:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "greenhouse:okx:8176146003",
      "source": "ats",
@@ -2381,11 +2393,11 @@
    "id": "2e0a9a1a4c46",
    "is_core": true,
    "last_changed": "2026-11-02T23:32:03+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:greenhouse:okx:8014747003": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "greenhouse:okx:8014747003",
      "source": "ats",
@@ -2456,6 +2468,7 @@
    "listings": {
     "linkedin:4494032207": {
      "first_seen": "2026-11-23T21:26:01+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4494032207",
@@ -2860,6 +2873,7 @@
    "listings": {
     "linkedin:4495297816": {
      "first_seen": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4495297816",
@@ -2876,6 +2890,41 @@
    "status": "active",
    "title": "Junior Fraud Analyst"
   },
+  "37072b9da9f3": {
+   "category": "AML / KYC / FinCrime",
+   "city": "Cluj-Napoca",
+   "company": "Smith",
+   "content_hash": "1afb069ab1cb48b7",
+   "description": "Join one of the world's most dynamic and fast-moving industries. Smith & Associates supports global electronics supply chains by enabling secure, compliant, and financially sound business relationships. As a Credit & KYC Compliance Analyst, you will play a critical role in assessing customer and supplier risk, supporting commercial growth, and protecting the business through robust due diligence and credit analysis.\n\nKey Responsibilities\n• Perform KYC, customer due diligence, and credit reviews for new and existing customers, suppliers, and business partners.\n• Verify legal entities, ownership structures, beneficial owners, and authorized signatories.\n• Conduct sanctions, PEP, watchlist, and adverse media screening and escalate identified risks.\n• Assess creditworthiness using financial statements, payment history, credit reports, and commercial risk indicators.\n• Maintain accurate, audit-ready records and prepare concise risk assessments for internal stakeholders.\n• Partner closely with Sales, Finance, Legal, Operations, and Compliance teams to support onboarding and business growth.\n\nQualifications\n• Bachelor's degree in Finance, Accounting, Business, Economics, Compliance, Risk Management, or a related field.\n• 3+ years of experience in commercial credit, KYC/AML, compliance, onboarding, financial analysis, or corporate due diligence.\n• Experience reviewing corporate documentation and ownership structures.\n• Working knowledge of KYC/CDD, sanctions screening, beneficial ownership analysis, and risk-based escalation.\n• Strong analytical, research, and written communication skills.\n• Able to balance commercial urgency with strong compliance standards.\n• Experience identifying potential financial, regulatory, and reputational risks before they impact the business.\n\nWhy Join Smith & Associates?\nWork in the global semiconductor industry at the center of technology innovation.\nCollaborate with international teams and commercial stakeholders.\nInfluence both risk management and business growth through your expertise.\nDevelop broad exposure to credit, compliance, finance, and supply chain operations.\nWe are an Equal Opportunity/Affirmative Action Employer.",
+   "extra": {
+    "employment_type": "Full-time",
+    "seniority": "Mid-Senior level"
+   },
+   "fingerprint": "smith|credit and kyc analyst|cluj-napoca",
+   "first_seen": "2026-12-09T20:58:38+00:00",
+   "id": "37072b9da9f3",
+   "is_core": true,
+   "last_changed": "2026-12-09T20:58:38+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
+   "listings": {
+    "linkedin:4497143001": {
+     "first_seen": "2026-12-09T20:58:38+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
+     "misses": 0,
+     "native_id": "4497143001",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/credit-and-kyc-analyst-at-smith-4497143001"
+    }
+   },
+   "location": "Cluj-Napoca, Cluj, Romania",
+   "posted": "2026-12-03",
+   "primary": "linkedin:4497143001",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "Credit and KYC Analyst"
+  },
   "37504c9d532b": {
    "category": "Adjacent",
    "city": "Bucharest",
@@ -2888,7 +2937,7 @@
    "id": "37504c9d532b",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-11-12T18:57:54+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4481596419": {
      "closed_at": "2026-11-06T01:33:41+00:00",
@@ -2910,6 +2959,15 @@
      "source": "linkedin",
      "status": "open",
      "url": "https://ro.linkedin.com/jobs/view/gaming-integrity-fraud-risk-team-leader-at-arrise-live-4488069165"
+    },
+    "linkedin:4498263454": {
+     "first_seen": "2026-12-09T20:58:38+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
+     "misses": 0,
+     "native_id": "4498263454",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/gaming-integrity-fraud-risk-team-leader-at-arrise-live-4498263454"
     }
    },
    "location": "Bucharest, Bucharest, Romania",
@@ -3160,6 +3218,7 @@
    "listings": {
     "linkedin:4494673537": {
      "first_seen": "2026-11-25T22:33:32+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4494673537",
@@ -3394,11 +3453,11 @@
    "id": "4254f156cbc7",
    "is_core": true,
    "last_changed": "2026-11-27T18:59:15+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:greenhouse:okx:7996990003": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "greenhouse:okx:7996990003",
      "source": "ats",
@@ -3426,11 +3485,11 @@
    "id": "43217bce7c33",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:workable:b3367389-67f6-402d-b608-b61b3e3de018": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "workable:b3367389-67f6-402d-b608-b61b3e3de018",
      "source": "ats",
@@ -3475,6 +3534,7 @@
     },
     "linkedin:4494429496": {
      "first_seen": "2026-11-25T12:57:46+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4494429496",
@@ -3821,7 +3881,7 @@
    "listings": {
     "linkedin:4484693792": {
      "first_seen": "2026-11-03T21:01:58+00:00",
-     "last_checked": "2026-11-18T21:59:47+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4484693792",
@@ -3837,6 +3897,41 @@
    "remote_ro": false,
    "status": "active",
    "title": "Regulatory Compliance Senior Analyst"
+  },
+  "4c09e5203bd1": {
+   "category": "Compliance",
+   "city": "Bucharest",
+   "company": "Hipo.ro",
+   "content_hash": "d22b2e9cdf802a83",
+   "description": "Who We Are\n\nEverything at BMW TechWorks begins with passion. It transforms a job into a calling. It motivates us to continually reinvent mobility and bring new ideas to life and onto the roads. Passion for collaborative projects turns a team into a strong unit where every viewpoint is appreciated.\n\nWhatever You Aspire To, At BMW TechWorks We Live And Breathe Software And We Offer a Wide Variety Of Departments And Fields Where You Can Share Your Professional Passion With Us. By Delivering Software All The Way From The Idea To The Final Product, We Lead BMW Into The Future Of Digitalization And Mobility. And This Also Means\n\n• We search for excellence \n• We get involved \n• We keep it simple \n• We share trust \n\nJoin BMW TechWorks on our journey of innovation and excellence as we redefine the future of motion, one product at a time. Our engineers are vital to the innovation and digitalization of BMW Group's driving machines, production, sales and banking processes, and you could be part of our evolving teams.\n\nWhat Awaits You\n\nAs Chief Compliance Officer, you will act as an independent monitoring, advisory and reporting function, ensuring that the Company's activities comply with applicable laws, regulatory requirements, internal policies and industry standards.\n\nYour primary focus will be the compliance function, with legal advisory responsibilities performed as a complementary activity. In case of conflicts of interest, external legal counsel will be engaged.\n\nThe role is carried out independently, without operational decision-making authority, in accordance with the Rules of Procedure for the Compliance Officer, which prevail in case of inconsistencies.\n\nWithin the Three Lines of Defense model, the Compliance Officer represents the second line of defense and coordinates audit-related activities across the governance framework. The role also includes acting as Data Protection Officer (DPO) in accordance with GDPR.\n\nYour Responsibilities Will Include\n\n• Defining and continuously improving the compliance management system and strategy\n• Drafting and reviewing internal policies, procedures and legal documents, and supporting contract-related matters\n• Monitoring legal and regulatory developments and advising Directors on implications\n• Conducting compliance reviews, audits and risk assessments, and defining mitigation measures\n• Managing whistleblowing channels and supporting investigations of suspected misconduct\n• Reporting to Directors and Shareholders on compliance status, risks and incidents\n• Ensuring compliance with legal, regulatory and IT-related requirements, including data protection, cybersecurity and information security\n• Acting as DPO, including GDPR monitoring, advisory and awareness activities\n• Managing key compliance risks such as anti-corruption, antitrust, AML, fraud prevention and data protection\n• Supporting certification frameworks such as ISO standards and business continuity management\n• Delivering compliance training and awareness programmes\n• Liaising with internal and external stakeholders, including auditors and authorities\n• Supporting shareholder-related governance activities and maintaining compliance documentation\n• Promoting a strong culture of integrity and compliance\n\nWhat Should You Bring Along\n\n• University Degree in Law or a comparable relevant field\n• Proven professional experience of at least 5 years in compliance and/or legal roles, preferably in an international or regulated business environment\n• Strong knowledge of corporate compliance, data protection, antitrust, anti-corruption and relevant regulatory frameworks\n• Practical experience with certification and control frameworks such as ISO 27001, ISO/IEC 20000-1, VDA-ISA and ISO/IEC 22301\n• High level of integrity, independence and ethical standards\n• Excellent communication, presentation and stakeholder management skills\n• Ability to work independently, manage multiple priorities and provide clear, structured advice to senior leadership\n• Very good command of English, both written and spoken\n\nWhat do we offer?\n\n• Challenging projects with which we are shaping the mobility of tomorrow. \n• Great team spirit within an international team \n• State-of-the-art global IT landscape and processes \n• 100% implementation of the Agile Working Model methodology \n• Wide range of personal & professional development opportunities \n• High level of job security \n• Dynamic and highly-motivating work environment",
+   "extra": {
+    "employment_type": "Full-time",
+    "seniority": "Not Applicable"
+   },
+   "fingerprint": "hipo ro|chief compliance officer|bucharest",
+   "first_seen": "2026-12-09T20:58:38+00:00",
+   "id": "4c09e5203bd1",
+   "is_core": true,
+   "last_changed": "2026-12-09T20:58:38+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
+   "listings": {
+    "linkedin:4500051103": {
+     "first_seen": "2026-12-09T20:58:38+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
+     "misses": 0,
+     "native_id": "4500051103",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/chief-compliance-officer-at-hipo-ro-4500051103"
+    }
+   },
+   "location": "Ilfov, Romania",
+   "posted": "2026-12-08",
+   "primary": "linkedin:4500051103",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "Chief Compliance Officer"
   },
   "4c129aaf1777": {
    "category": "AML / KYC / FinCrime",
@@ -3857,7 +3952,7 @@
    "listings": {
     "linkedin:4466229386": {
      "first_seen": "2026-10-30T19:23:52+00:00",
-     "last_checked": "2026-11-18T21:59:47+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4466229386",
@@ -3985,6 +4080,7 @@
    "listings": {
     "linkedin:4493012865": {
      "first_seen": "2026-11-25T12:57:46+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4493012865",
@@ -4064,6 +4160,7 @@
    "listings": {
     "linkedin:4493810111": {
      "first_seen": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4493810111",
@@ -4146,7 +4243,7 @@
     },
     "linkedin:4483441760": {
      "first_seen": "2026-10-30T14:09:44+00:00",
-     "last_checked": "2026-11-18T21:59:47+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4483441760",
@@ -4351,6 +4448,41 @@
    "status": "active",
    "title": "Customer Onboarding Officer with German"
   },
+  "57f0d5a8a0ac": {
+   "category": "Data protection / DPO",
+   "city": "Bucharest",
+   "company": "IntelStack",
+   "content_hash": "10315c2d3dbe7a73",
+   "description": "Job Title: Data Protection Expert\nLocation: Bucharest, Romania\nType: Contract\nDuration: 6 months, with possibility for extension\n\nJob Overview:\n\nScalable Data & Analytics Services (SDAS)\nWho We Are\n\nData protection is essential to how organisations use personal data responsibly and earn trust. Within Scalable Data & Analytics Services (SDAS), we support business entities in implementing and operating consistent data protection processes and controls, in line with the Global Personal Data Protection Policy (GPDP), applicable requirements and the broader data strategy.\n\nThe Role\nAs a Data Protection Expert, you will provide hands-on first-line support to business entities on the day-to-day execution of data protection activities. You will help translate global policies and applicable legal requirements into practical processes, controls, assessments, records and management information. The role combines implementation, coordination, monitoring and advisory support across business and support functions.\nYou will work closely with Data Protection Executive Offices, Data Protection Officers and relevant first- and second-line teams, as well as business stakeholders, product owners, technology and security teams. Scope and priorities may vary across business entities and are not limited to one country or region.\nKey Responsibilities\nPrivacy Requirements Implementation and First-Line Controls\n• Support implementation of the GPDP, global data protection programmes and relevant local procedures, including control execution, monitoring and follow-up.\n• Advise first-line business and support teams on personal data processing, control requirements, identified gaps and practical remediation actions.\n• Coordinate annual control activities, maintain supporting records and track actions, dependencies and issues through to documented resolution.\nPrivacy Operations and Assessments\n• Coordinate and support the maintenance of Records of Processing Activities (RoPA) with accountable stakeholders, ensuring timely updates and appropriate documentation.\n• Facilitate, support and advise on Data Protection Impact Assessments (DPIAs), Legitimate Interest Assessments (LIAs) and Transfer Impact Assessments (TIAs), including follow-up on required measures.\n• Support the application of data minimisation, consent management, retention and deletion requirements in business processes and solutions.\n• Support third-party data protection due diligence and ongoing oversight, including processing purposes, data categories, subprocessors and international transfers.\nIncidents, Reporting and Awareness\n• Support the identification, assessment, internal escalation and remediation of personal data breaches, including documentation and coordination with designated reporting functions.\n• Prepare data protection metrics, status reports and stakeholder presentations, highlighting control gaps, risks and remediation progress.\n• Deliver awareness and training activities on personal data protection, responsible data use and relevant policies.\nData Ethics and Continuous Improvement\n• Help business teams identify and assess data ethics dilemmas; coordinate submissions, escalation and follow-up through applicable local or global ethics governance.\n• Identify opportunities to improve data protection processes, standardise delivery and strengthen the quality and traceability of evidence.\nWhat You Bring\n• A bachelor's degree and three or more years of relevant experience in data protection, compliance, risk, control, audit, consulting or legal functions.\n• Good working knowledge of European and applicable national personal data protection requirements, including GDPR principles and practical implementation.\n• Understanding of business processes, technology, information security and the operational implications of personal data processing; banking or another regulated industry is preferred.\n• Ability to translate policy and regulatory requirements into workable controls, assessments, documentation and remediation actions.\n• Strong analytical, organisational and stakeholder-management skills; confidence working across functions, seniority levels and geographies.\n• Proficiency in Microsoft Excel and PowerPoint, and fluent written and spoken English.\n• Experience in data governance, data management or data ethics is an advantage; legal training or CIPP/E, CIPM or CIPT certification is a plus.\nWhat Success Looks Like\n• Agreed data protection activities and assessments are completed on time, with clear ownership, documented outcomes and transparent dependencies.\n• Processing records, control evidence and management reporting are accurate, current and available for review.\n• Data protection risks, incidents and control gaps are escalated appropriately and remediation is tracked to evidenced closure.\n• Business stakeholders receive practical guidance and consistent support, improving sustainable execution across business entities.",
+   "extra": {
+    "employment_type": "Contract",
+    "seniority": "Mid-Senior level"
+   },
+   "fingerprint": "intelstack|data protection expert|bucharest",
+   "first_seen": "2026-12-09T20:58:38+00:00",
+   "id": "57f0d5a8a0ac",
+   "is_core": true,
+   "last_changed": "2026-12-09T20:58:38+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
+   "listings": {
+    "linkedin:4496107855": {
+     "first_seen": "2026-12-09T20:58:38+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
+     "misses": 0,
+     "native_id": "4496107855",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/data-protection-expert-at-intelstack-4496107855"
+    }
+   },
+   "location": "Bucharest, Romania",
+   "posted": "2026-12-04",
+   "primary": "linkedin:4496107855",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "Data Protection Expert"
+  },
   "589c369af377": {
    "category": "Compliance",
    "city": "Remote - EMEA",
@@ -4363,11 +4495,11 @@
    "id": "589c369af377",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:greenhouse:okx:8016752003": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "greenhouse:okx:8016752003",
      "source": "ats",
@@ -4485,7 +4617,7 @@
    "listings": {
     "linkedin:4486088731": {
      "first_seen": "2026-11-04T17:16:55+00:00",
-     "last_checked": "2026-11-18T21:59:47+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4486088731",
@@ -4514,11 +4646,11 @@
    "id": "5c1f34999bcd",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:workable:19ba0dc1-d6de-47cc-89b6-146326e8d5fa": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "workable:19ba0dc1-d6de-47cc-89b6-146326e8d5fa",
      "source": "ats",
@@ -4747,11 +4879,11 @@
    "id": "60feefe478f0",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:workable:3299d4ef-e6dd-4151-8efd-d86a1f9ed6e3": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "workable:3299d4ef-e6dd-4151-8efd-d86a1f9ed6e3",
      "source": "ats",
@@ -4766,6 +4898,41 @@
    "remote_ro": true,
    "status": "active",
    "title": "Group Chief Compliance & Legal Officer"
+  },
+  "61bb0bafa3d4": {
+   "category": "AML / KYC / FinCrime",
+   "city": "Iași",
+   "company": "DOGINNI.cz",
+   "content_hash": "08978b866cccb78d",
+   "description": "100% REMOTE | CONTRACT INDIVIDUAL DE MUNCĂ (CIM) | FULL-TIME\n\nDespre rol\nCăutăm Business Analysts cu cunoștințe bune de limba germană pentru a se alătura unei echipe din\ncadrul departamentului Anti-Money Laundering al unei bănci. În acest rol vei analiza tranzacții și\ninformații financiare pentru identificarea unor posibile activități suspecte, inclusiv spălare de bani,\nfinanțarea terorismului sau fraude.\nResponsabilități\n● Monitorizarea și analizarea tranzacțiilor și a comportamentelor financiare suspecte.\n● Evaluarea riscurilor pe baza informațiilor din sistemele interne, KYC și documentația disponibilă.\n● Investigarea alertelor și documentarea concluziilor.\n● Pregătirea rapoartelor necesare, în conformitate cu cerințele și procedurile de compliance.\n● Comunicarea și desfășurarea activității într-un mediu de lucru în limba germană.\nCerințe\n● Cunoștințe bune de limba germană – cerință obligatorie.\n● Abilități bune de analiză și atenție la detalii.\n● Capacitatea de a analiza informații complexe și de a documenta clar concluziile.\n● Experiența în AML, KYC, Compliance, Risk sau Financial Crime reprezintă un avantaj.\nCe oferim\n● Salariu: 6 000- 7 000 lei net/lună.\n● Activitate 100% remote – lucrezi de acasă.\n● Contract individual de muncă (CIM) în România.\n● Normă întreagă (full-time)",
+   "extra": {
+    "employment_type": "Full-time",
+    "seniority": "Mid-Senior level"
+   },
+   "fingerprint": "doginni cz|aml kyc compliance with german|iasi",
+   "first_seen": "2026-12-09T20:58:38+00:00",
+   "id": "61bb0bafa3d4",
+   "is_core": true,
+   "last_changed": "2026-12-09T20:58:38+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
+   "listings": {
+    "linkedin:4498885634": {
+     "first_seen": "2026-12-09T20:58:38+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
+     "misses": 0,
+     "native_id": "4498885634",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/aml-kyc-compliance-with-german-at-doginni-cz-4498885634"
+    }
+   },
+   "location": "Iasi Metropolitan Area",
+   "posted": "2026-12-05",
+   "primary": "linkedin:4498885634",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "AML, KYC, Compliance with german"
   },
   "61fa4c2a8765": {
    "category": "AML / KYC / FinCrime",
@@ -5132,12 +5299,12 @@
    "id": "67f907d35e15",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4483235545": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-25T12:57:46+00:00",
-     "last_seen": "2026-11-23T21:26:01+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4483235545",
      "source": "linkedin",
@@ -5155,7 +5322,7 @@
     }
    },
    "location": "Bucharest, Bucharest, Romania",
-   "posted": "2026-11-17",
+   "posted": "2026-12-09",
    "primary": "linkedin:4483235545",
    "remote": false,
    "remote_ro": false,
@@ -5178,11 +5345,11 @@
    "id": "6894c9047642",
    "is_core": false,
    "last_changed": "2026-12-03T13:22:45+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "sg:850": {
      "first_seen": "2026-12-03T13:22:45+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "850",
      "source": "sg",
@@ -5247,11 +5414,11 @@
    "id": "6abf1eb3371a",
    "is_core": true,
    "last_changed": "2026-12-08T07:41:59+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:greenhouse:okx:8225234003": {
      "first_seen": "2026-12-08T07:41:59+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "greenhouse:okx:8225234003",
      "source": "ats",
@@ -5388,7 +5555,7 @@
    "listings": {
     "linkedin:4485328063": {
      "first_seen": "2026-10-30T14:09:44+00:00",
-     "last_checked": "2026-11-19T03:28:16+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4485328063",
@@ -5420,12 +5587,12 @@
    "id": "6d459d0fcec3",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4381438733": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-25T22:33:32+00:00",
-     "last_seen": "2026-11-23T21:26:01+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4381438733",
      "source": "linkedin",
@@ -5443,7 +5610,7 @@
     }
    },
    "location": "Bucharest, Bucharest, Romania",
-   "posted": "2026-11-17",
+   "posted": "2026-12-09",
    "primary": "linkedin:4381438733",
    "remote": false,
    "remote_ro": false,
@@ -6121,12 +6288,12 @@
    "id": "7c2d2e8a572b",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-11-19T21:35:58+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4472627009": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-22T19:40:24+00:00",
-     "last_seen": "2026-11-19T21:35:58+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4472627009",
      "source": "linkedin",
@@ -6135,7 +6302,7 @@
     }
    },
    "location": "Bucharest Metropolitan Area",
-   "posted": "2026-11-13",
+   "posted": "2026-12-04",
    "primary": "linkedin:4472627009",
    "remote": false,
    "remote_ro": false,
@@ -6328,11 +6495,11 @@
    "id": "810b3a58c993",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:workable:1d6caa00-9865-420f-a435-c2920e203166": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "workable:1d6caa00-9865-420f-a435-c2920e203166",
      "source": "ats",
@@ -6364,8 +6531,9 @@
    "listings": {
     "ats:greenhouse:okx:7984392003": {
      "first_seen": "2026-10-29T15:23:53+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-12-09T05:45:32+00:00",
-     "misses": 0,
+     "misses": 1,
      "native_id": "greenhouse:okx:7984392003",
      "source": "ats",
      "status": "open",
@@ -6441,12 +6609,12 @@
    "id": "818f83e7d2fc",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-11-19T21:35:58+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4453415895": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-22T19:40:24+00:00",
-     "last_seen": "2026-11-19T21:35:58+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4453415895",
      "source": "linkedin",
@@ -6455,7 +6623,7 @@
     }
    },
    "location": "Cluj-Napoca, Cluj, Romania",
-   "posted": "2026-11-14",
+   "posted": "2026-12-05",
    "primary": "linkedin:4453415895",
    "remote": false,
    "remote_ro": false,
@@ -6474,11 +6642,11 @@
    "id": "81a6cbdbd763",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:workable:ae54ff75-321f-435b-bf1b-532d49d8ccfc": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "workable:ae54ff75-321f-435b-bf1b-532d49d8ccfc",
      "source": "ats",
@@ -6546,6 +6714,7 @@
    "listings": {
     "linkedin:4492510058": {
      "first_seen": "2026-11-19T21:35:58+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4492510058",
@@ -6653,6 +6822,7 @@
    "listings": {
     "linkedin:4491641360": {
      "first_seen": "2026-11-19T21:35:58+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4491641360",
@@ -6762,6 +6932,7 @@
    "listings": {
     "linkedin:4495032226": {
      "first_seen": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4495032226",
@@ -7045,6 +7216,50 @@
    "status": "inactive",
    "title": "Legal & Compliance Officer"
   },
+  "8942369cced4": {
+   "category": "Data protection / DPO",
+   "city": "Bucharest",
+   "company": "Undelucram.ro",
+   "content_hash": "4e89ea84199369e1",
+   "description": "Undelucram.ro on behalf of:\n\nBOOKING HOLDINGS ROMANIA SRL\n\nBooking Holdings Romania is a Center of Excellence based in Bucharest, Romania and was created to support the increasing business demands of the Booking Holdings Brands. The Center of Excellence provides access to specialized and highly skilled talent, leading industry best practices, and collaboration opportunities across all of our Brands.\n\nAs part of our Booking Holdings Romania team, you will have the opportunity to be a part of the world’s leading provider of online travel, with a mission of making it easier for everyone to experience the world through five-primary consumer facing brands: Booking.com, Priceline, Agoda, KAYAK and OpenTable.\n\nThis role provides a hybrid way of working with an onsite presence of 2 days/week.\n\nRole Description\n\nIn the age of technology, things are constantly changing. The travel market is much the same, being more dynamic and complex than ever. Booking Holdings Privacy team is well suited to take on the challenges presented, adopting a proactive mindset to tackle challenges and solve problems. We are quick on our feet, decisive, and collaborate with multiple departments. We hire out-of-the-box thinkers that are well grounded with ethics and legal knowledge to ensure that our Booking Holdings companies achieve the right results, the right way.\n\nThe BHI Global Privacy Team, led by the US-based Privacy Leadership Team, plays an important role in supporting and overseeing privacy across all Booking Holdings companies. The team is also tasked with supporting our parent company Booking Holdings Inc and its Centers of Excellence in Romania and India in ensuring compliance from a privacy and data protection perspective and addressing privacy risks. By combining global expertise with localized insights, we deliver tailored solutions that strengthen the organization's overall privacy framework.\n\nThis is a senior legal professional responsible for leading a team of privacy experts to develop, oversee, and execute the organization’s privacy and data protection strategy in partnership with Privacy Leadership. This role combines legal expertise, team leadership, and strategic vision to ensure compliance with global privacy laws while aligning privacy initiatives with business objectives.\n\nThis role requires a combination of legal expertise, leadership acumen, and strategic foresight to manage a team effectively while driving the organization’s privacy and data protection goals.\n\nKey Job Responsibilities And Duties\n\n• Is responsible to oversee and contribute to the delivery of the following scope of work, ensuring quality and presenting insights. Partners with Privacy Leadership to set priorities, and is responsible for delivering against priorities. Is focused on addressing arising team challenges, facilitating or handling escalations, and anticipating future needs:\n• Privacy assessments including privacy impact assessments, data transfer impact assessments, legitimate interest assessments\n• Management of records of personal data processing activities \n• Contracting support for privacy subject matter areas, mainly data processing and data transfer agreements\n• Research and analyses on matters of regulatory compliance\n• Data subject request intake and execution\n• Privacy notices, privacy policies and procedures\n• Privacy training and awareness program\n• Owns coordinating decision-making, including escalating to leadership where needed/defined. Often influencing high-level strategies and initiatives. \n• Leads teams formally, including hiring, performance reviews, and team development. Drives team alignment, motivation, and collaboration. \n• Engages with senior stakeholders and executives, translating information into strategic recommendations (e.g. compliance requirements). Influences organizational decisions through storytelling and leadership. \n\nRole Qualifications And Requirements\n\n• Advanced job knowledge (5-8years)\n• Bachelor’s Degree in Law\n• Experience in building and managing a team;\n• Strong knowledge of data privacy laws in EU (global privacy laws is a plus)\n• Resourceful, with tight-knit collaboration skills\n• Strong communicator\n• High English proficiency\n\nIt’s great if you have:\n\n• CIPP/E or CIPM certification\n• Good understanding of OneTrust\n• International environment experience\n\nBenefits & Perks\n\n• Contributing to a high scale, complex, world renowned product and seeing real-time impact of your work on millions of travelers worldwide\n• Working in a fast-paced and performance driven culture\n• Technical, behavioral and interpersonal competence advancement via on-the-job opportunities, experimental projects, hackathons, conferences and active community participation\n• Competitive compensation and benefits package \n• Vast amounts of data to validate your ideas and the opportunity to experiment with real users\n\nBooking Holdings is proud to be an equal opportunity workplace and is an affirmative action employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status. We strive to move well beyond traditional equal opportunity and work to create an environment that allows everyone to thrive.\n\nPre-Employment Screening\n\nIf your application is successful, your personal data may be used for a pre-employment screening check by a third party as permitted by applicable law. Depending on the vacancy and applicable law, a pre-employment screening may include employment history, education and other information (such as media information) that may be necessary for determining your qualifications and suitability for the position.",
+   "extra": {
+    "employment_type": "Full-time",
+    "seniority": "Not Applicable"
+   },
+   "fingerprint": "undelucram ro|booking holdings romania privacy manager|bucharest",
+   "first_seen": "2026-12-09T20:58:38+00:00",
+   "id": "8942369cced4",
+   "is_core": true,
+   "last_changed": "2026-12-09T20:58:38+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
+   "listings": {
+    "linkedin:4497350115": {
+     "first_seen": "2026-12-09T20:58:38+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
+     "misses": 0,
+     "native_id": "4497350115",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/booking-holdings-romania-privacy-manager-at-undelucram-ro-4497350115"
+    },
+    "linkedin:4498233219": {
+     "first_seen": "2026-12-09T20:58:38+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
+     "misses": 0,
+     "native_id": "4498233219",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/booking-holdings-romania-privacy-manager-at-hipo-ro-4498233219"
+    }
+   },
+   "location": "Bucharest, Bucharest, Romania",
+   "posted": "2026-12-03",
+   "primary": "linkedin:4497350115",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "Booking Holdings Romania - Privacy Manager"
+  },
   "89db4dc60bc2": {
    "category": "Compliance",
    "city": "Bucharest",
@@ -7060,12 +7275,12 @@
    "id": "89db4dc60bc2",
    "is_core": true,
    "last_changed": "2026-11-12T11:07:15+00:00",
-   "last_seen": "2026-11-19T03:28:16+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4489088870": {
      "first_seen": "2026-11-12T11:07:15+00:00",
      "last_checked": "2026-11-26T15:17:19+00:00",
-     "last_seen": "2026-11-19T03:28:16+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4489088870",
      "source": "linkedin",
@@ -7084,7 +7299,7 @@
     }
    },
    "location": "Bucharest, Bucharest, Romania",
-   "posted": "2026-11-12",
+   "posted": "2026-12-03",
    "primary": "linkedin:4489088870",
    "remote": false,
    "remote_ro": false,
@@ -7331,11 +7546,11 @@
    "id": "8ea893db937e",
    "is_core": false,
    "last_changed": "2026-11-27T18:59:15+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "sg:503": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "503",
      "source": "sg",
@@ -7344,7 +7559,7 @@
     },
     "sg:510": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "510",
      "source": "sg",
@@ -7353,7 +7568,7 @@
     },
     "sg:520": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "520",
      "source": "sg",
@@ -7731,11 +7946,11 @@
    "id": "94510c00ff9c",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:lever:certik:0b497f25-210b-408e-b2c3-e005c841d867": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "lever:certik:0b497f25-210b-408e-b2c3-e005c841d867",
      "source": "ats",
@@ -8157,11 +8372,11 @@
    "id": "995bc545c42b",
    "is_core": true,
    "last_changed": "2026-11-25T22:33:32+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "sg:399": {
      "first_seen": "2026-11-25T22:33:32+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "399",
      "source": "sg",
@@ -8170,7 +8385,7 @@
     },
     "sg:836": {
      "first_seen": "2026-12-02T10:50:46+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "836",
      "source": "sg",
@@ -8277,6 +8492,7 @@
    "listings": {
     "linkedin:4492602844": {
      "first_seen": "2026-11-23T21:26:01+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4492602844",
@@ -8323,6 +8539,7 @@
     },
     "linkedin:4492477720": {
      "first_seen": "2026-11-19T21:35:58+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4492477720",
@@ -8354,12 +8571,12 @@
    "id": "a1ac95aed4aa",
    "is_core": true,
    "last_changed": "2026-10-29T21:09:22+00:00",
-   "last_seen": "2026-11-19T21:35:58+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4456073091": {
      "first_seen": "2026-10-29T21:09:22+00:00",
      "last_checked": "2026-11-22T19:40:24+00:00",
-     "last_seen": "2026-11-19T21:35:58+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4456073091",
      "source": "linkedin",
@@ -8368,7 +8585,7 @@
     }
    },
    "location": "Romania",
-   "posted": "2026-11-15",
+   "posted": "2026-12-06",
    "primary": "linkedin:4456073091",
    "remote": false,
    "remote_ro": false,
@@ -8473,7 +8690,7 @@
    "listings": {
     "linkedin:4486368960": {
      "first_seen": "2026-11-04T17:16:55+00:00",
-     "last_checked": "2026-11-18T21:59:47+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4486368960",
@@ -8490,6 +8707,41 @@
    "status": "active",
    "title": "Regulatory Affairs & Pharmacovigilance Manager"
   },
+  "a48dda8ecae8": {
+   "category": "Data protection / DPO",
+   "city": "Romania",
+   "company": "Regnology",
+   "content_hash": "d7c824dedf11790a",
+   "description": "As a Senior Privacy Compliance Manager at Regnology, you will be part of our dynamic and collaborative international Legal & Compliance team, supporting the establishment and execution of cross-functional privacy-related projects and tasks to ensure Regnology is compliant with its regulatory and legal requirements (external) as well as its policies and procedures (internal). The role requires an attentive and detail-oriented approach, as well as the ability to independently resolve a variety of cross-functional business issues. \n\nYour key accountabilities will include: \n• Providing support to the business on data privacy matters, particularly in the context of a SaaS business. \n• Negotiation of data processing agreements and privacy terms with third parties. \n• Performing routine Data Protection Impact Assessments (DPIAs/PIAs/LIAs) across new software products, AI and emerging technologies, external or internal tools, and international business processes to help Regnology manage compliance risk. \n• Administering and optimizing data privacy platforms and tools, including data mapping and records of processing activities (RoPA). \n• Partnering with software architects and engineering teams to embed privacy controls into sprint planning, roadmaps, and product architectures; developing a strong understanding of technical designs and communicating privacy requirements and risks to technical stakeholders. \n• Monitoring Regnology’s compliance with applicable regulations and internal policies to ensure they are up to date with the relevant laws and developing new policies as and when required. \n• Educating employees on privacy and compliance regulations and the impact of non-compliance on the organisation. \n• Collaborating with stakeholders to ensure compliance and investigate potential irregularities. \n\nWhy we should decide on you \n• University degree in Law or a comparable qualification in the legal and data privacy field (e.g. CIPP/E). \n• 6+ years of relevant professional experience in data privacy, ideally within an international software, financial services (FinTech/RegTech), consulting or law firm. \n• Proven track record in data privacy operations, including governance, process oversight, and the ability to monitor, evaluate and enhance data privacy frameworks. \n• Strong contractual drafting and negotiation skills and experience in project management. \n• You are tech-savvy, have a high IT literacy with an appetite to utilize modern AI tools to organize, synthesize, share and unlock knowledge smarter. You are fluent in most common office tools. Experience with compliance-relevant systems such as Data Privacy platforms and Whistleblowing systems would be considered an advantage. \n• Strong organisational, time management, and stakeholder engagement skills with the ability to build trust and communicate compliance priorities. \n• Experience in international data privacy management. \n• An autonomous self-starter with pragmatic, hands-on mentality, capable of independently driving privacy initiatives while collaborating effectively, who thrives in an international, rapidly evolving business environment. \n• Strong ability to work independently, take ownership of complex privacy initiatives, and make sound risk-based decisions with limited supervision, while maintaining effective collaboration with other teams and colleagues. \n• Strategic thinker with analytical and creative problem-solving skills. \n• Excellent written and oral communication skills in English (mandatory as company language); fluency in German being a strong and highly valued asset. Additional language skills (e.g. French, Polish, Spanish) are a welcome plus. \n• You are located in Romania or Poland. \n\nWhy you should decide on us\n• Market Leadership: Join a global leader where our agile culture and innovative spirit allow you to shape the future of financial stability. \n• International Scope: Take ownership of high-profile international projects and benefit from our global internal mobility initiatives. \n• Growth & Mentorship: Access a wide range of our technical and functional training opportunities. \n• Culture of Inclusion: We foster a supportive, transparent atmosphere with frequent team events and a commitment to diversity. \n\nTo get a first impression, we only need your CV and look forward to meeting you in a virtual interview! Recognizing the benefits of working in diverse teams, we are committed to equal employment opportunities regardless of gender, age, nationality, ethnic or social origin, disability, and sexual identity. \n\nhttps://www.regnology.net\n\nAre you interested?",
+   "extra": {
+    "employment_type": "Full-time",
+    "seniority": "Mid-Senior level"
+   },
+   "fingerprint": "regnology|senior privacy compliance manager|romania",
+   "first_seen": "2026-12-09T20:58:38+00:00",
+   "id": "a48dda8ecae8",
+   "is_core": true,
+   "last_changed": "2026-12-09T20:58:38+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
+   "listings": {
+    "linkedin:4499225627": {
+     "first_seen": "2026-12-09T20:58:38+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
+     "misses": 0,
+     "native_id": "4499225627",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/senior-privacy-compliance-manager-at-regnology-4499225627"
+    }
+   },
+   "location": "Romania",
+   "posted": "2026-12-07",
+   "primary": "linkedin:4499225627",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "Senior Privacy Compliance Manager"
+  },
   "a84c0a2630cc": {
    "category": "Compliance",
    "city": "Remote - EMEA",
@@ -8502,13 +8754,13 @@
    "id": "a84c0a2630cc",
    "is_core": true,
    "last_changed": "2026-12-08T07:41:59+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:greenhouse:okx:8016694003": {
      "closed_at": "2026-11-18T13:59:35+00:00",
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-18T13:59:35+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "greenhouse:okx:8016694003",
      "source": "ats",
@@ -8608,11 +8860,11 @@
    "id": "aa0a8413f236",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:greenhouse:okx:7998993003": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "greenhouse:okx:7998993003",
      "source": "ats",
@@ -8782,12 +9034,12 @@
    "id": "ad9200b31372",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-11-19T03:28:16+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4479419909": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-26T15:17:19+00:00",
-     "last_seen": "2026-11-19T03:28:16+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4479419909",
      "source": "linkedin",
@@ -8806,7 +9058,7 @@
     }
    },
    "location": "Bucharest, Bucharest, Romania",
-   "posted": "2026-11-12",
+   "posted": "2026-12-04",
    "primary": "linkedin:4479419909",
    "remote": false,
    "remote_ro": false,
@@ -8832,6 +9084,7 @@
    "listings": {
     "linkedin:4491634629": {
      "first_seen": "2026-11-19T21:35:58+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4491634629",
@@ -8903,7 +9156,7 @@
    "listings": {
     "linkedin:4438722532": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-11-18T21:59:47+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4438722532",
@@ -9110,12 +9363,12 @@
    "id": "b6501944296c",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-11-22T19:40:24+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4466192009": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-23T21:26:01+00:00",
-     "last_seen": "2026-11-22T19:40:24+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4466192009",
      "source": "linkedin",
@@ -9124,7 +9377,7 @@
     }
    },
    "location": "Bucharest, Bucharest, Romania",
-   "posted": "2026-11-16",
+   "posted": "2026-12-08",
    "primary": "linkedin:4466192009",
    "remote": false,
    "remote_ro": false,
@@ -9179,11 +9432,11 @@
    "id": "b7c15d223cb8",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:teamtailor:worksterjobs:6673103": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "teamtailor:worksterjobs:6673103",
      "source": "ats",
@@ -9327,11 +9580,11 @@
    "id": "ba0e44242fe9",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:teamtailor:worksterjobs:6673100": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "teamtailor:worksterjobs:6673100",
      "source": "ats",
@@ -9429,11 +9682,11 @@
    "id": "bad4982dd52e",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:greenhouse:okx:8012599003": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "greenhouse:okx:8012599003",
      "source": "ats",
@@ -9463,16 +9716,18 @@
    "first_seen": "2026-11-19T21:35:58+00:00",
    "id": "bb981c96d167",
    "is_core": false,
-   "last_changed": "2026-11-19T21:35:58+00:00",
+   "last_changed": "2026-12-09T20:58:38+00:00",
    "last_seen": "2026-11-26T15:17:19+00:00",
    "listings": {
     "linkedin:4492705263": {
+     "closed_at": "2026-12-09T20:58:38+00:00",
      "first_seen": "2026-11-19T21:35:58+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4492705263",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/lead-it-product-owner-compliance-data-at-hipo-ro-4492705263"
     }
    },
@@ -9481,7 +9736,7 @@
    "primary": "linkedin:4492705263",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Lead IT Product Owner, Compliance Data"
   },
   "bc1193d0c473": {
@@ -9618,7 +9873,7 @@
    "listings": {
     "linkedin:4469152255": {
      "first_seen": "2026-11-02T15:52:29+00:00",
-     "last_checked": "2026-11-18T21:59:47+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4469152255",
@@ -9634,6 +9889,41 @@
    "remote_ro": false,
    "status": "active",
    "title": "Software Development Engineer II, Compliance and Safety Services, Amazon Stores, Compliance and Safety Services (CoSS), Amazon Stores"
+  },
+  "be96edc192d3": {
+   "category": "Adjacent",
+   "city": "Bucharest",
+   "company": "HKSW Studios",
+   "content_hash": "0b22c05d3ff78785",
+   "description": "Hacksaw Studios is a company that builds online games. Our games can be played both in social gaming and real money modes. We have a wide distribution and our games are played by millions of people every month by players all over the world.\n\nWe are currently looking to expand our team with a Technical Compliance Specialist.\n\nPlease note that we are working full time in the Bucharest office and we are transparent regarding the remuneration (the salary range will be shared before the first interview stage).\n\nWe Also Offer\n\n• 23 days of paid holiday per year;\n• A monthly budget on Benefit Edenred (details will be shared along with the salary range).\n\nWe are looking for a motivated Technical Compliance Specialist to help ensure that our products comply with all applicable technical requirements across various jurisdictions. This is an exciting opportunity for someone with a keen eye for detail and a passion for the gaming industry.\n\nKey Responsibilities\n\n• Collaborate with the Development and Compliance teams to ensure our games meet regulatory standards across all markets where we operate.\n• Review and prepare internal and external compliance documentation, including regulatory filings and certification reports, ensuring they meet jurisdictional requirements.\n• Maintain and manage internal compliance databases, tracking regulatory submissions and updates.\n• Create, update, and distribute compliance-related documents for internal stakeholders, external regulators, and third-party auditors.\n• Work with regulatory authorities and testing laboratories to ensure timely submission and review of compliance-related materials.\n• Create and maintain policies and procedures as required.\n• Monitor changes in global gaming regulations and proactively communicate these updates to internal teams, ensuring games remain compliant in all active markets.\n• Assist in the preparation of regulatory reports and responses to inquiries from regulators, ensuring timely and accurate submissions.\n• Ensure proper documentation for game certifications and any other technical compliance-related processes.\n• Support cross-departmental teams, such as Development, Compliance, and Account Management, in understanding and implementing compliance requirements.\n• Conduct compliance reviews of new and updated game features to ensure they align with industry standards and regulatory requirements.\n\nThe Ideal Candidate Will Have\n\n• A strong understanding of gaming industry regulations, compliance requirements, and certification processes in multiple jurisdictions.\n• Excellent organizational skills with the ability to manage multiple tasks and deadlines.\n• Experience creating, reviewing, and distributing compliance-related documentation.\n• Previous experience in a compliance, legal, or regulatory role, preferably within the gaming industry.\n• A keen eye for detail and strong written and verbal communication skills.\n• Ability to manage relationships with external stakeholders, including regulators, auditors, and testing labs.\n• Ability to work independently and as part of a team, collaborating across departments to ensure compliance is met at every stage of game development.\n• Fluency in English (both written and spoken); additional languages are a plus.\n\nIf you are passionate about the gaming industry and ensuring that products meet the highest compliance standards, we would love to hear from you.\n\nBy applying for this position, you consent to the collection and processing of your information for recruitment purposes.",
+   "extra": {
+    "employment_type": "Full-time",
+    "seniority": "Not Applicable"
+   },
+   "fingerprint": "hksw studios|technical compliance specialist|bucharest",
+   "first_seen": "2026-12-09T20:58:38+00:00",
+   "id": "be96edc192d3",
+   "is_core": false,
+   "last_changed": "2026-12-09T20:58:38+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
+   "listings": {
+    "linkedin:4500257996": {
+     "first_seen": "2026-12-09T20:58:38+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
+     "misses": 0,
+     "native_id": "4500257996",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/technical-compliance-specialist-at-hksw-studios-4500257996"
+    }
+   },
+   "location": "Bucharest, Bucharest, Romania",
+   "posted": "2026-12-09",
+   "primary": "linkedin:4500257996",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "Technical Compliance Specialist"
   },
   "bebdc305ab4d": {
    "category": "Compliance",
@@ -9690,7 +9980,7 @@
    "listings": {
     "linkedin:4485122374": {
      "first_seen": "2026-10-30T23:47:46+00:00",
-     "last_checked": "2026-11-18T04:21:31+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4485122374",
@@ -9759,7 +10049,7 @@
    "listings": {
     "ai_sweep:f7da6e839492": {
      "first_seen": "2026-10-29T15:28:36+00:00",
-     "last_checked": "2026-12-08T07:41:59+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-10-29T15:28:36+00:00",
      "misses": 0,
      "native_id": "f7da6e839492",
@@ -9827,12 +10117,12 @@
    "id": "c31ff384ff26",
    "is_core": false,
    "last_changed": "2026-11-16T20:31:27+00:00",
-   "last_seen": "2026-11-22T19:40:24+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4490916371": {
      "first_seen": "2026-11-16T20:31:27+00:00",
      "last_checked": "2026-11-23T21:26:01+00:00",
-     "last_seen": "2026-11-22T19:40:24+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4490916371",
      "source": "linkedin",
@@ -9841,7 +10131,7 @@
     }
    },
    "location": "Bucharest, Bucharest, Romania",
-   "posted": "2026-11-16",
+   "posted": "2026-12-08",
    "primary": "linkedin:4490916371",
    "remote": false,
    "remote_ro": false,
@@ -9912,6 +10202,7 @@
    "listings": {
     "linkedin:4492693456": {
      "first_seen": "2026-11-25T12:57:46+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4492693456",
@@ -10024,12 +10315,12 @@
    "id": "c7b86bfa30a4",
    "is_core": true,
    "last_changed": "2026-11-26T15:17:19+00:00",
-   "last_seen": "2026-11-26T15:17:19+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4490727355": {
      "first_seen": "2026-11-13T16:23:40+00:00",
      "last_checked": "2026-11-22T19:40:24+00:00",
-     "last_seen": "2026-11-26T15:17:19+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4490727355",
      "source": "linkedin",
@@ -10038,7 +10329,7 @@
     }
    },
    "location": "Bucharest, Bucharest, Romania",
-   "posted": "2026-11-26",
+   "posted": "2026-12-09",
    "primary": "linkedin:4490727355",
    "remote": false,
    "remote_ro": false,
@@ -10135,6 +10426,7 @@
    "listings": {
     "linkedin:4494609494": {
      "first_seen": "2026-11-25T12:57:46+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4494609494",
@@ -10326,6 +10618,7 @@
    "listings": {
     "linkedin:4494139597": {
      "first_seen": "2026-11-25T12:57:46+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4494139597",
@@ -10554,11 +10847,11 @@
    "id": "d1ab3fb2cf1a",
    "is_core": true,
    "last_changed": "2026-11-16T09:44:14+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:greenhouse:okx:8203038003": {
      "first_seen": "2026-11-13T07:58:08+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "greenhouse:okx:8203038003",
      "source": "ats",
@@ -10939,11 +11232,11 @@
    "id": "d807ff3c1307",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:lever:certik:195d8b69-830c-44f5-b8d3-61acce919766": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "lever:certik:195d8b69-830c-44f5-b8d3-61acce919766",
      "source": "ats",
@@ -11195,6 +11488,7 @@
    "listings": {
     "linkedin:4492388682": {
      "first_seen": "2026-11-23T21:26:01+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4492388682",
@@ -11227,7 +11521,7 @@
    "listings": {
     "ai_sweep:dc1dd1d38cca": {
      "first_seen": "2026-11-10T13:40:38+00:00",
-     "last_checked": "2026-12-08T07:41:59+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-10T13:40:38+00:00",
      "misses": 0,
      "native_id": "dc1dd1d38cca",
@@ -11382,6 +11676,41 @@
    "status": "active",
    "title": "Product Manager II - Financial Crime Operations"
   },
+  "dc6ddd05cb08": {
+   "category": "Compliance",
+   "city": "Bucharest",
+   "company": "AECOM",
+   "content_hash": "9adf65f2e3cdfefc",
+   "description": "AECOM’s Enterprise Capabilities team is looking for a Junior Water Science Specialist to join our team in Bucharest.\n\nAbout Enterprise Capabilities\n\nFundamental to our Think and Act Globally strategy and digital adoption, Enterprise Capabilities (EC) is AECOM’s primary vehicle for workshare. Operating across geographic boundaries and time-zones, EC partners with regional and Global Business Line project teams to provide technical expertise, accelerate delivery and keep AECOM competitive in the industry.\n\nWith a team of over 3000 technical professionals located across nine countries and remote technical anchors, EC teams are trusted to deliver high-quality, specialist services that help to fill capability gaps, resourcing needs and technical constraints on projects of all scopes and sizes.\n\nStart here. Grow here\n\nJob Description\n\nAccessibility Compliance Reviews\n\n• Conduct accessibility audits of websites, web applications, software, PDFs, Microsoft Office documents, and digital content. \n• Evaluate compliance against WCAG 2.1 AA and WCAG 2.2 AA success criteria. \n• Assess conformance with Section 508 requirements. \n• Support ADA Title II compliance initiatives. \n• Review accessibility requirements under EN 301 549. \n\nDocument Accessibility & Remediation\n\n• Remediate complex PDF documents for accessibility. \n• Create and repair accessible: \n• Word documents. \n• PowerPoint presentations \n• Excel workbooks \n• PDF deliverables \n• Develop document remediation guidance for project teams. \n• Verify accessibility using assistive technologies and automated testing tools. \n\nAccessibility Consulting\n\n• Advise teams on accessibility requirements throughout project lifecycles. \n• Support accessibility planning and governance activities. \n• Participate in client discussions related to accessibility compliance. \n• Assist in developing accessibility standards, templates, and best practices. \n\nReporting & Documentation\n\n• Produce detailed accessibility audit reports. \n• Develop Accessibility Conformance Reports (ACRs). \n• Contribute to VPAT documentation. \n• Prepare executive summaries and remediation roadmaps. \n• Track and communicate accessibility risk levels. \n\nQualifications\n\nExperience \n\n• 4-6+ years of professional accessibility experience. \n• Mandatory Bachelor Degree in the domain. \n• Demonstrated experience supporting accessibility compliance programs. \n• Experience conducting accessibility audits and remediation reviews. \n• Experience producing client-facing accessibility documentation. \n\nStandards Knowledge \n\nMust demonstrate working knowledge of:\n\n• WCAG 2.1 AA \n• WCAG 2.2 AA \n• Section 508 \n• ADA Title II \n\nFamiliarity with EN 301 549 is strongly preferred. Direct experience applying EN 301 549 within production, procurement, audit, or compliance environments is highly desirable.\n\nTechnical Skills\n\nExperience with:\n\n• Adobe Acrobat Pro \n• CommonLook PDF \n• Microsoft Office \n• Accessibility Insights \n• axe DevTools \n• WAVE \n• JAWS \n• NVDA \n\nKnowledge of the following is strongly preferred:\n\n• HTML \n• CSS \n• ARIA \n• Accessible forms \n• Accessible data tables \n\nAdditional Information\n\nAt AECOM, you will have freedom to grow in a world of opportunity\n\nOur Freedom to Grow hybrid working philosophy is the cornerstone of our success as a business – supporting a culture of flexibility, trust and performance at AECOM.\n\nAt AECOM, we are committed to maintaining a secure and trustworthy recruitment process and take any fraudulent hiring activity seriously. To support this commitment, all newly hired employees are required to attend an in-person Day 1 onboarding at an AECOM office location as a condition of employment.\n\nAbout AECOM\n\nAECOM is proud to offer comprehensive benefits to meet the diverse needs of our employees. Depending on your employment status, AECOM benefits may include medical, dental, vision, life, AD&D, disability benefits, paid time off, leaves of absences, voluntary benefits, perks, flexible work options, well-being resources, employee assistance program, business travel insurance, service recognition awards, retirement savings plan, and employee stock purchase plan.\n\nAECOM is the global infrastructure leader, committed to delivering a better world. As a trusted professional services firm powered by deep technical abilities, we solve our clients’ complex challenges in water, environment, energy, transportation and buildings. Our teams partner with public- and private-sector clients to create innovative, sustainable and resilient solutions throughout the project lifecycle – from advisory, planning, design and engineering to program and construction management. AECOM is a Fortune 500 firm that had revenue of $16.1 billion in fiscal year 2025. Learn more at aecom.com.\n\nWhat Makes AECOM a Great Place To Work\n\nYou will be part of a global team that champions your growth and career ambitions. Work on groundbreaking projects - both in your local community and on a global scale - that are transforming our industry and shaping the future. With cutting-edge technology and a network of experts, you’ll have the resources to make a real impact. Our award-winning training and development programs are designed to expand your technical expertise and leadership skills, helping you build the career you’ve always envisioned. Here, you’ll find a welcoming workplace built on respect, collaboration and community - where you have the freedom to grow in a world of opportunity.\n\nAs an Equal Opportunity Employer, we believe in your potential and are here to help you achieve it. All your information will be kept confidential according to EEO guidelines.",
+   "extra": {
+    "employment_type": "Full-time",
+    "seniority": "Associate"
+   },
+   "fingerprint": "aecom|senior accessibility compliance digital inclusion specialist|bucharest",
+   "first_seen": "2026-12-09T20:58:38+00:00",
+   "id": "dc6ddd05cb08",
+   "is_core": true,
+   "last_changed": "2026-12-09T20:58:38+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
+   "listings": {
+    "linkedin:4497974265": {
+     "first_seen": "2026-12-09T20:58:38+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
+     "misses": 0,
+     "native_id": "4497974265",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/senior-accessibility-compliance-digital-inclusion-specialist-at-aecom-4497974265"
+    }
+   },
+   "location": "Bucharest, Bucharest, Romania",
+   "posted": "2026-12-09",
+   "primary": "linkedin:4497974265",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "Senior Accessibility Compliance & Digital Inclusion Specialist"
+  },
   "ddcf9dc9b97f": {
    "category": "Adjacent",
    "city": "Iași",
@@ -11467,12 +11796,12 @@
    "id": "df666da312f9",
    "is_core": false,
    "last_changed": "2026-10-29T15:58:29+00:00",
-   "last_seen": "2026-11-19T21:35:58+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4455971964": {
      "first_seen": "2026-10-29T15:58:29+00:00",
      "last_checked": "2026-11-22T19:40:24+00:00",
-     "last_seen": "2026-11-19T21:35:58+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4455971964",
      "source": "linkedin",
@@ -11481,7 +11810,7 @@
     }
    },
    "location": "Iaşi, Iaşi, Romania",
-   "posted": "2026-11-14",
+   "posted": "2026-12-09",
    "primary": "linkedin:4455971964",
    "remote": false,
    "remote_ro": false,
@@ -11503,7 +11832,7 @@
    "id": "df8329a15656",
    "is_core": true,
    "last_changed": "2026-10-29T15:58:29+00:00",
-   "last_seen": "2026-11-22T19:40:24+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4479153379": {
      "first_seen": "2026-11-06T17:32:20+00:00",
@@ -11529,7 +11858,7 @@
     "linkedin:4490667757": {
      "first_seen": "2026-11-16T20:31:27+00:00",
      "last_checked": "2026-11-23T21:26:01+00:00",
-     "last_seen": "2026-11-22T19:40:24+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4490667757",
      "source": "linkedin",
@@ -11649,12 +11978,12 @@
    "id": "e0e47261868a",
    "is_core": true,
    "last_changed": "2026-11-13T22:38:15+00:00",
-   "last_seen": "2026-11-19T21:35:58+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4490755742": {
      "first_seen": "2026-11-13T22:38:15+00:00",
      "last_checked": "2026-11-22T19:40:24+00:00",
-     "last_seen": "2026-11-19T21:35:58+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4490755742",
      "source": "linkedin",
@@ -11663,7 +11992,7 @@
     }
    },
    "location": "Bucharest, Bucharest, Romania",
-   "posted": "2026-11-13",
+   "posted": "2026-12-05",
    "primary": "linkedin:4490755742",
    "remote": false,
    "remote_ro": false,
@@ -11787,12 +12116,12 @@
    "id": "e5c60aec9b76",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-11-19T21:35:58+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4482745131": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-22T19:40:24+00:00",
-     "last_seen": "2026-11-19T21:35:58+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4482745131",
      "source": "linkedin",
@@ -11811,7 +12140,7 @@
     }
    },
    "location": "Bucharest, Bucharest, Romania",
-   "posted": "2026-11-13",
+   "posted": "2026-12-04",
    "primary": "linkedin:4482745131",
    "remote": false,
    "remote_ro": false,
@@ -11957,6 +12286,7 @@
    "listings": {
     "linkedin:4495517135": {
      "first_seen": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-09T20:58:38+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4495517135",
@@ -12116,7 +12446,7 @@
    "id": "ed12128b705b",
    "is_core": false,
    "last_changed": "2026-11-10T09:50:42+00:00",
-   "last_seen": "2026-11-17T03:55:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4480240885": {
      "first_seen": "2026-11-10T09:50:42+00:00",
@@ -12127,6 +12457,15 @@
      "source": "linkedin",
      "status": "open",
      "url": "https://ro.linkedin.com/jobs/view/senior-regulatory-affairs-associate-safety-labelling-home-or-office-based-at-parexel-4480240885"
+    },
+    "linkedin:4498611466": {
+     "first_seen": "2026-12-09T20:58:38+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
+     "misses": 0,
+     "native_id": "4498611466",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/senior-regulatory-affairs-associate-safety-labelling-home-or-office-based-at-parexel-4498611466"
     }
    },
    "location": "Bucharest, Bucharest, Romania",
@@ -12296,11 +12635,11 @@
    "id": "f22ea08e0c52",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:lever:certik:f507fc48-77e7-4b1b-9a88-11e2b20fe21d": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "lever:certik:f507fc48-77e7-4b1b-9a88-11e2b20fe21d",
      "source": "ats",
@@ -12742,7 +13081,7 @@
    "id": "faba24e96b52",
    "is_core": true,
    "last_changed": "2026-12-03T13:22:45+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "hipo:274550": {
      "first_seen": "2026-12-03T13:22:45+00:00",
@@ -12752,6 +13091,24 @@
      "source": "hipo",
      "status": "open",
      "url": "https://www.hipo.ro/locuri-de-munca/locuri_de_munca/274550/Booking-Holdings/Booking-Holdings-Romania---Compliance-Associate,-Regulatory-Compliance-&-Risk-Management"
+    },
+    "linkedin:4497340504": {
+     "first_seen": "2026-12-09T20:58:38+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
+     "misses": 0,
+     "native_id": "4497340504",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/booking-holdings-romania-compliance-associate-regulatory-compliance-risk-management-at-undelucram-ro-4497340504"
+    },
+    "linkedin:4498226779": {
+     "first_seen": "2026-12-09T20:58:38+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
+     "misses": 0,
+     "native_id": "4498226779",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/booking-holdings-romania-compliance-associate-regulatory-compliance-risk-management-at-hipo-ro-4498226779"
     }
    },
    "location": "BUCURESTI, Romania",
@@ -12774,12 +13131,12 @@
    "id": "fbc4508499d7",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-11-23T21:26:01+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4465681686": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-25T12:57:46+00:00",
-     "last_seen": "2026-11-23T21:26:01+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4465681686",
      "source": "linkedin",
@@ -12788,7 +13145,7 @@
     }
    },
    "location": "Bucharest, Bucharest, Romania",
-   "posted": "2026-11-16",
+   "posted": "2026-12-08",
    "primary": "linkedin:4465681686",
    "remote": false,
    "remote_ro": false,
@@ -12807,11 +13164,11 @@
    "id": "fbc4fc0e29b3",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "ats:workable:a3b14af4-3bce-40ea-8428-cd2da77960e3": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-09T05:45:32+00:00",
+     "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "workable:a3b14af4-3bce-40ea-8428-cd2da77960e3",
      "source": "ats",
@@ -12987,9 +13344,9 @@
  "meta": {
   "ai_baseline_done": true,
   "baseline_done": true,
-  "last_run": "2026-12-09T19:14:04+00:00",
+  "last_run": "2026-12-09T20:58:38+00:00",
   "pending_alerts": [],
-  "runs": 166
+  "runs": 167
  },
  "sources": {
   "ai_sweep": {
@@ -13001,23 +13358,23 @@
   },
   "ats": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-09T05:45:32+00:00",
-   "last_count": 458,
+   "last_attempt": "2026-12-09T20:58:38+00:00",
+   "last_count": 451,
    "last_error": null,
-   "last_ok": "2026-12-09T05:45:32+00:00"
+   "last_ok": "2026-12-09T20:58:38+00:00"
   },
   "banks": {
-   "fail_streak": 0,
-   "last_attempt": "2026-12-09T05:45:32+00:00",
+   "fail_streak": 1,
+   "last_attempt": "2026-12-09T20:58:38+00:00",
    "last_count": 260,
-   "last_error": null,
+   "last_error": "RuntimeError: banks/unicredit: got 72 Romanian jobs of 96 results",
    "last_ok": "2026-12-09T05:45:32+00:00"
   },
   "hipo": {
-   "fail_streak": 0,
-   "last_attempt": "2026-12-09T05:45:32+00:00",
+   "fail_streak": 1,
+   "last_attempt": "2026-12-09T20:58:38+00:00",
    "last_count": 407,
-   "last_error": null,
+   "last_error": "only 0 results (was 407)",
    "last_ok": "2026-12-09T05:45:32+00:00"
   },
   "juridice": {
@@ -13026,31 +13383,31 @@
    "last_error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://cariere.juridice.ro/wp-json/wp/v2/posts?search=compliance&after=2026-08-15T00%3A00%3A00&per_page=100&page=1&_fields=id%2Cdate%2Clink%2Ctitle%2Ccontent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/"
   },
   "linkedin": {
-   "fail_streak": 29,
-   "last_attempt": "2026-12-09T05:45:32+00:00",
-   "last_count": 221,
-   "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=DPO&location=Romania&f_TPR=r604800&sortBy=DD&start=50'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-   "last_ok": "2026-11-26T15:17:19+00:00"
+   "fail_streak": 0,
+   "last_attempt": "2026-12-09T20:58:38+00:00",
+   "last_count": 157,
+   "last_error": null,
+   "last_ok": "2026-12-09T20:58:38+00:00"
   },
   "posturi_gov": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-09T05:45:32+00:00",
+   "last_attempt": "2026-12-09T20:58:38+00:00",
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-12-09T05:45:32+00:00"
+   "last_ok": "2026-12-09T20:58:38+00:00"
   },
   "sg": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-09T05:45:32+00:00",
-   "last_count": 80,
+   "last_attempt": "2026-12-09T20:58:38+00:00",
+   "last_count": 81,
    "last_error": null,
-   "last_ok": "2026-12-09T05:45:32+00:00"
+   "last_ok": "2026-12-09T20:58:38+00:00"
   },
   "workday": {
-   "fail_streak": 0,
-   "last_attempt": "2026-12-09T05:45:32+00:00",
+   "fail_streak": 1,
+   "last_attempt": "2026-12-09T20:58:38+00:00",
    "last_count": 939,
-   "last_error": null,
+   "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "last_ok": "2026-12-09T05:45:32+00:00"
   }
  }
