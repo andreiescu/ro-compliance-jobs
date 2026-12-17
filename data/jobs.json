@@ -51,11 +51,11 @@
    "id": "011696fdc193",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:273376": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "273376",
      "source": "hipo",
@@ -131,11 +131,11 @@
    "id": "02fd265958f7",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:272759": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "272759",
      "source": "hipo",
@@ -593,11 +593,11 @@
    "id": "0976483708dc",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:272264": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "272264",
      "source": "hipo",
@@ -706,11 +706,11 @@
    "id": "0e249de014bc",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:271855": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "271855",
      "source": "hipo",
@@ -719,7 +719,7 @@
     },
     "hipo:273394": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "273394",
      "source": "hipo",
@@ -906,12 +906,12 @@
    "id": "1273b4fe0de9",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "banks:unicredit:117156": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-12-13T17:39:12+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "unicredit:117156",
      "source": "banks",
@@ -2008,7 +2008,7 @@
    "id": "23a8437f5cb1",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "linkedin:4474327785": {
      "first_seen": "2026-10-29T15:23:53+00:00",
@@ -2042,7 +2042,7 @@
     },
     "sg:26000HW1": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "26000HW1",
      "source": "sg",
@@ -2254,11 +2254,11 @@
    "id": "2b2225db08f7",
    "is_core": false,
    "last_changed": "2026-11-03T15:08:53+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:greenhouse:okx:8176146003": {
      "first_seen": "2026-11-03T15:08:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "greenhouse:okx:8176146003",
      "source": "ats",
@@ -2368,11 +2368,11 @@
    "id": "2d0f17491417",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:273155": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "273155",
      "source": "hipo",
@@ -2400,11 +2400,11 @@
    "id": "2e0a9a1a4c46",
    "is_core": true,
    "last_changed": "2026-12-10T09:34:43+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:greenhouse:okx:8014747003": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "greenhouse:okx:8014747003",
      "source": "ats",
@@ -2947,11 +2947,11 @@
    "id": "36be4e9810d2",
    "is_core": false,
    "last_changed": "2026-12-11T20:51:27+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:274766": {
      "first_seen": "2026-12-11T20:51:27+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "274766",
      "source": "hipo",
@@ -3568,11 +3568,11 @@
    "id": "43217bce7c33",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:workable:b3367389-67f6-402d-b608-b61b3e3de018": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "workable:b3367389-67f6-402d-b608-b61b3e3de018",
      "source": "ats",
@@ -4547,11 +4547,11 @@
    "id": "57e289e50e3e",
    "is_core": true,
    "last_changed": "2026-11-06T17:32:20+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:273765": {
      "first_seen": "2026-11-06T17:32:20+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "273765",
      "source": "hipo",
@@ -4615,11 +4615,11 @@
    "id": "589c369af377",
    "is_core": true,
    "last_changed": "2026-12-15T05:05:02+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:greenhouse:okx:8016752003": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "greenhouse:okx:8016752003",
      "source": "ats",
@@ -4766,11 +4766,11 @@
    "id": "5c1f34999bcd",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:workable:19ba0dc1-d6de-47cc-89b6-146326e8d5fa": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "workable:19ba0dc1-d6de-47cc-89b6-146326e8d5fa",
      "source": "ats",
@@ -4999,11 +4999,11 @@
    "id": "60feefe478f0",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:workable:3299d4ef-e6dd-4151-8efd-d86a1f9ed6e3": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "workable:3299d4ef-e6dd-4151-8efd-d86a1f9ed6e3",
      "source": "ats",
@@ -5137,11 +5137,11 @@
    "id": "626f81ae4577",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:272449": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "272449",
      "source": "hipo",
@@ -5350,11 +5350,11 @@
    "id": "659d0e8cd590",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:270032": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "270032",
      "source": "hipo",
@@ -5536,11 +5536,11 @@
    "id": "6894c9047642",
    "is_core": false,
    "last_changed": "2026-12-03T13:22:45+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "sg:850": {
      "first_seen": "2026-12-03T13:22:45+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "850",
      "source": "sg",
@@ -5605,11 +5605,11 @@
    "id": "6abf1eb3371a",
    "is_core": true,
    "last_changed": "2026-12-08T07:41:59+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:greenhouse:okx:8225234003": {
      "first_seen": "2026-12-08T07:41:59+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "greenhouse:okx:8225234003",
      "source": "ats",
@@ -6158,11 +6158,11 @@
    "id": "7659c2c69b91",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:272394": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "272394",
      "source": "hipo",
@@ -6367,13 +6367,13 @@
    "id": "7b12266a9dba",
    "is_core": false,
    "last_changed": "2026-12-11T20:51:27+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:274208": {
      "closed_at": "2026-12-02T10:50:46+00:00",
      "first_seen": "2026-11-19T21:35:58+00:00",
      "last_checked": "2026-12-02T10:50:46+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "274208",
      "source": "hipo",
@@ -6401,11 +6401,11 @@
    "id": "7b8acbb70871",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:272715": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "272715",
      "source": "hipo",
@@ -6686,11 +6686,11 @@
    "id": "810b3a58c993",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:workable:1d6caa00-9865-420f-a435-c2920e203166": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "workable:1d6caa00-9865-420f-a435-c2920e203166",
      "source": "ats",
@@ -6834,11 +6834,11 @@
    "id": "81a6cbdbd763",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:workable:ae54ff75-321f-435b-bf1b-532d49d8ccfc": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "workable:ae54ff75-321f-435b-bf1b-532d49d8ccfc",
      "source": "ats",
@@ -7230,11 +7230,11 @@
    "id": "8575a115b67e",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "banks:raiffeisen:3881": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "raiffeisen:3881",
      "source": "banks",
@@ -7423,12 +7423,12 @@
    "id": "8942369cced4",
    "is_core": true,
    "last_changed": "2026-12-09T20:58:38+00:00",
-   "last_seen": "2026-12-16T01:12:57+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:274551": {
      "first_seen": "2026-12-12T11:04:43+00:00",
      "last_checked": "2026-12-16T12:22:48+00:00",
-     "last_seen": "2026-12-16T01:12:57+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "274551",
      "source": "hipo",
@@ -7750,11 +7750,11 @@
    "id": "8ea893db937e",
    "is_core": false,
    "last_changed": "2026-11-27T18:59:15+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "sg:503": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "503",
      "source": "sg",
@@ -7763,7 +7763,7 @@
     },
     "sg:510": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "510",
      "source": "sg",
@@ -7772,7 +7772,7 @@
     },
     "sg:520": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "520",
      "source": "sg",
@@ -8152,11 +8152,11 @@
    "id": "94510c00ff9c",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:lever:certik:0b497f25-210b-408e-b2c3-e005c841d867": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "lever:certik:0b497f25-210b-408e-b2c3-e005c841d867",
      "source": "ats",
@@ -8579,11 +8579,11 @@
    "id": "995bc545c42b",
    "is_core": true,
    "last_changed": "2026-11-25T22:33:32+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "sg:399": {
      "first_seen": "2026-11-25T22:33:32+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "399",
      "source": "sg",
@@ -8592,7 +8592,7 @@
     },
     "sg:836": {
      "first_seen": "2026-12-02T10:50:46+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "836",
      "source": "sg",
@@ -8997,13 +8997,13 @@
    "id": "a84c0a2630cc",
    "is_core": true,
    "last_changed": "2026-12-08T07:41:59+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:greenhouse:okx:8016694003": {
      "closed_at": "2026-11-18T13:59:35+00:00",
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-18T13:59:35+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "greenhouse:okx:8016694003",
      "source": "ats",
@@ -9103,11 +9103,11 @@
    "id": "aa0a8413f236",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:greenhouse:okx:7998993003": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "greenhouse:okx:7998993003",
      "source": "ats",
@@ -9245,11 +9245,11 @@
    "id": "ad455b50c031",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:272945": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "272945",
      "source": "hipo",
@@ -9675,11 +9675,11 @@
    "id": "b7c15d223cb8",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:teamtailor:worksterjobs:6673103": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "teamtailor:worksterjobs:6673103",
      "source": "ats",
@@ -9823,11 +9823,11 @@
    "id": "ba0e44242fe9",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:teamtailor:worksterjobs:6673100": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "teamtailor:worksterjobs:6673100",
      "source": "ats",
@@ -9925,11 +9925,11 @@
    "id": "bad4982dd52e",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:greenhouse:okx:8012599003": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "greenhouse:okx:8012599003",
      "source": "ats",
@@ -9994,13 +9994,13 @@
    "id": "bc1193d0c473",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:272925": {
      "closed_at": "2026-11-08T07:22:26+00:00",
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-08T07:22:26+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "272925",
      "source": "hipo",
@@ -10477,11 +10477,11 @@
    "id": "c66d1785f9be",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:272705": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "272705",
      "source": "hipo",
@@ -10806,6 +10806,38 @@
    "status": "active",
    "title": "Sr. Counsel - Compliance"
   },
+  "ca975cd4cf3a": {
+   "category": "Compliance",
+   "city": "Romania",
+   "company": "Volga Partners",
+   "content_hash": "2ca8f2342f067579",
+   "description": "About the Opportunity \nVolga Partners is seeking knowledgeable Human Resources, Labor Law, and Payroll Compliance professionals with specialized expertise in the employment regulations, labor laws, payroll administration, statutory benefits, and HR compliance practices of their country of expertise to support an upcoming Artificial Intelligence (AI) content evaluation pilot. We are recruiting across multiple languages and markets, as listed below. \nWe are recruiting Subject Matter Experts (SMEs) who are proficient in one of the languages listed below and have relevant educational backgrounds and/or professional experience in the associated country (the “target country”) to review specialized HR and payroll content, validate employment-related communications, assess payroll calculations and supporting documentation, identify inaccuracies, and ensure AI-generated outputs meet established quality standards and accurately reflect the target country's regulatory and professional frameworks. \nCandidates must have completed relevant education in the target country and/or obtained relevant professional work experience in the target country, and must be proficient in the corresponding language. Candidates must currently reside and perform all project-related work outside of the target country. \n\nWe are currently recruiting SMEs in the following languages and associated countries: \n• Arabic (Egypt) — Egypt \n• Bengali — India \n• Chinese — China (Mainland) \n• French — France \n• Hindi — India \n• Indonesian — Indonesia \n• Italian — Italy \n• Japanese — Japan \n• Korean — South Korea \n• Marathi — India \n• Portuguese (Brazil) — Brazil \n• Russian — Russia \n• Spanish (Mexico) — Mexico \n• Spanish (Spain) — Spain \n• Tamil — India \n• Telugu — India \n• Vietnamese — Vietnam \n\nThis is not a traditional human resources, payroll administration, employment law, or labor relations position. Instead, you will apply your professional expertise to evaluate AI-generated HR and payroll information, verify regulatory interpretations, assess employment-related communications, validate payroll deliverables, and provide structured feedback to improve the accuracy and reliability of AI-generated content. \nPrior AI evaluation experience is not required. Your professional knowledge, research abilities, analytical judgment, and domain expertise are what matter most. \n\nAreas of Expertise We're Seeking \nWe are recruiting professionals with knowledge and experience in one or more of the following areas of labor law, human resources, and payroll compliance in the target country: \n\n1. Labor Law and Employment Compliance \nProfessionals with experience interpreting, implementing, and assessing compliance with the target country's labor laws, employment regulations, and workplace requirements. \n\nRelevant expertise may include: \n• Interpretation and application of labor laws, employment regulations, and applicable national and local employment requirements. \n• Knowledge of the target country's primary labor and employment statutes and relevant implementing regulations. \n• Employment contracts, employment classifications, probationary periods, contract renewals, and employment terms. \n• Working hours, overtime requirements, rest periods, and statutory holiday entitlements. \n• Employment termination, resignation, notice requirements, and economic compensation or severance obligations. \n• Statutory leave entitlements, including annual leave, sick leave, maternity leave, and other applicable protected leave provisions. \n• Employee rights, employer obligations, workplace policies, and employment-related protections. \n• Labor disputes, grievance procedures, disciplinary processes, and employment-related compliance risks. \n• Identification of noncompliant employment practices, unsupported regulatory interpretations, and procedural inconsistencies. \n\n2. Payroll Administration, Compensation, and Wage Compliance \nProfessionals with experience managing, reviewing, or overseeing payroll operations, employee compensation, wage calculations, and statutory payroll requirements within the target country. \nRelevant expertise may include: \n• Payroll administration processes and statutory payroll requirements in the target country. \n• Gross-to-net payroll calculations, salary administration, allowances, bonuses, and other compensation components. \n• Minimum wage requirements and applicable regional wage standards. \n• Overtime calculations, holiday pay, leave-related compensation, and wage deductions. \n• Payroll proration for new hires, departing employees, unpaid leave, and changes in compensation. \n• Individual income tax withholding requirements and payroll-related tax calculations. \n• Payroll reconciliation, salary adjustments, retroactive payments, and final wage calculations. \n• Economic compensation, severance calculations, and termination-related payments. \n• Payroll documentation, payslip accuracy, payment schedules, and supporting financial records. \n• Identification of payroll calculation errors, unauthorized deductions, incorrect assumptions, and compliance concerns. \n\n3. Statutory Benefits, Social Insurance, and Related Fund Compliance \nProfessionals with experience administering or reviewing the target country's statutory employee benefits, employer contribution requirements, and payroll-related social security obligations. \nRelevant expertise may include: \n• The target country's statutory social insurance framework, including pension, medical, unemployment, work-related injury, and maternity insurance, where applicable. \n• Statutory housing, savings, or provident fund requirements, where applicable, and employer and employee contribution obligations. \n• Social insurance and related statutory fund contribution calculations. \n• Applicable contribution rates, contribution bases, minimum and maximum thresholds, and regional variations. \n• Employee eligibility, enrollment, contribution adjustments, and termination-related administrative processes. \n• Coordination of statutory benefits with payroll administration and employment requirements. \n• Identification of incorrect contribution calculations, missing statutory payments, and unsupported exemptions. \n• Verification of national, provincial, and municipal requirements applicable to statutory benefits and employer obligations. \n\n4. Human Resources Communications, Policies, and Employment Documentation \nProfessionals with experience developing, reviewing, or implementing employee communications, HR policies, employment documentation, and compliance-related procedures within the target country. \nRelevant expertise may include: \n• Drafting and reviewing employment contracts, offer letters, compensation notices, and employment-related correspondence. \n• Review of employee handbooks, workplace policies, internal HR procedures, and employment-related guidelines. \n• Employee communications concerning compensation, payroll adjustments, statutory benefits, leave entitlements, and employment changes. \n• Employment termination notices, disciplinary communications, resignation acknowledgments, and separation documentation. \n• Communication of statutory employment rights, employer obligations, and workplace expectations. \n• Evaluation of HR communications for factual accuracy, regulatory alignment, professional tone, clarity, and completeness. \n• Identification of misleading statements, unsupported employment commitments, missing regulatory disclosures, and potentially noncompliant language. \n• Appropriate handling of confidential employee information, personnel records, and payroll-related documentation. \n\n5. Labor and Payroll Regulatory Research, Quality Assurance, and Technical Validation \nProfessionals with experience conducting employment compliance reviews, payroll audits, regulatory research, and technical validation of HR and payroll deliverables. \n\nRelevant expertise may include: \n• Research and interpretation of target-country labor laws, payroll regulations, official announcements, and administrative guidance. \n• Research using authoritative government and regulatory sources of the target country, including national and local human resources and social security authorities, taxation authorities, and statutory fund administration bodies. \n• Verification of labor regulations, minimum wage standards, statutory contribution requirements, and payroll-related policies applicable to specific dates, jurisdictions, and employment circumstances. \n• Identification of regulatory amendments, effective dates, transitional provisions, and regional variations. \n• Differentiation between national employment regulations and provincial or municipal requirements. \n• Review and validation of payroll workbooks, compensation models, calculation methodologies, and supporting documentation. \n• Evaluation of HR compliance documentation, payroll deliverables, reference responses, and quality assurance rubrics. \n• Identification of missing information, unsupported assumptions, calculation discrepancies, and potential compliance gaps. \n• Independent technical review and project-level sign-off on payroll calculations, employment-related communications, and supporting reference outputs. \n\nKey Responsibilities \nAs a Labor & Payroll Compliance SME, you will apply your professional knowledge to assess domain-specific information and ensure the accuracy, relevance, and quality of project outputs. \n• Evaluate Domain Content: Review AI-generated information related to target-country labor laws, employment regulations, human resources practices, payroll administration, and statutory benefits for factual accuracy, completeness, and consistency. \n• Assess Analytical Reasoning: Evaluate explanations, employment-related conclusions, payroll calculation methodologies, and regulatory interpretations for accuracy and alignment with applicable target-country laws, regulations, and established professional practices. \n• Verify Authoritative Sources: Research and validate information using official government publications of the target country, labor regulations, employment laws, taxation guidance, social insurance requirements, and other authoritative references. \n• Evaluate Regulatory Applicability: Determine whether cited labor laws, payroll regulations, statutory benefit requirements, and employment policies are applicable to the jurisdiction, reporting period, employment classification, or circumstances being evaluated. \n• Validate Historical and Regional Requirements: Verify that employment regulations, minimum wage standards, statutory contribution rates, payroll requirements, and other applicable policies reflect the appropriate effective dates and geographic jurisdictions. \n• Identify Errors and Inconsistencies: Recognize inaccurate statements, outdated regulatory information, incorrect payroll calculations, unsupported employment interpretations, missing statutory obligations, and potential compliance concerns. \n• Apply Specialty-Specific Expertise: Assess content against the employment regulations, payroll requirements, statutory benefit obligations, and professional HR practices relevant to your area of expertise. \n• Review and Validate HR Communications: Evaluate AI-generated employment-related correspondence, HR notices, employee communications, workplace policies, and supporting documentation for regulatory accuracy, clarity, appropriateness, and completeness. \n• Review Payroll Calculations and Deliverables: Evaluate salary calculations, overtime payments, wage deductions, tax withholding, statutory contributions, leave-related compensation, severance calculations, and supporting payroll documentation. \n• Assess Payroll Reconciliation and Supporting Documentation: Review payroll workbooks, formulas, calculation methodologies, employee compensation records, and reconciliation models to identify discrepancies, unsupported adjustments, and missing information. \n• Evaluate Employment Compliance Risks: Identify potentially noncompliant employment practices, incorrect classifications, missing procedural requirements, unauthorized deductions, and inappropriate interpretations of employer or employee obligations. \n• Maintain Evidence-Based Evaluation Standards: Identify missing information and clearly communicate limitations without fabricating employee records, payroll figures, employment circumstances, regulatory references, or supporting documentation. \n• Provide Technical Validation and Sign-Off: Where required, independently review and provide project-level technical approval of payroll deliverables, HR communications, compliance assessments, and supporting reference outputs within your area of professional expertise. \n• Develop and Review Reference Content: Create or evaluate employment-related scenarios, payroll examples, HR communications, reference responses, and supporting explanations that accurately reflect applicable regulations and professional standards. \n• Review Output Quality: Evaluate completed work against project-specific guidelines, scoring criteria, evaluation rubrics, and established quality standards. \n• Provide Structured Feedback: Clearly document findings, explain identified issues, and recommend appropriate corrections supported by authoritative references and established professional practices. \n• Complete Independent Evaluations: Perform assigned tasks through designated online platforms while meeting project deadlines and maintaining confidentiality. \n\nWhat Makes a Strong Candidate \nIdeal candidates bring specialized knowledge of the target country's labor and employment regulations, payroll administration practices, statutory benefits, and HR compliance requirements, along with sound professional judgment and a demonstrated ability to evaluate complex information objectively. \n\nStrong candidates typically have: \n• Obtained relevant educational qualifications and/or professional work experience in the target country. \n• Maintained current professional knowledge of target-country labor laws, employment regulations, payroll requirements, statutory benefits, and relevant regulatory developments. \n• Independently reviewed employment contracts, HR policies, employee communications, payroll calculations, compensation records, statutory contribution schedules, or employment-related documentation. \n• Applied analytical reasoning to identify inaccurate information, payroll calculation errors, unsupported employment interpretations, regulatory inconsistencies, or missing information. \n• Conducted research using original-language government publications, labor regulations, administrative guidance, and other authoritative sources. \n• Demonstrated the ability to identify which labor regulations, payroll requirements, or statutory contribution policies apply to specific geographic jurisdictions, effective dates, and employment circumstances. \n• Recognized differences between national employment requirements and provincial or municipal regulations, including regional variations in minimum wages, statutory benefits, and contribution requirements. \n• Evaluated payroll calculations, compensation structures, statutory deductions, and supporting documentation for mathematical accuracy, regulatory alignment, and procedural completeness. \n• Reviewed employment-related communications to ensure they accurately reflect applicable employee rights, employer obligations, and established HR practices. \n• Identified gaps in payroll documentation or employment-related information and clearly communicated limitations without making unsupported assumptions or fabricating information. \n• Demonstrated an understanding of the professional boundaries associated with HR compliance reviews, payroll validation, employment-related decision-making, and legal interpretations. \n• Clearly communicated complex employment and payroll findings and supported conclusions with authoritative references. \n• Demonstrated objectivity and sound professional judgment when evaluating sensitive employment-related scenarios and confidential personnel information. \n• Worked effectively with structured review processes, payroll workbooks, evaluation rubrics, digital documentation, and detailed evaluation guidelines. \n• Maintained accuracy, professional integrity, and confidentiality while meeting established deadlines. \n\nCompensation & Project Structure \nProposed hourly compensation: To be determined based on candidate location, professional qualifications, relevant experience, technical expertise, and project requirements. \n• Morocco, Tunisia, Romania: $18 to $28\n\nCompensation will take into consideration the candidate's level of professional experience, knowledge of target-country labor and payroll regulations, relevant professional qualifications, and ability to independently validate complex HR and payroll deliverables. \nCompensation rates are subject to final client approval. \nThis is a remote, task-based opportunity for independent contractors (not an employment position), with assignments offered according to project needs and availability. Workloads may vary, and consistent hours or ongoing assignments are not guaranteed. \n\nProject Details \n• Engagement Type: Freelance / Project-Based \n• Work Arrangement: Fully Remote \n• Geographic Requirement: Candidates must currently reside and perform project work outside of the target country. \n• Regional Expertise Requirement: Relevant education obtained in the target country and/or professional work experience in the target country. \n• Target Experience: Qualified HR, Labor Compliance, and Payroll professionals with demonstrated hands-on experience and current working knowledge relevant to the specialty. \n• Domain: Human Resources, Labor Law & Payroll Compliance — Multilingual, by country (see language table) \n• Specialty: Labor & Payroll Compliance Specialist \n• Areas of Expertise: Labor Law and Employment Compliance; Payroll Administration, Compensation, and Wage Compliance; Statutory Benefits, Social Insurance, and Related Fund Compliance; Human Resources Communications, Policies, and Employment Documentation; Labor and Payroll Regulatory Research, Quality Assurance, and Technical Validation \n• Project Type: Initial Pilot \n• Language: English, with the ability to independently research and interpret original-language materials in the target language. \n• Schedule: Based on project requirements and candidate availability. \n\nCandidates may be asked to provide their hourly compensation expectations, current country of residence, general availability, LinkedIn profile, relevant professional qualifications, educational background, and details of their target-country professional experience. \nSpecific project timelines, assessment requirements, and onboarding details will be communicated as they are confirmed. \n\nWhy Join Volga Partners? \n• Apply Your Expertise in a New Way — Use your specialized knowledge of target-country labor laws, human resources practices, payroll administration, and employment compliance to contribute to emerging AI evaluation projects. \n• Earn Supplemental Income — This freelance opportunity allows qualified professionals to earn supplemental income while applying their specialized professional knowledge to task-based assignments. \n• Leverage Your Regional Expertise Internationally — Apply the education, professional qualifications, and experience you have developed in the target country while working remotely from your current country of residence. \n• Help Improve AI Accuracy — Your evaluations will help improve the reliability, accuracy, and quality of AI-generated information related to employment regulations, HR communications, payroll calculations, and statutory benefits. \n• Contribute to Responsible AI Development — Help ensure AI systems provide accurate, well-supported, and contextually appropriate information when addressing the target country's complex labor laws, payroll requirements, employment practices, and regulatory frameworks. \n• Explore Emerging Technology — Gain exposure to AI content evaluation and related technologies while applying the professional expertise you have developed throughout your career. \n\nBring Your Expertise to the Future of AI \nJoin Volga Partners and help improve the accuracy and reliability of AI-generated human resources, employment compliance, and payroll information. \nApply today to be considered for upcoming Labor & Payroll Compliance SME AI Evaluation opportunities! \nRequired Qualifications \n• Target-Country Educational or Professional Background: Relevant educational qualifications obtained in the target country and/or demonstrated professional work experience in the target country within human resources, labor relations, employment law, payroll administration, compensation and benefits, or a related discipline. \n• Current Geographic Location: Candidates must currently reside outside of the target country and be able to complete all project-related assignments remotely from outside the target country. \n• Professional Experience: Demonstrated hands-on professional experience in human resources, labor and employment compliance, payroll administration, compensation and benefits, or a related specialty in the target country, appropriate to the complexity of the assigned project tasks. \n• Educational Background: Relevant academic qualifications in Human Resources Management, Labor Relations, Employment Law, Business Administration, Accounting, Finance, or a related discipline, or equivalent professional experience. \n• Domain-Specific Expertise: Demonstrated practical knowledge of the target country's employment regulations, labor laws, payroll administration requirements, statutory benefits, and employer compliance obligations. \n• Current Regulatory Knowledge: Active, up-to-date working knowledge of the target country's labor laws, payroll regulations, statutory contribution requirements, and employment-related compliance practices, regardless of the candidate's current country of residence. \n• Payroll Administration Expertise: Demonstrated ability to review, validate, and reconcile payroll calculations, including employee compensation, overtime, deductions, statutory contributions, and applicable payroll-related tax withholding. \n• HR Communications Expertise: Ability to assess employment-related correspondence, HR policies, employee notices, and other documentation for regulatory accuracy, professional appropriateness, and procedural completeness. \n• Regulatory Interpretation: Ability to interpret and apply target-country labor laws, employment regulations, payroll requirements, administrative guidance, and local policies within the appropriate context. \n• Regional Regulatory Understanding: Ability to recognize and evaluate differences in employment requirements, minimum wage standards, social insurance contributions, and related statutory fund obligations across the target country's regions, provinces, states, or municipalities, where applicable. \n• Analytical Ability: Ability to evaluate complex HR and payroll documentation, assess financial calculations and employment-related scenarios, and identify inaccuracies, inconsistencies, unsupported assumptions, or missing information. \n• Research and Verification: Demonstrated ability to independently research and validate information using authoritative government publications of the target country, regulatory sources, employment laws, and official guidance. \n• Target Language Proficiency: Strong written reading and comprehension skills in the target language, sufficient to independently interpret original-language labor regulations, government publications, payroll-related guidance, and technical HR documentation. \n• English Communication: Strong written English skills, with the ability to clearly explain complex employment regulations, payroll calculations, compliance findings, and professional assessments. Project evaluations and structured feedback will be completed in English. \n• Attention to Detail: Ability to review complex employment and payroll information accurately, identify discrepancies, and consistently apply established evaluation standards. \n• Technical Proficiency: Comfort using spreadsheets, payroll workbooks, digital documentation, web-based research platforms, HR information systems, and online collaboration tools. \n• Independent Work: Ability to follow detailed project guidelines, complete assignments remotely, and meet established quality expectations. \n\nPreferred Qualifications \n• Current or previous professional experience with a target-country organization, multinational corporation, HR consulting firm, payroll service provider, employment law advisory firm, or professional services organization. \n• Professional experience in roles such as HR Manager, Payroll Manager, Labor Compliance Manager, Employment Compliance Specialist, Compensation and Benefits Manager, HR Operations Manager, or Labor Relations Specialist. \n• Recognized professional qualifications in human resources management, payroll administration, labor relations, employment law, compensation and benefits, or a related discipline, including relevant target-country qualifications or international certifications such as SHRM-CP, SHRM-SCP, PHR, SPHR, or Global Professional in Human Resources (GPHR), where applicable. \n• Experience supporting target-country employees or business entities while working internationally or within cross-border HR, payroll, or employment compliance functions. \n• Experience managing or overseeing payroll administration, employee compensation, statutory benefits, social insurance, statutory housing or savings fund contributions, or payroll compliance reviews. \n• Experience conducting payroll audits, employment compliance assessments, internal HR reviews, or statutory benefits reconciliations. \n• Experience drafting, reviewing, or implementing employment contracts, employee handbooks, workplace policies, disciplinary communications, termination documentation, or compensation-related correspondence. \n• Experience researching labor regulations, regional employment requirements, statutory contribution policies, and historical changes to payroll or employment regulations. \n• Familiarity with official publications and regulatory guidance issued by the target country's labor, social security, and taxation authorities, as well as relevant regional or local authorities. \n• Experience distinguishing national statutory requirements, local employment regulations, official administrative guidance, organizational policies, and established professional practices. \n• Experience evaluating employment termination scenarios, economic compensation calculations, final payroll requirements, and statutory leave obligations. \n• Advanced proficiency in Microsoft Excel or similar spreadsheet applications, including payroll calculations, formula validation, reconciliation, and structured data analysis. \n• Experience using Human Resources Information Systems (HRIS), Human Capital Management (HCM) platforms, payroll administration software, or Enterprise Resource Planning (ERP) systems. \n• Experience reviewing documentation for factual accuracy, mathematical accuracy, regulatory alignment, completeness, and consistency. \n• Experience developing or reviewing HR reference materials, technical training documentation, assessment criteria, scoring rubrics, or quality assurance frameworks. \n• Background in employment compliance research, labor relations, payroll quality assurance, HR policy development, or professional advisory services. \n• Ability to communicate complex target-country employment regulations, HR practices, and payroll requirements accurately in both the target language and English. \n• Previous exposure to AI-assisted HR research, payroll technology, regulatory technology, or AI content evaluation. \n• Prior AI evaluation experience is beneficial but not required.",
+   "extra": {},
+   "fingerprint": "volga partners|french labor payroll hr compliance specialist sme ai evaluator|romania",
+   "first_seen": "2026-12-17T02:23:34+00:00",
+   "id": "ca975cd4cf3a",
+   "is_core": true,
+   "last_changed": "2026-12-17T02:23:34+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
+   "listings": {
+    "ats:workable:74db237c-329f-4143-bf2f-cd5180703600": {
+     "first_seen": "2026-12-17T02:23:34+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
+     "misses": 0,
+     "native_id": "workable:74db237c-329f-4143-bf2f-cd5180703600",
+     "source": "ats",
+     "status": "open",
+     "url": "https://jobs.workable.com/view/fqW7qkPZiRmaRmWUfr5ahL/remote-french-labor-%26-payroll-hr-compliance-specialist-(sme)---ai-evaluator-in-romania-at-volga-partners"
+    }
+   },
+   "location": "Remote (Romania)",
+   "posted": "2026-12-17",
+   "primary": "ats:workable:74db237c-329f-4143-bf2f-cd5180703600",
+   "remote": true,
+   "remote_ro": true,
+   "status": "active",
+   "title": "French Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator"
+  },
   "caf0c301fdc4": {
    "category": "Adjacent",
    "city": "Romania",
@@ -10859,7 +10891,7 @@
     "ats:workable:2595d782-70d8-41fe-8c4c-538e02cac835": {
      "first_seen": "2026-12-15T05:05:02+00:00",
      "last_seen": "2026-12-16T21:44:09+00:00",
-     "misses": 0,
+     "misses": 1,
      "native_id": "workable:2595d782-70d8-41fe-8c4c-538e02cac835",
      "source": "ats",
      "status": "open",
@@ -11131,11 +11163,11 @@
    "id": "d1ab3fb2cf1a",
    "is_core": true,
    "last_changed": "2026-11-16T09:44:14+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:greenhouse:okx:8203038003": {
      "first_seen": "2026-11-13T07:58:08+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "greenhouse:okx:8203038003",
      "source": "ats",
@@ -11595,11 +11627,11 @@
    "id": "d807ff3c1307",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:lever:certik:195d8b69-830c-44f5-b8d3-61acce919766": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "lever:certik:195d8b69-830c-44f5-b8d3-61acce919766",
      "source": "ats",
@@ -11948,7 +11980,7 @@
    "id": "dc031993ce11",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:273119": {
      "closed_at": "2026-11-11T06:18:30+00:00",
@@ -11963,7 +11995,7 @@
     },
     "hipo:273991": {
      "first_seen": "2026-11-17T03:55:32+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "273991",
      "source": "hipo",
@@ -12170,11 +12202,11 @@
    "id": "df00e5b4c6f7",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:272399": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "272399",
      "source": "hipo",
@@ -13080,11 +13112,11 @@
    "id": "f22ea08e0c52",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:lever:certik:f507fc48-77e7-4b1b-9a88-11e2b20fe21d": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "lever:certik:f507fc48-77e7-4b1b-9a88-11e2b20fe21d",
      "source": "ats",
@@ -13267,11 +13299,11 @@
    "id": "f6138a47738e",
    "is_core": true,
    "last_changed": "2026-11-12T18:57:54+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:273924": {
      "first_seen": "2026-11-12T18:57:54+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "273924",
      "source": "hipo",
@@ -13337,11 +13369,11 @@
    "id": "f7c646bc7266",
    "is_core": true,
    "last_changed": "2026-12-08T07:41:59+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:274646": {
      "first_seen": "2026-12-08T07:41:59+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "274646",
      "source": "hipo",
@@ -13535,11 +13567,11 @@
    "id": "faba24e96b52",
    "is_core": true,
    "last_changed": "2026-12-03T13:22:45+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:274550": {
      "first_seen": "2026-12-03T13:22:45+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "274550",
      "source": "hipo",
@@ -13620,11 +13652,11 @@
    "id": "fbc4fc0e29b3",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T21:44:09+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "ats:workable:a3b14af4-3bce-40ea-8428-cd2da77960e3": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-16T21:44:09+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "workable:a3b14af4-3bce-40ea-8428-cd2da77960e3",
      "source": "ats",
@@ -13702,13 +13734,13 @@
    "id": "fd4b8ea8113a",
    "is_core": true,
    "last_changed": "2026-11-20T20:17:31+00:00",
-   "last_seen": "2026-12-16T12:22:48+00:00",
+   "last_seen": "2026-12-17T02:23:34+00:00",
    "listings": {
     "hipo:269673": {
      "closed_at": "2026-11-08T07:22:26+00:00",
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-08T07:22:26+00:00",
-     "last_seen": "2026-12-16T12:22:48+00:00",
+     "last_seen": "2026-12-17T02:23:34+00:00",
      "misses": 0,
      "native_id": "269673",
      "source": "hipo",
@@ -13835,9 +13867,9 @@
  "meta": {
   "ai_baseline_done": true,
   "baseline_done": true,
-  "last_run": "2026-12-16T21:44:09+00:00",
+  "last_run": "2026-12-17T02:23:34+00:00",
   "pending_alerts": [],
-  "runs": 185
+  "runs": 186
  },
  "sources": {
   "ai_sweep": {
@@ -13849,24 +13881,24 @@
   },
   "ats": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-16T21:44:09+00:00",
-   "last_count": 446,
+   "last_attempt": "2026-12-17T02:23:34+00:00",
+   "last_count": 447,
    "last_error": null,
-   "last_ok": "2026-12-16T21:44:09+00:00"
+   "last_ok": "2026-12-17T02:23:34+00:00"
   },
   "banks": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-16T21:44:09+00:00",
+   "last_attempt": "2026-12-17T02:23:34+00:00",
    "last_count": 272,
    "last_error": null,
-   "last_ok": "2026-12-16T21:44:09+00:00"
+   "last_ok": "2026-12-17T02:23:34+00:00"
   },
   "hipo": {
-   "fail_streak": 1,
-   "last_attempt": "2026-12-16T21:44:09+00:00",
-   "last_count": 399,
-   "last_error": "only 0 results (was 399)",
-   "last_ok": "2026-12-16T12:22:48+00:00"
+   "fail_streak": 0,
+   "last_attempt": "2026-12-17T02:23:34+00:00",
+   "last_count": 403,
+   "last_error": null,
+   "last_ok": "2026-12-17T02:23:34+00:00"
   },
   "juridice": {
    "fail_streak": 1,
@@ -13874,29 +13906,29 @@
    "last_error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://cariere.juridice.ro/wp-json/wp/v2/posts?search=compliance&after=2026-08-15T00%3A00%3A00&per_page=100&page=1&_fields=id%2Cdate%2Clink%2Ctitle%2Ccontent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/"
   },
   "linkedin": {
-   "fail_streak": 2,
-   "last_attempt": "2026-12-16T21:44:09+00:00",
+   "fail_streak": 3,
+   "last_attempt": "2026-12-17T02:23:34+00:00",
    "last_count": 239,
-   "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=AML&location=Romania&f_TPR=r604800&sortBy=DD&start=30'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+   "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=compliance&location=Romania&f_TPR=r604800&sortBy=DD&start=20'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "last_ok": "2026-12-16T01:12:57+00:00"
   },
   "posturi_gov": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-16T21:44:09+00:00",
+   "last_attempt": "2026-12-17T02:23:34+00:00",
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-12-16T21:44:09+00:00"
+   "last_ok": "2026-12-17T02:23:34+00:00"
   },
   "sg": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-16T21:44:09+00:00",
+   "last_attempt": "2026-12-17T02:23:34+00:00",
    "last_count": 81,
    "last_error": null,
-   "last_ok": "2026-12-16T21:44:09+00:00"
+   "last_ok": "2026-12-17T02:23:34+00:00"
   },
   "workday": {
-   "fail_streak": 12,
-   "last_attempt": "2026-12-16T21:44:09+00:00",
+   "fail_streak": 13,
+   "last_attempt": "2026-12-17T02:23:34+00:00",
    "last_count": 939,
    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "last_ok": "2026-12-09T05:45:32+00:00"
