@@ -51,11 +51,11 @@
    "id": "011696fdc193",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:273376": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "273376",
      "source": "hipo",
@@ -131,11 +131,11 @@
    "id": "02fd265958f7",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:272759": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "272759",
      "source": "hipo",
@@ -172,6 +172,15 @@
      "source": "linkedin",
      "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/data-protection-expert-%40ing-hubs-romania-at-ing-hubs-romania-4490342892"
+    },
+    "linkedin:4502076670": {
+     "first_seen": "2026-12-19T07:54:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
+     "misses": 0,
+     "native_id": "4502076670",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/data-protection-expert-%40ing-hubs-romania-at-ing-hubs-romania-4502076670"
     },
     "workday:ing:REQ-10122512": {
      "first_seen": "2026-10-29T15:23:53+00:00",
@@ -394,6 +403,41 @@
    "status": "active",
    "title": "Regulatory Affairs Consultant - CMC plasma products (home or office based)"
   },
+  "06ce4f088432": {
+   "category": "AML / KYC / FinCrime",
+   "city": "Bucharest",
+   "company": "SCOR",
+   "content_hash": "f4df5a46bb45e339",
+   "description": "The Procurement Department plays a strategic role in ensuring that the company acquires goods and services in a cost‑effective, compliant, and sustainable manner. Its mission is to support all business units by providing robust purchasing processes, managing third‑party risks, and optimizing supplier relationships.\nAs a leading global reinsurer, SCOR offers its clients a diversified and innovative range of reinsurance and insurance solutions and services to control and manage risk. Applying \"The Art & Science of Risk,\" SCOR uses its industry-recognized expertise and cutting-edge financial solutions to serve its clients and contribute to the welfare and resilience of society in around 160 countries worldwide.\nWorking at SCOR means engaging with some of the best minds in the industry - actuaries, data scientists, underwriters, risk modelers, engineers, and many others - as we work together to find solutions to pressing challenges facing societies.\nAs an international company, our common culture is defined by \"The SCOR Way.\" Serving both to build momentum that drives the Group forward and as a compass to guide our actions and choices, The SCOR Way is anchored by five core values, reflecting the input of employees at all levels of the Group. We care about clients, people, and societies. We perform with integrity. We act with courage. We encourage open minds. And we thrive through collaboration.\nSCOR supports inclusion and the diversity of talents, and all positions are open to people with disabilities.\nThe Vendor Due Diligence & Contract Management Specialist ensures: \n- Third Parties vendors contract management of SCOR group, in more than 13 countries worldwide, and through a centralized approach. \n\n- He/she enforces efficient contract processing, which involves creating & updating contracts, collecting missing data and ensuring data quality through a strong alignment for complex contracts (mainly IT contracts) with Category Managers located in Paris, and with the P2P Order Managers located in Bucharest. \n\n- The operational management of the Procurement vendors assessments for all the SCOR group vendors (3000 vendors) which consist in 2 key assessments for each vendor: the creation of a sanctions, reputation & human rights vendor report through an AI agent, and the regulatory assessments and follow up of each vendor through the \"Approval\" tool. \n\nThe position requires compliance with company policies & regulatory requirements, and rigor to support documentation accuracy. \nThey strongly cooperates with the TPRM (Third Party Risk Management) team to support regulatory requirements and reports on contracts, but also with the Compliance team for vendors assessments ((Know Your Supplier requirements - KYS) \nTOOLS to be used: Easypics (contract database tool), Approval, Bridger and Orbis (regulatory vendors assessment tools), AI agents, SAP Ariba, Microsoft Pack Office. \nMost of contracts tackle IT and Consulting commodities, but as Data, General Services and HR services. \nResponsibilities\n\n⁠⁠⁠⁠⁠⁠⁠Global contract database monitoring\n• Create contracts in the Easypics contract database tool• Collect information and documents from different sources related to each PO & signed contract\n• Check data quality & consistency for each contract\n\n• Align with Category Managers/business owners/TPRM team for missing or non-qualitative information, where relevant\n\n• Create the contract in Easypics and upload required documents, or update contracts for amendments \n\n• Monitor contracts created in the contract database tool • Build and extract reports from Easypics for business owners or local Head of Operations \n• Perform follow up of \"in progress\" contracts backlog due to information missing, to ensure the completeness of the contract database\n\n• Align with TPRM team related to data quality and provide any support to ensure TPRM team meets regulatory requirements with the contract database information\n• Archive the terminated contracts after review of contracts in alignment with the business owners/Category Managers\nProcurement vendor due diligence assessments and compliance\n• Perform sanctions, reputation & human rights vendors reports \n• Run a screening report for each new vendor created in the SCOR Group to support the initial vendor assessment, and identify key red flags\n• Escalate to Compliance in case of identified sensitive or complex finding\n• Share with Buiness owners, Category Managers, local Heads of Operations \n\n• Ensure a regulatory assessment and monitoring of SCOR group vendors \n• Activate the new vendors in Aprovall tool to initiate vendors assessments\n• Monitor on a daily basis the current vendors created in the tool (answer vendors questions, update vendors contacts, clean vendors database, inform category managers or extract data for vendors closing companies), maximize usage of the tools and data provided to meet regulatory compliance \n• Manage exceptions with the vendors (for example when a vendor does not accept to sign Scor code of conduct)\n• Progressive geographical scope enlargement of Approval tool with new countries to onboard (to reach vendors of all SCOR Countries using SAP) \n\n• Experience or interest in Procurement, Compliance, vendor management and/or contract management\n• Committed & Openminded \n• Strong analytical skills, rigor, organization & tenacity\n• Curious, capacity & appetite to understand contracts and vendors data (in various languages) \n• Curiosity in understanding and improving the vendor creation and due diligence process\n• Experience in working in a global environment\n• Good interpersonal and communication skills\n• Fluent English mandatory (French is a plus, but not required)\n• Skills in Excel or data base management is a plus",
+   "extra": {
+    "employment_type": "Contract",
+    "seniority": "Not Applicable"
+   },
+   "fingerprint": "scor|vendor due diligence contract mgmt specialist|bucharest",
+   "first_seen": "2026-12-19T07:54:57+00:00",
+   "id": "06ce4f088432",
+   "is_core": true,
+   "last_changed": "2026-12-19T07:54:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
+   "listings": {
+    "linkedin:4503995661": {
+     "first_seen": "2026-12-19T07:54:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
+     "misses": 0,
+     "native_id": "4503995661",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/vendor-due-diligence-contract-mgmt-specialist-at-scor-4503995661"
+    }
+   },
+   "location": "Bucharest, Bucharest, Romania",
+   "posted": "2026-12-18",
+   "primary": "linkedin:4503995661",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "Vendor Due Diligence & Contract Mgmt Specialist"
+  },
   "06ec921f4373": {
    "category": "Adjacent",
    "city": "Bucharest",
@@ -442,17 +486,18 @@
    "first_seen": "2026-10-29T15:23:53+00:00",
    "id": "07114d0dc6bc",
    "is_core": false,
-   "last_changed": "2026-10-29T15:23:53+00:00",
+   "last_changed": "2026-12-19T07:54:57+00:00",
    "last_seen": "2026-10-29T15:23:53+00:00",
    "listings": {
     "linkedin:4469744035": {
+     "closed_at": "2026-12-19T07:54:57+00:00",
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-11-23T21:26:01+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-10-29T15:23:53+00:00",
      "misses": 0,
      "native_id": "4469744035",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/junior-fraud-prevention-specialist-at-dkv-mobility-4469744035"
     }
    },
@@ -461,7 +506,7 @@
    "primary": "linkedin:4469744035",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Junior Fraud Prevention Specialist"
   },
   "07407f08c9e9": {
@@ -593,11 +638,11 @@
    "id": "0976483708dc",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:272264": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "272264",
      "source": "hipo",
@@ -641,7 +686,7 @@
    "listings": {
     "linkedin:4481623385": {
      "first_seen": "2026-10-29T15:58:29+00:00",
-     "last_checked": "2026-11-23T21:26:01+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-10-29T21:09:22+00:00",
      "misses": 0,
      "native_id": "4481623385",
@@ -706,11 +751,11 @@
    "id": "0e249de014bc",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:271855": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "271855",
      "source": "hipo",
@@ -719,7 +764,7 @@
     },
     "hipo:273394": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "273394",
      "source": "hipo",
@@ -906,12 +951,12 @@
    "id": "1273b4fe0de9",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "banks:unicredit:117156": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-12-13T17:39:12+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "unicredit:117156",
      "source": "banks",
@@ -946,7 +991,7 @@
    "listings": {
     "linkedin:4491716887": {
      "first_seen": "2026-11-18T04:21:31+00:00",
-     "last_checked": "2026-11-23T21:26:01+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-11-19T21:35:58+00:00",
      "misses": 0,
      "native_id": "4491716887",
@@ -1091,6 +1136,41 @@
    "status": "inactive",
    "title": "AML Detection Data Scientist with French"
   },
+  "161205eb2793": {
+   "category": "Adjacent",
+   "city": "Bucharest",
+   "company": "Omterra",
+   "content_hash": "b1e4e016afda6b25",
+   "description": "A Snapshot of Your Day \n\nJoin us in a pivotal role where you will ensure the effective execution of cybersecurity risk management across our Grid Technologies execution units and functions. You will support asset and business owners in meeting their cybersecurity obligations under the Asset Compliance Process (ACP), while maintaining up-to-date risk visibility and ensuring timely treatment of ACP-related cybersecurity risks. As a central expert in Business Impact Analysis (BIA), Risk Treatment, and ACP implementation, you will help establish a sustainable ACP operating model across GT. Collaborating closely with various stakeholders, including Asset Business Owners and Industrial Cybersecurity Officers, you will play a crucial role in enhancing our cybersecurity posture.\n\nHow You’ll Make An Impact\n\n• Lead the execution of the Asset Classification and Protection (ACP) process across IT assets, applications, and data, ensuring compliance throughout the asset lifecycle and alignment with GT requirements. \n• Facilitate Business Impact Analysis (BIA) workshops and oversee the review, validation, and execution of BIAs, risk assessments, Risk Treatment Plans (RTPs), and remediation activities. \n• Ensure data quality and audit readiness by maintaining accurate GT asset inventories, conducting quality reviews of ACP records, and supporting audit preparation and evidence collection. \n• Provide training, coaching, and operational guidance to Asset Owners and Application Managers, ensuring consistent understanding and implementation of ACP requirements. \n• Monitor compliance performance and drive continuous improvement by consolidating ACP metrics, identifying risks and compliance gaps, managing exceptions, and coordinating corrective actions with relevant stakeholders. \n• Establish a sustainable ACP operating model across GT Execution Units and Functions, providing quarterly updates on compliance performance, risks, and roadmap to the Head of GT DS and GT PCSO ahead of the Cyber Risk Management Board (CRMB). \n\nWhat You Bring\n\n• At least 5 years of professional experience in a similar role, preferably within cybersecurity governance, IT risk management, compliance, or Asset Classification and Protection (ACP). \n• Strong expertise in Business Impact Analysis (BIA), risk assessment methodologies, and Risk Treatment Plans (RTPs), including their development, implementation, monitoring, and tracking. \n• Solid understanding of cybersecurity governance frameworks and ACP processes, with knowledge of relevant standards and regulations, including ISO 27001 and NIS2. \n• Experience in IT asset management and application landscapes, combined with proficiency in risk management and reporting tools such as Excel, Power BI, ServiceNow, APM, and GRC platforms. \n• Excellent communication, stakeholder management, and analytical skills, with the ability to translate complex cybersecurity requirements into actionable guidance and collaborate effectively across multiple teams and functions. A structured, proactive, and solution-oriented mindset is essential. \n• Fluency in English is required, while knowledge of German is considered a plus. Willingness to undertake business travel as needed is also expected. \n\nAbout The Team\n\nOur Grid Technologies division enables a reliable, sustainable, and digital grid. The power grid is the backbone of the energy transition. Siemens Energy offers a leading portfolio and solutions in HVDC transmission, grid stabilization and storage, high voltage switchgears and transformers, and digital grid technology.\n\nWho is Omterra? \n\nAt Omterra, we are more than just an energy technology company. With +100,000 dedicated employees in more than 90 countries, we develop the energy systems of the future, ensuring that the growing energy demand of the global community is met reliably and sustainably. The technologies created in our research departments and factories drive the energy transition and provide the base for one sixth of the world's electricity generation. Our global team is committed to making sustainable, reliable, and affordable energy a reality by pushing the boundaries of what is possible. We uphold a 150-year legacy of innovation that encourages our search for people who will support our focus on decarbonization, new technologies, and energy transformation.\n\nCome shape what’s next with us.\n\nFind out how can you make a difference at Omterra: https://www.omterra.com/employeevideo\n\nOur Commitment to Diversity \n\nLucky for us, we are not all the same. Through diversity, we generate power. We run on inclusion, and our combined creative energy is fueled by over 130 nationalities. Omterra celebrates character—no matter what ethnic background, gender, age, religion, identity, or disability. We energize society, all of society, and we do not discriminate based on our differences.\n\nRewards/Benefits\n\n• Competitive salary and meal allowance \n• Fair compensation for international work \n• Health insurance coverage \n• Remote work permitted within the country \n• Additional 5 “Pontes” days off and Birthday off if it falls on a weekday, when not abroad (only applies for Portugal) \n• Among others",
+   "extra": {
+    "employment_type": "Full-time",
+    "seniority": "Not Applicable"
+   },
+   "fingerprint": "omterra|cybersecurity specialist asset compliance process|bucharest",
+   "first_seen": "2026-12-19T07:54:57+00:00",
+   "id": "161205eb2793",
+   "is_core": false,
+   "last_changed": "2026-12-19T07:54:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
+   "listings": {
+    "linkedin:4502929386": {
+     "first_seen": "2026-12-19T07:54:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
+     "misses": 0,
+     "native_id": "4502929386",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/cybersecurity-specialist-%E2%80%93-asset-compliance-process-at-omterra-4502929386"
+    }
+   },
+   "location": "Bucharest, Bucharest, Romania",
+   "posted": "2026-12-18",
+   "primary": "linkedin:4502929386",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "Cybersecurity Specialist – Asset Compliance Process"
+  },
   "16cec73aea8e": {
    "category": "Compliance",
    "city": "Bucharest",
@@ -1174,6 +1254,41 @@
    "remote_ro": false,
    "status": "inactive",
    "title": "Senior Data Protection Coordinator @ING Hubs Romania"
+  },
+  "172342c19e22": {
+   "category": "Compliance",
+   "city": "Bucharest",
+   "company": "ICON Strategic Solutions",
+   "content_hash": "aeed9346e99d1380",
+   "description": "Senior Regulatory Affairs Specialist / Senior Study Start Up Specialist / Clinical Site Contracts & Submissions Specialist - Hybrid - Romania\n\nAt ICON Strategic Solutions, you will work in a sponsor-dedicated model, supported by ICON’s global expertise.\n\nAs the world’s largest FSP organisation, with over 90 sponsor partnerships, we offer stability, career development and a collaborative environment where your work contributes to the development of treatments that benefit patients worldwide.\n\nAs a Senior Study Start Up Associate at ICON, you will be working within a large-scale, fast-paced environment, supporting the Study Start Up Team Lead in developing and executing the plan for country and site distribution.\n\nWhat You Will Do\n\nYou will lead on site start-up and activation tasks requiring technical depth, with a focus on quality and continuous improvement.\n\nKey Responsibilities Include\n\n• Leading the preparation and submission of essential documents for regulatory approvals and site activation ( EU CTR).\n• Development, negotiation and completion of Clinical Trial Research Agreements\n• Oversees and tracks clinical research-related payments. Payment reconciliation at study close-out\n• Providing guidance and support to study teams and sites during the start-up phase, fostering effective communication and collaboration.\n• Staying current with industry regulations and trends to enhance start-up strategies and best practices.\n\nYour Profile\n\nYou will have solid experience in EU CTR submission and country/site level budget & contract negotiation and execution, as well as site/vendor payments.\n\nRequired Qualifications And Experience\n\n• Bachelor's degree in a relevant scientific discipline or healthcare-related field\n• Skilled knowledge of budget and contract negotiations, local regulatory environment and EU CTR submission and approval processes.\n• Extensive experience in study start-up activities within the clinical research industry\n• Excellent organizational skills and attention to detail\n• Strong communication and interpersonal skills\n• Comfortable with a hybrid schedule requiring 1–3 days per week in the office.\n\nWhat ICON Can Offer You\n\nOur success depends on the quality of our people. That’s why we’ve made it a priority to build a diverse culture that rewards high performance and nurtures talent.\n\nIn addition to your competitive salary, ICON offers a range of additional benefits. Our benefits are designed to be competitive within each country and are focused on well-being and work life balance opportunities for you and your family.\n\nOur Benefits Examples Include\n\n• Various annual leave entitlements \n• A range of health insurance offerings to suit you and your family’s needs. \n• Competitive retirement planning offerings to maximize savings and plan with confidence for the years ahead. \n• Global Employee Assistance Programme, LifeWorks, offering 24-hour access to a global network of over 80,000 independent specialized professionals who are there to support you and your family’s well-being. \n• Life assurance \n• Flexible country-specific optional benefits, including childcare vouchers, bike purchase schemes, discounted gym memberships, subsidized travel passes, health assessments, among others. \n\nVisit our careers site to read more about the benefits ICON offers.\n\nAt ICON, inclusion & belonging are fundamental to our culture and values. We’re dedicated to providing an inclusive and accessible environment for all candidates. ICON is committed to providing a workplace free of discrimination and harassment. All qualified applicants will receive equal consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability or protected veteran status.\n\nIf, because of a medical condition or disability, you need a reasonable accommodation for any part of the application process, or in order to perform the essential functions of a position, please let us know or submit a request here\n\nInterested in the role, but unsure if you meet all of the requirements? We would encourage you to apply regardless – there’s every chance you’re exactly what we’re looking for here at ICON whether it is for this or other roles.\n\nAre you a current ICON Employee? Please click here to apply",
+   "extra": {
+    "employment_type": "Full-time",
+    "seniority": "Not Applicable"
+   },
+   "fingerprint": "icon strategic solutions|regulatory start up senior associate|bucharest",
+   "first_seen": "2026-12-19T07:54:57+00:00",
+   "id": "172342c19e22",
+   "is_core": true,
+   "last_changed": "2026-12-19T07:54:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
+   "listings": {
+    "linkedin:4494618527": {
+     "first_seen": "2026-12-19T07:54:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
+     "misses": 0,
+     "native_id": "4494618527",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/regulatory-start-up-senior-associate-at-icon-strategic-solutions-4494618527"
+    }
+   },
+   "location": "Bucharest, Bucharest, Romania",
+   "posted": "2026-12-17",
+   "primary": "linkedin:4494618527",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "Regulatory & Start-Up Senior Associate"
   },
   "18e63ef5fd16": {
    "category": "Compliance",
@@ -1398,12 +1513,12 @@
    "id": "1b6ae446201c",
    "is_core": true,
    "last_changed": "2026-11-25T12:57:46+00:00",
-   "last_seen": "2026-12-16T01:12:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4494344225": {
      "first_seen": "2026-11-25T12:57:46+00:00",
      "last_checked": "2026-12-09T20:58:38+00:00",
-     "last_seen": "2026-12-16T01:12:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4494344225",
      "source": "linkedin",
@@ -1433,17 +1548,18 @@
    "first_seen": "2026-11-04T09:13:00+00:00",
    "id": "1b89ad19ceca",
    "is_core": false,
-   "last_changed": "2026-11-04T09:13:00+00:00",
+   "last_changed": "2026-12-19T07:54:57+00:00",
    "last_seen": "2026-11-11T06:18:30+00:00",
    "listings": {
     "linkedin:4484071830": {
+     "closed_at": "2026-12-19T07:54:57+00:00",
      "first_seen": "2026-11-04T09:13:00+00:00",
-     "last_checked": "2026-11-23T21:26:01+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-11-11T06:18:30+00:00",
      "misses": 0,
      "native_id": "4484071830",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/compliance-engineer-at-urbio-technologies-4484071830"
     }
    },
@@ -1452,7 +1568,7 @@
    "primary": "linkedin:4484071830",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Compliance Engineer"
   },
   "1c970a78ff0c": {
@@ -1481,7 +1597,7 @@
     },
     "linkedin:4487535037": {
      "first_seen": "2026-11-04T22:41:09+00:00",
-     "last_checked": "2026-11-22T19:40:24+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-16T01:12:57+00:00",
      "misses": 0,
      "native_id": "4487535037",
@@ -1737,17 +1853,27 @@
    "id": "200a7477a24c",
    "is_core": true,
    "last_changed": "2026-11-16T20:31:27+00:00",
-   "last_seen": "2026-11-22T19:40:24+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4490123568": {
+     "closed_at": "2026-12-19T07:54:57+00:00",
      "first_seen": "2026-11-16T20:31:27+00:00",
-     "last_checked": "2026-11-23T21:26:01+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-11-22T19:40:24+00:00",
      "misses": 0,
      "native_id": "4490123568",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/regulatory-coordinator-at-alimentiv-4490123568"
+    },
+    "linkedin:4502314831": {
+     "first_seen": "2026-12-19T07:54:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
+     "misses": 0,
+     "native_id": "4502314831",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/regulatory-coordinator-at-alimentiv-4502314831"
     }
    },
    "location": "Bucharest, Bucharest, Romania",
@@ -1808,17 +1934,18 @@
    "first_seen": "2026-11-07T02:49:58+00:00",
    "id": "210454a02d0a",
    "is_core": true,
-   "last_changed": "2026-11-07T02:49:58+00:00",
+   "last_changed": "2026-12-19T07:54:57+00:00",
    "last_seen": "2026-11-13T16:23:40+00:00",
    "listings": {
     "linkedin:4488181544": {
+     "closed_at": "2026-12-19T07:54:57+00:00",
      "first_seen": "2026-11-07T02:49:58+00:00",
-     "last_checked": "2026-11-23T21:26:01+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-11-13T16:23:40+00:00",
      "misses": 0,
      "native_id": "4488181544",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/business-analyst-%E2%80%93-aml-regulatory-at-inetum-4488181544"
     }
    },
@@ -1827,7 +1954,7 @@
    "primary": "linkedin:4488181544",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Business Analyst – AML & Regulatory"
   },
   "214f0f0f8f34": {
@@ -2008,7 +2135,7 @@
    "id": "23a8437f5cb1",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4474327785": {
      "first_seen": "2026-10-29T15:23:53+00:00",
@@ -2042,7 +2169,7 @@
     },
     "sg:26000HW1": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "26000HW1",
      "source": "sg",
@@ -2173,12 +2300,12 @@
    "id": "2a1c69e977fa",
    "is_core": true,
    "last_changed": "2026-11-16T20:31:27+00:00",
-   "last_seen": "2026-12-16T01:12:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4490670141": {
      "first_seen": "2026-11-16T20:31:27+00:00",
      "last_checked": "2026-11-23T21:26:01+00:00",
-     "last_seen": "2026-12-16T01:12:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4490670141",
      "source": "linkedin",
@@ -2318,6 +2445,41 @@
    "status": "active",
    "title": "Data Protection & Data Records Manager"
   },
+  "2c04986b286f": {
+   "category": "Adjacent",
+   "city": "Romania",
+   "company": "Sportserve",
+   "content_hash": "b7d8355f105b351b",
+   "description": "About the company\nSportserve forms part of a remarkable group of sports betting and sportsbook technology companies, focused on delivering first class sports betting and casino experiences for our clients worldwide. Since launching our global hiring initiative, we now employ over 1,600 people worldwide, offering exciting career paths in Technology, Product, Trading, Operations and Marketing. \nWe pride ourselves on having a diverse and international culture that embraces the global community and acts locally. We offer office based, hybrid and remote work on permanent and consultancy contracts all over the world, making us the true global employer of choice.\n\nAbout the Role\nWe’re creating a Head of Fraud & Risk role to build our fraud and player risk function, lead the teams responsible for day-to-day investigations and controls, and protect customers and the business across international markets.\nYou’ll have the opportunity to shape an in-house, AI-assisted risk management platform from its early releases. You’ll set the fraud priorities and work with Product, Engineering and Data to turn them into real-time detection, better tools for investigators and reliable controls. The goal is to intervene earlier, reduce fraud losses and keep deposits and withdrawals moving for legitimate customers.\nWhat you’ll own\n• Fraud strategy and controls. Own fraud prevention from registration and account access through deposits, promotions and withdrawals. Set policies and controls for account takeover, linked accounts and multi-accounting, bonus abuse, payment fraud and chargebacks.\n• Fraud & Risk Operations. Lead and develop team leads and analysts. Set coverage, decision authority, escalation paths and service standards for alert triage, investigations, withdrawal reviews and case closure. Build consistent training and quality checks across teams.\n• AI and fraud tooling. Own the business roadmap for the risk platform. Define detection priorities, rules, risk thresholds and investigation workflows. Decide where automation is appropriate and where human review is required. Test releases against historical cases, monitor missed fraud and false positives, and use investigation outcomes to improve detection.\n• Incident response. Lead the fraud response to serious incidents, from containment and investigation through root-cause analysis. Agree corrective actions with owners across Engineering, Information Security, Finance, Payments and payment service providers, and verify that fixes work.\n• Payment risk and performance. Partner with Payments Operations and Finance on deposit and payout controls, disputes and emerging payment risks. Use risk scoring to improve payment approvals and open up lower-cost payment options for eligible customers while controlling fraud exposure. Work with Compliance on customer verification and suspicious activity escalation, and with Trading on shared player abuse cases.\n• Management reporting. Give leadership a clear view of fraud losses, chargebacks, false positives, review volumes and withdrawal turnaround. Use the data to explain trade-offs, set priorities and track whether changes are working.\n\nWhat you’ll bring\n• Direct iGaming fraud leadership. You’ve led fraud or player risk operations for a high-volume online sportsbook or casino operator. You’ve managed team leads or multiple teams and held direct accountability for fraud outcomes. Experience across both sportsbook and casino is an advantage.\n• Hands-on fraud and payments expertise. You can lead complex investigations and design controls for customer accounts, deposits and withdrawals. You understand chargebacks, disputes and how risk differs across cards, bank transfers and alternative payment methods.\n• A record of building or improving a fraud function. You’ve introduced controls, raised investigation standards or redesigned manual workflows, and can show the impact on losses, detection or customer experience.\n• Experience putting fraud technology into production. You’ve worked with Product, Engineering or Data to implement or materially improve a fraud platform, rules engine or automated decisioning workflow. You can explain how you validated it, measured errors and kept decisions auditable.\n• Good judgement under pressure. You can interrogate dashboards and case data, make decisions during live incidents and communicate clearly with frontline teams and senior leaders. You can carry remediation through across teams.\n• Experience with AI or machine learning in fraud detection, SQL, multi-market operations or digital asset payment risk is an advantage.\n\nWhat success looks like in your first six months\n• Measure the main sources of fraud loss and agree which controls to prioritise, who owns them and how to measure their impact.\n• Put consistent investigation, escalation and quality standards in place across the Fraud & Risk teams.\n• Validate the first platform capabilities against known fraud cases, roll out the highest-priority controls and show their impact on detection, fraud losses and legitimate customer journeys.\n\nBy submitting this application, I agree that my personal data will be collected, processed, and retained by the company solely for the purposes of managing and assessing my candidacy.",
+   "extra": {
+    "employment_type": "Full-time",
+    "seniority": "Not Applicable"
+   },
+   "fingerprint": "sportserve|head of fraud risk|romania",
+   "first_seen": "2026-12-19T07:54:57+00:00",
+   "id": "2c04986b286f",
+   "is_core": false,
+   "last_changed": "2026-12-19T07:54:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
+   "listings": {
+    "linkedin:4503969368": {
+     "first_seen": "2026-12-19T07:54:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
+     "misses": 0,
+     "native_id": "4503969368",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/head-of-fraud-risk-at-sportserve-4503969368"
+    }
+   },
+   "location": "Romania",
+   "posted": "2026-12-18",
+   "primary": "linkedin:4503969368",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "Head of Fraud & Risk"
+  },
   "2c1cb22fd2bb": {
    "category": "Compliance",
    "city": "Cluj-Napoca",
@@ -2368,11 +2530,11 @@
    "id": "2d0f17491417",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:273155": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "273155",
      "source": "hipo",
@@ -2419,6 +2581,41 @@
    "remote_ro": true,
    "status": "active",
    "title": "Head of Marketing Compliance"
+  },
+  "2f0a40e5cf8e": {
+   "category": "Adjacent",
+   "city": "Romania",
+   "company": "Calamatta Cuschieri",
+   "content_hash": "1ea96b8182edb0ce",
+   "description": "About The Company\n\nCalamatta Cuschieri Moneybase plc is a privately held Fintech Group that operates in Investment Services, Fund Administration, Online Investing, and Payments. With roots dating back to 1971, the Group today is evolving at a fast pace whilst keeping the same core principles, that of providing clients the best service using the latest technology and the top professionals in their field, whilst ensuring the strong governance and ethics.\n\nWe are committed to attracting and selecting the very best people to join our team and to creating a workplace that promotes individual career growth; we value our people and their well-being. The group employs over 210 people from over 27 countries around the world with Assets Under Management and Administration of over 3 billion.\n\nRole Overview\n\nClients use the Moneybase app and web platform to pay, invest and hold crypto, and they expect every action to be fast. That speed also makes us a target for fraudsters and attackers. We are looking for a Product Owner to lead fraud prevention and platform security across Moneybase, protecting our clients, their money and the platform itself.\n\nWe believe good fraud prevention is invisible to genuine clients and costly for everyone else. You will design the controls that stop account takeover, scams and payment fraud, and judge them by losses prevented, false positives avoided and friction removed.\n\nYou will own the roadmap across identity, authentication, in app protection and fraud detection. You will be supported by a Technical Project Manager (TPM) who reports to you. The TPM runs sprint planning, ceremonies and day to day delivery, so your time goes on threats, design and results. You will work closely with Engineering, Information Security and the Fraud team.\n\nKey Responsibilities\n\nDirection and roadmap\n\n• Own the vision, strategy and roadmap for fraud prevention and platform security across the Moneybase app and web platform\n• Turn emerging threats, loss data and feedback from the Fraud team into a prioritised backlog with measurable outcomes\n• Define how every control is measured, balancing fraud losses, false positives and the friction each check adds\n• Report losses, detection and control results to leadership in plain language\n• Track how other fintechs, brokers and digital banks tackle fraud and attacks, and bring what works into our roadmap\n\nPlatform and account security\n\n• Shape the design of authentication and platform security features with Engineering and Information Security\n• Own the client authentication and account recovery journeys across app and web\n• Work with Information Security to keep product controls ahead of new attack methods\n• Own the in app Security Centre, where clients manage their own security settings\n• Advise other product teams on fraud and attack risk in new products, features and markets, so controls are designed in from the start\n\nFraud detection and rules\n\n• Work with the Fraud team to design, test and tune fraud rules and risk scoring\n• Own integrations with third party fraud and identity platforms, from scoping through to live use and tuning\n• Improve detection over time using rules, machine learning and confirmed cases\n• Give the Fraud team the tools and data they need to investigate and act quickly\n• Support the AML team on product changes in their area\n\nProtecting clients from scams\n\n• Design in app warnings and confirmation steps that help clients spot a scam before they lose money\n• Work with Customer Care on the journeys for reporting fraud, recovering a compromised account and disputing a transaction\n• Turn lessons from fraud cases into product changes that protect clients\n\nDelivery and team leadership\n\n• Work with your TPM, who runs sprint planning, ceremonies, dependencies and release coordination, so you can focus on the roadmap and outcomes\n• Coach the TPM and agree clear delivery goals together\n• Own backlog priorities and acceptance criteria, and sign off work before release\n• Work with engineers across our domain teams (front end, back end, iOS and Android) to plan and ship fraud and security work\n• Hold the domain to outcomes, not activity, and review results honestly after each release\n\nExperience And Qualifications\n\nYou will bring hands on product experience in fraud prevention or platform security at a payments company, broker, digital bank or fintech. You are as comfortable discussing app security with an iOS engineer as you are reviewing fraud results with the Fraud team. This is a fraud and platform security role, and a background mainly in AML or compliance will not be the right fit.\n\n• 7 plus years in product management or product ownership, including 3 plus years owning fraud prevention, account security or identity products\n• A track record of shipping fraud or security capabilities with measurable results, such as lower fraud losses, fewer account takeovers or fewer false positives\n• Deep knowledge of fraud typologies and attack vectors, including account takeover, credential stuffing, phishing, social engineering, authorised push payment scams, SIM swap, malware and mule accounts\n• Working knowledge of modern identity and authentication, including OAuth, OpenID Connect, passkeys and step up authentication\n• Understanding of mobile and web app protection, including app attestation, device intelligence and bot defence\n• Experience integrating and tuning third party fraud and device intelligence platforms, and working with real time event data\n• Experience building rules based and machine learning detection with a fraud team\n• Strong backlog craft in Scrum or Kanban, using Jira or similar\n\nHighly desirable\n\n• Experience in payments, investing or crypto, including card and crypto fraud\n• Certified Scrum Product Owner (CSPO) or equivalent\n• A fraud or security certification such as CFE or CISSP\n\nSkills And Competencies\n\nYou look at every client journey the way a fraudster would, find the weak points first and close them without adding friction for genuine clients.\n\n• Sound judgement on the trade off between fraud risk and client experience, backed by data\n• Strong analytical skills, comfortable digging into fraud patterns yourself in SQL\n• Clear communication of technical threats and controls to engineers, the Fraud team, leadership and clients\n• A calm, structured approach when an attack is live, helping the team decide what to fix first\n• A coaching style that gets the best from your TPM and the engineers around you\n• Curiosity about new attack methods and the defences that beat them\n• Integrity and accountability, owning mistakes and following through on commitments\n\nWhat We Offer\n\nAs a HR certified employer, we invest seriously in our people through clear career paths, strong benefits, and an environment built for high ownership and high performance.\n\nWe are offering a competitive package designed to support your health, personal development, and performance, alongside the opportunity to lead fraud prevention and platform security for a growing payments, investing and crypto platform.\n\n• Comprehensive health insurance and fitness allowances\n• Study leave\n• Fully funded sponsorship schemes for further studies and professional development\n• Clear opportunities for career growth and progression\n• Variable performance bonus linked to KPIs\n• Mental health support package\n\nAll applications will be treated with strictest confidentiality.\n\nBy submitting this application, I confirm that all the information given by me in this application for employment and any additional documents attached hereto are true to the best of my knowledge and that I have not wilfully suppressed any material fact. I confirm I have disclosed if applicable any previous employment with Calamatta Cuschieri Moneybase Plc. I accept that if any of the information given by me in this application is in any way false or incorrect, my application may be rejected, any offer of employment may be withdrawn or my employment with Calamatta Cuschieri Moneybase Plc may be terminated summarily or I may be dismissed. By submitting this application, I agree that my personal data will be processed in accordance with Calamatta Cuschieri Moneybase Plc's Candidate Privacy Notice",
+   "extra": {
+    "employment_type": "Full-time",
+    "seniority": "Mid-Senior level"
+   },
+   "fingerprint": "calamatta cuschieri|product manager fraud and platform security|romania",
+   "first_seen": "2026-12-19T07:54:57+00:00",
+   "id": "2f0a40e5cf8e",
+   "is_core": false,
+   "last_changed": "2026-12-19T07:54:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
+   "listings": {
+    "linkedin:4501689018": {
+     "first_seen": "2026-12-19T07:54:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
+     "misses": 0,
+     "native_id": "4501689018",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/product-manager-fraud-and-platform-security-at-calamatta-cuschieri-4501689018"
+    }
+   },
+   "location": "Romania",
+   "posted": "2026-12-17",
+   "primary": "linkedin:4501689018",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "Product Manager - Fraud and Platform Security"
   },
   "2fcad853e91b": {
    "category": "Adjacent",
@@ -2471,7 +2668,7 @@
    "id": "304b3bd52ff4",
    "is_core": true,
    "last_changed": "2026-11-23T21:26:01+00:00",
-   "last_seen": "2026-12-16T01:12:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4494032207": {
      "first_seen": "2026-11-23T21:26:01+00:00",
@@ -2482,6 +2679,15 @@
      "source": "linkedin",
      "status": "open",
      "url": "https://ro.linkedin.com/jobs/view/chief-compliance-officer-at-bmw-techworks-romania-4494032207"
+    },
+    "linkedin:4503220131": {
+     "first_seen": "2026-12-19T07:54:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
+     "misses": 0,
+     "native_id": "4503220131",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/chief-compliance-officer-at-bmw-techworks-romania-4503220131"
     }
    },
    "location": "Cluj-Napoca, Cluj, Romania",
@@ -2845,7 +3051,7 @@
    "listings": {
     "linkedin:4439257386": {
      "first_seen": "2026-11-02T15:52:29+00:00",
-     "last_checked": "2026-11-22T19:40:24+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-16T01:12:57+00:00",
      "misses": 0,
      "native_id": "4439257386",
@@ -2881,6 +3087,7 @@
    "listings": {
     "linkedin:4498300579": {
      "first_seen": "2026-12-16T01:12:57+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-16T01:12:57+00:00",
      "misses": 0,
      "native_id": "4498300579",
@@ -2901,7 +3108,7 @@
    "category": "Adjacent",
    "city": "Iași",
    "company": "Kirey",
-   "content_hash": "7de5b5cab43d5829",
+   "content_hash": "3a645ff0e0e887c7",
    "description": "Your New Company\n\nKirey is one of the leading European groups specializing in technology consulting and system integration, with a distinctive positioning in data-driven innovation.\n\nThrough a comprehensive portfolio of solutions—including Data & AI, Cloud, Software Development, Cybersecurity, Infrastructure & Automation, and Monitoring—Kirey transforms data complexity into intuitive and accessible solutions, enabling its clients to achieve their business objectives.\n\nHeadquartered in Italy, with a solid international presence and nearly 1,500 employees, Kirey has delivered more than 10,000 projects for leading clients across industries such as Insurance, Banking, Manufacturing, Retail, Public Administration, and Services & Energy.\n\nAt the core of all this are people, who at Kirey are empowered to fully express their talent and actively contribute to the company’s value chain. This is made possible through continuous investment in improvement processes and training, the promotion of innovative ideas and creativity through skills development, and a strong commitment—expressed through dedicated initiatives—to inclusion and diversity.\n\nYOUR ROLE\n\nFor our Anti-Fraud Division, part of the Cybersecurity Practice, we are looking for a Junior Fraud Analyst to join our anti-fraud services team. The primary objective of this role is to ensure the high quality of the support services delivered to our clients in the banking and financial sectors.\n\nThe Fraud Analyst is responsible for monitoring anti-fraud systems designed to protect customers and for identifying and preventing potentially fraudulent activities. The role involves analysing and managing transactions flagged by the fraud detection engine, carrying out the necessary investigations and, when required, contacting customers directly to assess suspicious cases and verify the legitimacy of transactions.\n\nIn addition, the Fraud Analyst is responsible for maintaining and updating reports on identified fraud cases, contributing to the ongoing monitoring and effectiveness of the controls and preventive measures in place.\n\nThe position operates on a shift basis, including weekends and public holidays.",
    "extra": {
     "employment_type": "Full-time",
@@ -2911,27 +3118,27 @@
    "first_seen": "2026-11-26T15:17:19+00:00",
    "id": "366f8878fbdc",
    "is_core": false,
-   "last_changed": "2026-11-26T15:17:19+00:00",
-   "last_seen": "2026-11-26T15:17:19+00:00",
+   "last_changed": "2026-12-19T07:54:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4495297816": {
      "first_seen": "2026-11-26T15:17:19+00:00",
      "last_checked": "2026-12-09T20:58:38+00:00",
-     "last_seen": "2026-11-26T15:17:19+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4495297816",
      "source": "linkedin",
      "status": "open",
-     "url": "https://ro.linkedin.com/jobs/view/junior-fraud-analyst-at-kirey-4495297816"
+     "url": "https://ro.linkedin.com/jobs/view/junior-fraud-analyst-italian-speaking-at-kirey-4495297816"
     }
    },
-   "location": "Iaşi, Iaşi, Romania",
-   "posted": "2026-11-26",
+   "location": "Iaşi, Romania",
+   "posted": "2026-12-18",
    "primary": "linkedin:4495297816",
    "remote": false,
    "remote_ro": false,
    "status": "active",
-   "title": "Junior Fraud Analyst"
+   "title": "Junior Fraud Analyst - Italian Speaking"
   },
   "36be4e9810d2": {
    "category": "Adjacent",
@@ -2947,11 +3154,11 @@
    "id": "36be4e9810d2",
    "is_core": false,
    "last_changed": "2026-12-11T20:51:27+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:274766": {
      "first_seen": "2026-12-11T20:51:27+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "274766",
      "source": "hipo",
@@ -3681,6 +3888,41 @@
    "status": "inactive",
    "title": "KYC Analyst Revue"
   },
+  "445d2adf9578": {
+   "category": "Adjacent",
+   "city": "Bucharest",
+   "company": "Confidential",
+   "content_hash": "c9b1cf062cc5cbcf",
+   "description": "About the Role\n\nAn international organization based in Bucharest, Romania is looking for a Contract Compliance Support - fixed term 12 months to support contract administration, procurement activities, and operational service delivery.\n\nThe role combines contractual verification, data accuracy, supplier research, and cross-functional collaboration. It is particularly suited to professionals with experience in procurement, banking operations, or contract management who enjoy working in a structured, process-driven environment.\n\nMain Responsibilities\n\n• Assess supplier contracts and related documentation to confirm accuracy, completeness, and compliance with internal procedures.\n• Check contractual terms, mandatory provisions, supporting annexes, and potential risks against established review standards.\n• Reconcile information maintained in enterprise systems with finalized supplier agreements.\n• Ensure contract-related records are properly maintained and updated across relevant business applications.\n• Support procurement and sourcing activities through supplier research, data analysis, and documentation management.\n• Assist with the development and revision of operational procedures, business proposals, and supporting materials.\n• Respond to ad hoc business requests, including analytical, administrative, and project coordination activities.\n• Work closely with international stakeholders to maintain consistent service delivery and efficient operational processes.\n• Contribute to the achievement of agreed service levels, operational targets, and quality standards.\n• Recommend practical improvements to existing workflows and support the adoption of standardized procedures.\n\nRequired Qualifications & Experience\n\n• 2–3 years of professional experience in procurement, banking, contract review, contract administration, or related corporate functions.\n• Understanding of contractual documentation workflow in a multinational environment.\n• Experience using ERP systems or comparable business applications.\n• Very good command of English, both written and spoken.\n• Excellent attention to detail and analytical thinking.\n• Strong organizational and time-management capabilities.\n• Ability to manage multiple assignments independently while collaborating effectively with colleagues.\n• Confident communication skills and the ability to engage stakeholders constructively.\n• Proactive attitude, sound judgment, and adaptability to changing priorities.\n\nBenefits\n\n• Fixed salary: 5,800 RON net/month (non-negotiable).\n• Employment type: Temporary 12 month contract\n• Hybrid work environment with 4 days per week in the office and 1 day per week remote (mandatory)\n• Regular working hours: 9-18 / 8-17 (1h lunch break)\n• Edenred benefits platform: 680 RON/month.\n• Private medical insurance through Medicover.\n• Modern office facilities in Bucharest - Pipera, conveniently located next to the metro station.\n• Exposure to international projects and stakeholders.\n• Opportunity to join a growing global organization during an exciting phase of expansion.\n• Collaborative and supportive work environment.\n• Valuable experience in contract compliance, financial analysis, audit, and value recovery activities.\n\nImportant Notice:\nWe do not provide visa sponsorship or relocation package!",
+   "extra": {
+    "employment_type": "Temporary",
+    "seniority": "Associate"
+   },
+   "fingerprint": "confidential|contract compliance support fixed term 12 month|bucharest",
+   "first_seen": "2026-12-19T07:54:57+00:00",
+   "id": "445d2adf9578",
+   "is_core": false,
+   "last_changed": "2026-12-19T07:54:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
+   "listings": {
+    "linkedin:4503982318": {
+     "first_seen": "2026-12-19T07:54:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
+     "misses": 0,
+     "native_id": "4503982318",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/contract-compliance-support-fixed-term-12-month-at-confidential-4503982318"
+    }
+   },
+   "location": "Bucharest, Romania",
+   "posted": "2026-12-18",
+   "primary": "linkedin:4503982318",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "Contract Compliance Support - Fixed term 12 month"
+  },
   "455b43120a0e": {
    "category": "Adjacent",
    "city": "Târgu Mureș",
@@ -3785,7 +4027,7 @@
    "id": "475d899948f1",
    "is_core": true,
    "last_changed": "2026-11-16T20:31:27+00:00",
-   "last_seen": "2026-11-22T19:40:24+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4478897728": {
      "closed_at": "2026-11-14T17:07:39+00:00",
@@ -3807,6 +4049,15 @@
      "source": "linkedin",
      "status": "open",
      "url": "https://ro.linkedin.com/jobs/view/due-dilligence-analyst-with-greek-at-evalueserve-4490297169"
+    },
+    "linkedin:4502939182": {
+     "first_seen": "2026-12-19T07:54:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
+     "misses": 0,
+     "native_id": "4502939182",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/due-dilligence-analyst-with-greek-at-evalueserve-4502939182"
     }
    },
    "location": "Cluj-Napoca, Cluj, Romania",
@@ -3960,12 +4211,12 @@
    "id": "4b866a9beb74",
    "is_core": true,
    "last_changed": "2026-11-03T21:01:58+00:00",
-   "last_seen": "2026-11-26T15:17:19+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4484693792": {
      "first_seen": "2026-11-03T21:01:58+00:00",
      "last_checked": "2026-12-09T20:58:38+00:00",
-     "last_seen": "2026-11-26T15:17:19+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4484693792",
      "source": "linkedin",
@@ -3974,7 +4225,7 @@
     }
    },
    "location": "Cluj-Napoca, Cluj, Romania",
-   "posted": "2026-11-25",
+   "posted": "2026-12-17",
    "primary": "linkedin:4484693792",
    "remote": false,
    "remote_ro": false,
@@ -4032,12 +4283,12 @@
    "id": "4c129aaf1777",
    "is_core": true,
    "last_changed": "2026-10-30T19:23:52+00:00",
-   "last_seen": "2026-11-26T15:17:19+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4466229386": {
      "first_seen": "2026-10-30T19:23:52+00:00",
      "last_checked": "2026-12-09T20:58:38+00:00",
-     "last_seen": "2026-11-26T15:17:19+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4466229386",
      "source": "linkedin",
@@ -4046,7 +4297,7 @@
     }
    },
    "location": "Cluj-Napoca, Cluj, Romania",
-   "posted": "2026-11-21",
+   "posted": "2026-12-13",
    "primary": "linkedin:4466229386",
    "remote": false,
    "remote_ro": false,
@@ -4517,6 +4768,7 @@
    "listings": {
     "linkedin:4498777137": {
      "first_seen": "2026-12-16T01:12:57+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-16T01:12:57+00:00",
      "misses": 0,
      "native_id": "4498777137",
@@ -4547,11 +4799,11 @@
    "id": "57e289e50e3e",
    "is_core": true,
    "last_changed": "2026-11-06T17:32:20+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:273765": {
      "first_seen": "2026-11-06T17:32:20+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "273765",
      "source": "hipo",
@@ -4634,6 +4886,41 @@
    "remote_ro": true,
    "status": "active",
    "title": "Head of Compliance, EU & UK"
+  },
+  "5a0028bd9339": {
+   "category": "Adjacent",
+   "city": "Bucharest",
+   "company": "Amazon",
+   "content_hash": "6870e750ce23fc70",
+   "description": "Description\n\nThe Amazon Privacy team is on a mission to make it easy for Amazon teams to meet customer expectations and regulatory obligations when it comes to taking care of their personal data.\n\nAs a Senior Technical Program Manager (TPM) for privacy builder experience team, you will define, own and deliver technical programs focused on improving the builder interaction with privacy products for teams across Amazon. Your program will define, measure, track and drive builder-facing outcomes that eliminate effort while improving customer and compliance outcomes. You will partner with engineering teams in the US and Romania who own the underlying systems and tools, and collaborate with them to invent new approaches with a heavy focus on leveraging GenAI.\n\nPrivacy is a fascinating, fast-moving and ever-changing area - there’s still many opportunities for invention and innovation ahead of us.\n\nKey job responsibilities\n\n• Define and manage the lifecycle of complex, cross-functional programs — setting objectives, analyzing data, driving measurable improvements, and influencing resource allocation to deliver results aligned with organizational goals.\n• Partner with engineering teams and business stakeholders to prioritize projects, question assumptions, and make smart trade-offs between time, effort, and feature scope to ensure the right solutions ship on schedule.\n• Identify and mitigate risks proactively by overseeing gaps between teams, processes, and system architectures, reducing exposure to failure modes such as unclear requirements, insufficient testing, or ineffective cross-team collaboration.\n• Communicate program strategy, progress, and outcomes effectively to Directors and VPs through well-structured written narratives and presentations, building alignment across organizations.\n• Leverage technical expertise to assess system designs, evaluate scalability and dependencies, and guide teams toward architectures that support long-term growth while eliminating bottlenecks.\n\nA day in the life\n\nYou will start your day reviewing program metrics and stakeholder updates, then shift into working sessions with engineering teams to unblock technical decisions and refine delivery plans. You will use your technical judgment to evaluate proposals, pressure-test assumptions, and ensure cross-team dependencies are well managed. Expect to draft and review program documents, prepare narratives for leadership reviews, and mentor fellow program managers. You will regularly apply generative AI tools to augment your productivity and improve the quality of your analysis and communications.\n\nAbout The Team\n\nOur team is focused on building technology solutions that make a meaningful impact for Amazon's customers. The team purpose is make interaction of Amazon builders with privacy products as seamless as possible. We operate in a collaborative environment where program managers work closely with engineers, scientists, and business leaders to deliver innovative products and services. We value clear thinking, creative problem-solving, and a willingness to tackle ambiguous challenges. If you are excited about driving programs that shape how Amazon scales its technology, we would love to hear from you.\n\nBasic Qualifications\n\n• Experience in technical program management working directly with software engineering teams\n• Experience managing technical programs across cross-functional teams, building processes and coordinating release schedules\n• Experience owning/driving roadmap strategy and definition\n• Experience working directly with engineering teams\n• Experience in system design\n\nPreferred Qualifications\n\n• Experience in project management disciplines including scope, schedule, budget, quality, along with risk and critical path management\n• Experience managing projects across cross functional teams, building sustainable processes and coordinating release schedules\n• Experience defining KPI's/SLA's used to drive multi-million dollar businesses and reporting to senior leadership\n\nAmazon is an equal opportunities employer. We believe passionately that employing a diverse workforce is central to our success. We make recruiting decisions based on your experience and skills. We value your passion to discover, invent, simplify and build. Protecting your privacy and the security of your data is a longstanding top priority for Amazon. Please consult our Privacy Notice (https://www.amazon.jobs/en/privacy_page) to know more about how we collect, use and transfer the personal data of our candidates.\n\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.\n\nCompany - Amazon Development Center (Romania) S.R.L.\n\nJob ID: A10631987",
+   "extra": {
+    "employment_type": "Full-time",
+    "seniority": "Mid-Senior level"
+   },
+   "fingerprint": "amazon|senior technical program manager privacy|bucharest",
+   "first_seen": "2026-12-19T07:54:57+00:00",
+   "id": "5a0028bd9339",
+   "is_core": false,
+   "last_changed": "2026-12-19T07:54:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
+   "listings": {
+    "linkedin:4503750750": {
+     "first_seen": "2026-12-19T07:54:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
+     "misses": 0,
+     "native_id": "4503750750",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/senior-technical-program-manager-privacy-at-amazon-4503750750"
+    }
+   },
+   "location": "Bucharest, Bucharest, Romania",
+   "posted": "2026-12-17",
+   "primary": "linkedin:4503750750",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "Senior Technical Program Manager, Privacy"
   },
   "5a5ac8c8a6a0": {
    "category": "Adjacent",
@@ -4733,12 +5020,12 @@
    "id": "5b30a79382b0",
    "is_core": true,
    "last_changed": "2026-11-04T17:16:55+00:00",
-   "last_seen": "2026-11-26T15:17:19+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4486088731": {
      "first_seen": "2026-11-04T17:16:55+00:00",
      "last_checked": "2026-12-09T20:58:38+00:00",
-     "last_seen": "2026-11-26T15:17:19+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4486088731",
      "source": "linkedin",
@@ -4747,7 +5034,7 @@
     }
    },
    "location": "Romania",
-   "posted": "2026-11-25",
+   "posted": "2026-12-17",
    "primary": "linkedin:4486088731",
    "remote": false,
    "remote_ro": false,
@@ -4846,17 +5133,18 @@
    "first_seen": "2026-11-13T22:38:15+00:00",
    "id": "5d7e41637512",
    "is_core": false,
-   "last_changed": "2026-11-13T22:38:15+00:00",
+   "last_changed": "2026-12-19T07:54:57+00:00",
    "last_seen": "2026-11-19T21:35:58+00:00",
    "listings": {
     "linkedin:4490753773": {
+     "closed_at": "2026-12-19T07:54:57+00:00",
      "first_seen": "2026-11-13T22:38:15+00:00",
-     "last_checked": "2026-11-22T19:40:24+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-11-19T21:35:58+00:00",
      "misses": 0,
      "native_id": "4490753773",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/it-compliance-risk-management-expert-at-bcr-4490753773"
     }
    },
@@ -4865,7 +5153,7 @@
    "primary": "linkedin:4490753773",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "IT Compliance & Risk Management Expert"
   },
   "5e6f8724f448": {
@@ -4903,6 +5191,41 @@
    "remote_ro": false,
    "status": "active",
    "title": "Global Trade Compliance & Process Transformation Lead (SAP S/4)"
+  },
+  "5eaa48ff68bf": {
+   "category": "AML / KYC / FinCrime",
+   "city": "Iași",
+   "company": "Concentrix",
+   "content_hash": "e028691c59770e86",
+   "description": "Job Title\n\nJunior AML Analyst with English - Iasi, on-site\n\nJob Description\n\nApply with Concentrix!\n\nLooking to start or grow your career in banking, compliance, and financial crime prevention?\n\nJoin our team in Iași as a Junior AML Analyst and help review transaction activity, investigate alerts, and support the prevention of fraud and money laundering.\n\nThis is a great opportunity for candidates with strong attention to detail, analytical skills, and good English. Previous AML experience is not required — we provide fully paid training.\n\nCareer growth and personal development\n\nWe’ll give you all the training, cutting-edge technologies, and the continuing support you’ll need to succeed. At Concentrix, there’s a real career and personal growth potential. In fact, about 85% of our managers and leaders have been promoted from within! That’s why we offer a range of FREE Learning and Leadership Development programs designed to set you on your way to the kind of career you’ve always envisioned.\n\n🎯 What You Will Do\n\nReview transaction monitoring alerts\n\n• Analyze alerts generated by the system or escalated by other teams \n• Follow internal procedures and compliance guidelines \n\nInvestigate account activity\n\n• Use internal systems and external sources to review customer activity \n• Conduct structured checks to understand whether transactions are legitimate or potentially suspicious \n\nMake case decisions\n\n• Decide whether an alert can be closed \n• Identify possible policy breaches \n• Escalate cases to the AML Investigations Team when needed \n\nHandle back-office activities\n\n• Support day-to-day operational processes \n• Maintain accurate records and clear documentation \n\nKey Strengths\n\n🎯 What We Are Looking For:\n\n• Good English skills \n• Minimum high school diploma \n• Minimum 3 months of BPO experience OR higher education \n• Good PC skills \n• Strong attention to detail \n• Good analytical skills \n\nNice To Have\n\n• Knowledge of the banking sector \n• Previous experience in a similar field \n• Interest in AML, fraud prevention, or cryptocurrency \n\n🎯 What We Offer\n\nFull-time, indefinite employment contract\n\nAttractive salary\n\nBenefits Package\n\n• Flexible benefits through My Benefit Platform, including meal, gift, and holiday vouchers \n• Private medical insurance through Medicover, gym membership, partner discounts, and Bookster membership \n• Professional development courses, language classes, specialized training, and access to online and in-person events \n• Referral bonus opportunities of up to 5,000 RON, eyeglasses discount, Easter and Christmas incentives, and Employee Assistance Program \n• Fidelity and seniority bonuses \n\nCareer Growth\n\n• Paid training from the start \n• Real development opportunities \n• 85% of our leaders started in entry-level roles \n\n🎯 Why Apply\n\nNo AML experience needed, you will receive full paid training\n\nStrong career path- Ideal role if you want to build a future in banking, compliance, operations, or financial crime investigation\n\nStable opportunity- You’ll join a company where people grow, develop, and build long-term careers\n\nExperience the best version of you!\n\nIf all this feels like the perfect next step in your career journey, we want to hear from you. Apply today and discover why over 440k+ game-changers around the globe call Concentrix their “employer of choice.”\n\nConcentrix is an equal opportunity employer \n\nWe're proudly united as one team, one company, globally. We're committed to equal employment opportunities for all candidates and a work environment free from discrimination and harassment. All our recruitment practices are based on business needs, job requirements, and professional qualifications, without regard to race, age, gender identity, sexual orientation, religion, ethnicity, family or parental status, national origin, disability, or any other classification protected by applicable national laws.\n\nEligibility to work\n\nIn accordance with Romania’s law, only applicants who are legally authorized to work in Romania will be considered for this position.",
+   "extra": {
+    "employment_type": "Full-time",
+    "seniority": "Not Applicable"
+   },
+   "fingerprint": "concentrix|junior aml analyst with english iasi on site|iasi",
+   "first_seen": "2026-12-19T07:54:57+00:00",
+   "id": "5eaa48ff68bf",
+   "is_core": true,
+   "last_changed": "2026-12-19T07:54:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
+   "listings": {
+    "linkedin:4494200054": {
+     "first_seen": "2026-12-19T07:54:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
+     "misses": 0,
+     "native_id": "4494200054",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/junior-aml-analyst-with-english-iasi-on-site-at-concentrix-4494200054"
+    }
+   },
+   "location": "Iaşi, Iaşi, Romania",
+   "posted": "2026-12-18",
+   "primary": "linkedin:4494200054",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "Junior AML Analyst with English - Iasi, on-site"
   },
   "5f4664395e6f": {
    "category": "AML / KYC / FinCrime",
@@ -5103,11 +5426,11 @@
    "id": "6230bbe382e7",
    "is_core": true,
    "last_changed": "2026-12-16T01:12:57+00:00",
-   "last_seen": "2026-12-16T01:12:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4499992066": {
      "first_seen": "2026-12-16T01:12:57+00:00",
-     "last_seen": "2026-12-16T01:12:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4499992066",
      "source": "linkedin",
@@ -5137,11 +5460,11 @@
    "id": "626f81ae4577",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:272449": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "272449",
      "source": "hipo",
@@ -5350,11 +5673,11 @@
    "id": "659d0e8cd590",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:270032": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "270032",
      "source": "hipo",
@@ -5500,11 +5823,11 @@
    "id": "68887808a86a",
    "is_core": true,
    "last_changed": "2026-12-16T01:12:57+00:00",
-   "last_seen": "2026-12-16T01:12:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4502615032": {
      "first_seen": "2026-12-16T01:12:57+00:00",
-     "last_seen": "2026-12-16T01:12:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4502615032",
      "source": "linkedin",
@@ -5536,11 +5859,11 @@
    "id": "6894c9047642",
    "is_core": false,
    "last_changed": "2026-12-03T13:22:45+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "sg:850": {
      "first_seen": "2026-12-03T13:22:45+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "850",
      "source": "sg",
@@ -6158,11 +6481,11 @@
    "id": "7659c2c69b91",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:272394": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "272394",
      "source": "hipo",
@@ -6193,12 +6516,12 @@
    "id": "76765eb5a25c",
    "is_core": true,
    "last_changed": "2026-11-04T17:16:55+00:00",
-   "last_seen": "2026-11-26T15:17:19+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4487278949": {
      "first_seen": "2026-11-04T17:16:55+00:00",
      "last_checked": "2026-11-23T21:26:01+00:00",
-     "last_seen": "2026-11-26T15:17:19+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4487278949",
      "source": "linkedin",
@@ -6207,7 +6530,7 @@
     }
    },
    "location": "Bucharest, Bucharest, Romania",
-   "posted": "2026-11-26",
+   "posted": "2026-12-17",
    "primary": "linkedin:4487278949",
    "remote": false,
    "remote_ro": false,
@@ -6367,13 +6690,13 @@
    "id": "7b12266a9dba",
    "is_core": false,
    "last_changed": "2026-12-11T20:51:27+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:274208": {
      "closed_at": "2026-12-02T10:50:46+00:00",
      "first_seen": "2026-11-19T21:35:58+00:00",
      "last_checked": "2026-12-02T10:50:46+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "274208",
      "source": "hipo",
@@ -6401,11 +6724,11 @@
    "id": "7b8acbb70871",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:272715": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "272715",
      "source": "hipo",
@@ -6483,7 +6806,7 @@
    "listings": {
     "linkedin:4472627009": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-11-22T19:40:24+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4472627009",
@@ -6756,12 +7079,12 @@
    "id": "817c5d7ab071",
    "is_core": true,
    "last_changed": "2026-11-04T17:16:55+00:00",
-   "last_seen": "2026-12-09T05:45:32+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4486545004": {
      "first_seen": "2026-11-04T22:41:09+00:00",
      "last_checked": "2026-11-26T05:05:25+00:00",
-     "last_seen": "2026-11-26T15:17:19+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4486545004",
      "source": "linkedin",
@@ -6805,7 +7128,7 @@
    "listings": {
     "linkedin:4453415895": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-11-22T19:40:24+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4453415895",
@@ -7230,11 +7553,11 @@
    "id": "8575a115b67e",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "banks:raiffeisen:3881": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "raiffeisen:3881",
      "source": "banks",
@@ -7423,12 +7746,12 @@
    "id": "8942369cced4",
    "is_core": true,
    "last_changed": "2026-12-09T20:58:38+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:274551": {
      "first_seen": "2026-12-12T11:04:43+00:00",
      "last_checked": "2026-12-16T12:22:48+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "274551",
      "source": "hipo",
@@ -7750,11 +8073,11 @@
    "id": "8ea893db937e",
    "is_core": false,
    "last_changed": "2026-11-27T18:59:15+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "sg:503": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "503",
      "source": "sg",
@@ -7763,7 +8086,7 @@
     },
     "sg:510": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "510",
      "source": "sg",
@@ -7772,7 +8095,7 @@
     },
     "sg:520": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "520",
      "source": "sg",
@@ -8079,17 +8402,18 @@
    "first_seen": "2026-11-03T21:01:58+00:00",
    "id": "94088e09da9e",
    "is_core": false,
-   "last_changed": "2026-11-03T21:01:58+00:00",
+   "last_changed": "2026-12-19T07:54:57+00:00",
    "last_seen": "2026-11-04T09:13:00+00:00",
    "listings": {
     "linkedin:4486073773": {
+     "closed_at": "2026-12-19T07:54:57+00:00",
      "first_seen": "2026-11-03T21:01:58+00:00",
-     "last_checked": "2026-11-22T19:40:24+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-11-04T09:13:00+00:00",
      "misses": 0,
      "native_id": "4486073773",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/digital-tax-compliance-lead-at-siemens-energy-4486073773"
     }
    },
@@ -8098,7 +8422,7 @@
    "primary": "linkedin:4486073773",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Digital Tax Compliance Lead"
   },
   "944ca7b1d062": {
@@ -8226,7 +8550,7 @@
    "listings": {
     "linkedin:4491868806": {
      "first_seen": "2026-11-18T21:59:47+00:00",
-     "last_checked": "2026-11-22T19:40:24+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-16T01:12:57+00:00",
      "misses": 0,
      "native_id": "4491868806",
@@ -8579,11 +8903,11 @@
    "id": "995bc545c42b",
    "is_core": true,
    "last_changed": "2026-11-25T22:33:32+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "sg:399": {
      "first_seen": "2026-11-25T22:33:32+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "399",
      "source": "sg",
@@ -8592,7 +8916,7 @@
     },
     "sg:836": {
      "first_seen": "2026-12-02T10:50:46+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "836",
      "source": "sg",
@@ -8695,11 +9019,11 @@
    "id": "9b128f6551e5",
    "is_core": true,
    "last_changed": "2026-12-16T01:12:57+00:00",
-   "last_seen": "2026-12-16T01:12:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4502668311": {
      "first_seen": "2026-12-16T01:12:57+00:00",
-     "last_seen": "2026-12-16T01:12:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4502668311",
      "source": "linkedin",
@@ -8817,7 +9141,7 @@
    "listings": {
     "linkedin:4456073091": {
      "first_seen": "2026-10-29T21:09:22+00:00",
-     "last_checked": "2026-11-22T19:40:24+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4456073091",
@@ -8928,12 +9252,12 @@
    "id": "a28fb1dc9224",
    "is_core": false,
    "last_changed": "2026-11-04T17:16:55+00:00",
-   "last_seen": "2026-11-26T15:17:19+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4486368960": {
      "first_seen": "2026-11-04T17:16:55+00:00",
      "last_checked": "2026-12-09T20:58:38+00:00",
-     "last_seen": "2026-11-26T15:17:19+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4486368960",
      "source": "linkedin",
@@ -8942,7 +9266,7 @@
     }
    },
    "location": "Bucharest, Bucharest, Romania",
-   "posted": "2026-11-25",
+   "posted": "2026-12-17",
    "primary": "linkedin:4486368960",
    "remote": false,
    "remote_ro": false,
@@ -9210,12 +9534,12 @@
    "id": "aca13a23ca41",
    "is_core": true,
    "last_changed": "2026-10-30T19:23:52+00:00",
-   "last_seen": "2026-11-26T15:17:19+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4466232292": {
      "first_seen": "2026-10-30T19:23:52+00:00",
      "last_checked": "2026-12-16T01:12:57+00:00",
-     "last_seen": "2026-11-26T15:17:19+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4466232292",
      "source": "linkedin",
@@ -9224,7 +9548,7 @@
     }
    },
    "location": "Bucharest, Bucharest, Romania",
-   "posted": "2026-11-20",
+   "posted": "2026-12-12",
    "primary": "linkedin:4466232292",
    "remote": false,
    "remote_ro": false,
@@ -9245,11 +9569,11 @@
    "id": "ad455b50c031",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:272945": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "272945",
      "source": "hipo",
@@ -9395,12 +9719,12 @@
    "id": "b108a49e5c75",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T01:12:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4438722532": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-12-09T20:58:38+00:00",
-     "last_seen": "2026-12-16T01:12:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4438722532",
      "source": "linkedin",
@@ -9606,12 +9930,12 @@
    "id": "b6501944296c",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-16T01:12:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4466192009": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-23T21:26:01+00:00",
-     "last_seen": "2026-12-16T01:12:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4466192009",
      "source": "linkedin",
@@ -9994,13 +10318,13 @@
    "id": "bc1193d0c473",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:272925": {
      "closed_at": "2026-11-08T07:22:26+00:00",
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-08T07:22:26+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "272925",
      "source": "hipo",
@@ -10152,6 +10476,7 @@
    "listings": {
     "linkedin:4500257996": {
      "first_seen": "2026-12-09T20:58:38+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-16T01:12:57+00:00",
      "misses": 0,
      "native_id": "4500257996",
@@ -10255,7 +10580,7 @@
    "id": "bfd0c8d8c823",
    "is_core": false,
    "last_changed": "2026-11-19T21:35:58+00:00",
-   "last_seen": "2026-11-26T05:05:25+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4491385632": {
      "first_seen": "2026-11-19T21:35:58+00:00",
@@ -10266,6 +10591,15 @@
      "source": "linkedin",
      "status": "open",
      "url": "https://ro.linkedin.com/jobs/view/freelance-social-compliance-auditor-slcp-verifier-at-leadership-sustainability-4491385632"
+    },
+    "linkedin:4504329591": {
+     "first_seen": "2026-12-19T07:54:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
+     "misses": 0,
+     "native_id": "4504329591",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/freelance-social-compliance-auditor-slcp-verifier-at-leadership-sustainability-4504329591"
     }
    },
    "location": "Romania",
@@ -10344,6 +10678,41 @@
    "remote_ro": false,
    "status": "active",
    "title": "Contract Performance and Business Compliance"
+  },
+  "c295d6839d67": {
+   "category": "Compliance",
+   "city": "Cluj-Napoca",
+   "company": "BMW TechWorks Romania",
+   "content_hash": "378ae7e33b240ff9",
+   "description": "li]:list-[lower-alpha] \" data-controller=\"careersite--responsive-video\">\n\nWho We Are\n\nEverything at BMW TechWorks begins with passion. It transforms a job into a calling. It motivates us to continually reinvent mobility and bring new ideas to life and onto the roads. Passion for collaborative projects turns a team into a strong unit where every viewpoint is appreciated.\n\nWhatever You Aspire To, At BMW TechWorks We Live And Breathe Software And We Offer a Wide Variety Of Departments And Fields Where You Can Share Your Professional Passion With Us. By Delivering Software All The Way From The Idea To The Final Product, We Lead BMW Into The Future Of Digitalization And Mobility. And This Also Means\n\n• We search for excellence \n• We get involved \n• We keep it simple \n• We share trust \n\nJoin BMW TechWorks on our journey of innovation and excellence as we redefine the future of motion, one product at a time. Our engineers are vital to the innovation and digitalization of BMW Group's driving machines, production, sales and banking processes, and you could be part of our evolving teams.\n\nWhat Awaits You\n\nAs Compliance Officer, you will act as an independent monitoring, advisory and reporting function, ensuring that the Company’s activities comply with applicable laws, regulatory requirements, internal policies and industry standards.\n\nYour primary focus will be the compliance function, with legal advisory responsibilities performed as a complementary activity. In case of conflicts of interest, external legal counsel will be engaged.\n\nThe role is carried out independently, without operational decision-making authority, in accordance with the Rules of Procedure for the Compliance Officer, which prevail in case of inconsistencies.\n\nWithin the Three Lines of Defense model, the Compliance Officer represents the second line of defense and coordinates audit-related activities across the governance framework.\n\nYour Responsibilities Will Include\n\n• Defining and continuously improving the compliance management system and strategy\n• Drafting and reviewing internal policies, procedures and legal documents, and supporting contract-related matters\n• Monitoring legal and regulatory developments and advising Directors on implications\n• Conducting compliance reviews, audits and risk assessments, and defining mitigation measures\n• Managing whistleblowing channels and supporting investigations of suspected misconduct\n• Reporting to Directors and Shareholders on compliance status, risks and incidents\n• Ensuring compliance with legal, regulatory and IT-related requirements, including data protection, cybersecurity and information security\n• GDPR monitoring, advisory and awareness activities\n• Managing key compliance risks such as anti-corruption, antitrust, AML, fraud prevention and data protection\n• Delivering compliance training and awareness programmes\n• Liaising with internal and external stakeholders, including auditors and authorities\n• Supporting shareholder-related governance activities and maintaining compliance documentation\n• Promoting a strong culture of integrity and compliance\n\nWhat should you bring along \n\n• University Degree in Law\n• Proven professional experience of at least 5 years in compliance and/or legal roles, preferably in an international or regulated business environment\n• Strong knowledge of corporate compliance, data protection, antitrust, anti-corruption and relevant regulatory frameworks\n• High level of integrity, independence and ethical standards\n• Excellent communication, presentation and stakeholder management skills\n• Ability to work independently, manage multiple priorities and provide clear, structured advice to senior leadership\n• Very good command of English, both written and spoken\n\nNice To Have\n\n• Supporting certification frameworks such as ISO standards and business continuity management\n• Practical experience with certification and control frameworks such as ISO 27001, ISO/IEC 20000-1, VDA-ISA and ISO/IEC 22301\n\nWhat do we offer?\n\n• Challenging projects with which we are shaping the mobility of tomorrow. \n• Great team spirit within an international team \n• State-of-the-art global IT landscape and processes \n• 100% implementation of the Agile Working Model methodology \n• Wide range of personal & professional development opportunities \n• High level of job security \n• Dynamic and highly-motivating work environment \n\nYou can find our Candidate Privacy Policy: https://www.bmwtechworks.ro/en/policies/candidate-notice\n\nJoin BMW TechWorks Romania and be part of the team redefining the future of motion, one product at a time.",
+   "extra": {
+    "employment_type": "Full-time",
+    "seniority": "Not Applicable"
+   },
+   "fingerprint": "bmw techworks|compliance officer|cluj-napoca",
+   "first_seen": "2026-12-19T07:54:57+00:00",
+   "id": "c295d6839d67",
+   "is_core": true,
+   "last_changed": "2026-12-19T07:54:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
+   "listings": {
+    "linkedin:4502933113": {
+     "first_seen": "2026-12-19T07:54:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
+     "misses": 0,
+     "native_id": "4502933113",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/compliance-officer-at-bmw-techworks-romania-4502933113"
+    }
+   },
+   "location": "Cluj-Napoca, Cluj, Romania",
+   "posted": "2026-12-18",
+   "primary": "linkedin:4502933113",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "Compliance Officer"
   },
   "c31ff384ff26": {
    "category": "Adjacent",
@@ -10477,11 +10846,11 @@
    "id": "c66d1785f9be",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:272705": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "272705",
      "source": "hipo",
@@ -10562,7 +10931,7 @@
    "listings": {
     "linkedin:4490727355": {
      "first_seen": "2026-11-13T16:23:40+00:00",
-     "last_checked": "2026-11-22T19:40:24+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-16T01:12:57+00:00",
      "misses": 0,
      "native_id": "4490727355",
@@ -10898,12 +11267,14 @@
      "url": "https://jobs.workable.com/view/5DbYWoCnrubuEbHwwmppbv/remote-french-corporate-%26-regulatory-legal-specialist-(sme)---ai-evaluator-in-romania-at-volga-partners"
     },
     "linkedin:4502273412": {
+     "closed_at": "2026-12-19T07:54:57+00:00",
      "first_seen": "2026-12-16T01:12:57+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-16T01:12:57+00:00",
      "misses": 0,
      "native_id": "4502273412",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/french-corporate-regulatory-legal-specialist-sme-ai-evaluator-at-volga-partners-4502273412"
     }
    },
@@ -11003,12 +11374,12 @@
    "id": "cdc9c595739a",
    "is_core": false,
    "last_changed": "2026-11-16T20:31:27+00:00",
-   "last_seen": "2026-12-16T01:12:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4490657293": {
      "first_seen": "2026-11-16T20:31:27+00:00",
      "last_checked": "2026-11-23T21:26:01+00:00",
-     "last_seen": "2026-12-16T01:12:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4490657293",
      "source": "linkedin",
@@ -11234,11 +11605,11 @@
    "id": "d267925e338c",
    "is_core": true,
    "last_changed": "2026-12-16T01:12:57+00:00",
-   "last_seen": "2026-12-16T01:12:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4500706667": {
      "first_seen": "2026-12-16T01:12:57+00:00",
-     "last_seen": "2026-12-16T01:12:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4500706667",
      "source": "linkedin",
@@ -11309,6 +11680,7 @@
    "listings": {
     "linkedin:4500527459": {
      "first_seen": "2026-12-16T01:12:57+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-16T01:12:57+00:00",
      "misses": 0,
      "native_id": "4500527459",
@@ -11407,17 +11779,19 @@
      "url": "https://ro.linkedin.com/jobs/view/regulatory-reporting-analyst-at-societe-generale-global-solution-centre-4490378389"
     },
     "linkedin:4490745896": {
+     "closed_at": "2026-12-19T07:54:57+00:00",
      "first_seen": "2026-11-13T22:38:15+00:00",
-     "last_checked": "2026-11-22T19:40:24+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-11-19T21:35:58+00:00",
      "misses": 0,
      "native_id": "4490745896",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/regulatory-reporting-analyst-at-societe-generale-global-solution-centre-4490745896"
     },
     "linkedin:4500809708": {
      "first_seen": "2026-12-16T01:12:57+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-16T01:12:57+00:00",
      "misses": 0,
      "native_id": "4500809708",
@@ -11543,7 +11917,7 @@
    "first_seen": "2026-11-07T16:31:26+00:00",
    "id": "d768a95586e2",
    "is_core": true,
-   "last_changed": "2026-11-07T16:31:26+00:00",
+   "last_changed": "2026-12-19T07:54:57+00:00",
    "last_seen": "2026-11-19T21:35:58+00:00",
    "listings": {
     "linkedin:4487605652": {
@@ -11558,13 +11932,14 @@
      "url": "https://ro.linkedin.com/jobs/view/fincrime-analyst-external-enquiries-italian-at-revolut-4487605652"
     },
     "linkedin:4489556935": {
+     "closed_at": "2026-12-19T07:54:57+00:00",
      "first_seen": "2026-11-13T16:23:40+00:00",
-     "last_checked": "2026-11-22T19:40:24+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-11-19T21:35:58+00:00",
      "misses": 0,
      "native_id": "4489556935",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/fincrime-analyst-external-enquiries-italian-at-revolut-4489556935"
     }
    },
@@ -11573,7 +11948,7 @@
    "primary": "linkedin:4487605652",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "FinCrime Analyst (External Enquiries) - Italian"
   },
   "d7ec017db871": {
@@ -11662,11 +12037,11 @@
    "id": "d814c70fc324",
    "is_core": false,
    "last_changed": "2026-12-16T01:12:57+00:00",
-   "last_seen": "2026-12-16T01:12:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4491902988": {
      "first_seen": "2026-12-16T01:12:57+00:00",
-     "last_seen": "2026-12-16T01:12:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4491902988",
      "source": "linkedin",
@@ -11980,7 +12355,7 @@
    "id": "dc031993ce11",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:273119": {
      "closed_at": "2026-11-11T06:18:30+00:00",
@@ -11995,7 +12370,7 @@
     },
     "hipo:273991": {
      "first_seen": "2026-11-17T03:55:32+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "273991",
      "source": "hipo",
@@ -12136,6 +12511,7 @@
     },
     "linkedin:4499611953": {
      "first_seen": "2026-12-16T01:12:57+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-16T01:12:57+00:00",
      "misses": 0,
      "native_id": "4499611953",
@@ -12202,11 +12578,11 @@
    "id": "df00e5b4c6f7",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:272399": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "272399",
      "source": "hipo",
@@ -12241,7 +12617,7 @@
    "listings": {
     "linkedin:4455971964": {
      "first_seen": "2026-10-29T15:58:29+00:00",
-     "last_checked": "2026-11-22T19:40:24+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-16T01:12:57+00:00",
      "misses": 0,
      "native_id": "4455971964",
@@ -12273,11 +12649,11 @@
    "id": "df6c6008aaa6",
    "is_core": true,
    "last_changed": "2026-12-16T01:12:57+00:00",
-   "last_seen": "2026-12-16T01:12:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4501721233": {
      "first_seen": "2026-12-16T01:12:57+00:00",
-     "last_seen": "2026-12-16T01:12:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4501721233",
      "source": "linkedin",
@@ -12286,7 +12662,7 @@
     }
    },
    "location": "Cluj-Napoca, Cluj, Romania",
-   "posted": "2026-12-12",
+   "posted": "2026-12-19",
    "primary": "linkedin:4501721233",
    "remote": false,
    "remote_ro": false,
@@ -12308,12 +12684,12 @@
    "id": "df8329a15656",
    "is_core": true,
    "last_changed": "2026-10-29T15:58:29+00:00",
-   "last_seen": "2026-12-09T20:58:38+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4479153379": {
      "first_seen": "2026-11-06T17:32:20+00:00",
      "last_checked": "2026-11-26T15:17:19+00:00",
-     "last_seen": "2026-11-13T07:58:08+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4479153379",
      "source": "linkedin",
@@ -12458,7 +12834,7 @@
    "listings": {
     "linkedin:4490755742": {
      "first_seen": "2026-11-13T22:38:15+00:00",
-     "last_checked": "2026-11-22T19:40:24+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4490755742",
@@ -12486,17 +12862,18 @@
    "first_seen": "2026-10-29T15:23:53+00:00",
    "id": "e172e48ca194",
    "is_core": true,
-   "last_changed": "2026-10-29T15:23:53+00:00",
+   "last_changed": "2026-12-19T07:54:57+00:00",
    "last_seen": "2026-10-29T15:23:53+00:00",
    "listings": {
     "linkedin:4473799265": {
+     "closed_at": "2026-12-19T07:54:57+00:00",
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-11-22T19:40:24+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-10-29T15:23:53+00:00",
      "misses": 0,
      "native_id": "4473799265",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/financial-crime-intelligence-officer-at-worldline-4473799265"
     }
    },
@@ -12505,7 +12882,7 @@
    "primary": "linkedin:4473799265",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Financial Crime Intelligence Officer"
   },
   "e225bcf19a64": {
@@ -12596,7 +12973,7 @@
    "listings": {
     "linkedin:4482745131": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-11-22T19:40:24+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4482745131",
@@ -13268,12 +13645,14 @@
      "url": "https://ro.linkedin.com/jobs/view/senior-digital-product-specialist-aml-txm-compliance-at-unicredit-4486364893"
     },
     "linkedin:4500716163": {
+     "closed_at": "2026-12-19T07:54:57+00:00",
      "first_seen": "2026-12-16T01:12:57+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-12-16T01:12:57+00:00",
      "misses": 0,
      "native_id": "4500716163",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/senior-digital-product-specialist-aml-txm-compliance-at-unicredit-4500716163"
     }
    },
@@ -13299,11 +13678,11 @@
    "id": "f6138a47738e",
    "is_core": true,
    "last_changed": "2026-11-12T18:57:54+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:273924": {
      "first_seen": "2026-11-12T18:57:54+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "273924",
      "source": "hipo",
@@ -13359,7 +13738,7 @@
    "category": "Compliance",
    "city": "Romania",
    "company": "BMW TechWorks Romania",
-   "content_hash": "1d27e2b850d1f03e",
+   "content_hash": "441fa2b80e061cc2",
    "description": "Who we are \nEverything at BMW TechWorks begins with passion. It transforms a job into a calling. It motivates us to continually reinvent mobility and bring new ideas to life and onto the roads. Passion for collaborative projects turns a team into a strong unit where every viewpoint is appreciated. \nWhatever you aspire to, at BMW TechWorks we live and breathe software and we offer a wide variety of departments and fields where you can share your professional passion with us. By delivering software all the way from the idea to the final product, we lead BMW into the future of digitalization and mobility. And this also means: \n• We search for excellence \n\n• We get involved \n\n• We keep it simple \n\n• We share trust \n\nJoin BMW TechWorks on our journey of innovation and excellence as we redefine the future of motion, one product at a time. Our engineers are vital to the innovation and digitalization of BMW Group's driving machines, production, sales and banking processes, and you could be part of our evolving teams. \n\nWhat awaits you \nAs Chief Compliance Officer, you will act as an independent monitoring, advisory and reporting function, ensuring that the Company's activities comply with applicable laws, regulatory requirements, internal policies and industry standards.\nYour primary focus will be the compliance function, with legal advisory responsibilities performed as a complementary activity. In case of conflicts of interest, external legal counsel will be engaged.\nThe role is carried out independently, without operational decision-making authority, in accordance with the Rules of Procedure for the Compliance Officer, which prevail in case of inconsistencies.\nWithin the Three Lines of Defense model, the Compliance Officer represents the second line of defense and coordinates audit-related activities across the governance framework. The role also includes acting as Data Protection Officer (DPO) in accordance with GDPR.\nYour responsibilities will include:\no Defining and continuously improving the compliance management system and strategy\no Drafting and reviewing internal policies, procedures and legal documents, and supporting contract-related matters\no Monitoring legal and regulatory developments and advising Directors on implications\no Conducting compliance reviews, audits and risk assessments, and defining mitigation measures\no Managing whistleblowing channels and supporting investigations of suspected misconduct\no Reporting to Directors and Shareholders on compliance status, risks and incidents\no Ensuring compliance with legal, regulatory and IT-related requirements, including data protection, cybersecurity and information security\no Acting as DPO, including GDPR monitoring, advisory and awareness activities\no Managing key compliance risks such as anti-corruption, antitrust, AML, fraud prevention and data protection\no Supporting certification frameworks such as ISO standards and business continuity management\no Delivering compliance training and awareness programmes\no Liaising with internal and external stakeholders, including auditors and authorities\no Supporting shareholder-related governance activities and maintaining compliance documentation\no Promoting a strong culture of integrity and compliance\n\nWhat should you bring along \no University Degree in Law or a comparable relevant field\no Proven professional experience of at least 5 years in compliance and/or legal roles, preferably in an international or regulated business environment\no Strong knowledge of corporate compliance, data protection, antitrust, anti-corruption and relevant regulatory frameworks\no Practical experience with certification and control frameworks such as ISO 27001, ISO/IEC 20000-1, VDA-ISA and ISO/IEC 22301\no High level of integrity, independence and ethical standards\no Excellent communication, presentation and stakeholder management skills\no Ability to work independently, manage multiple priorities and provide clear, structured advice to senior leadership\no Very good command of English, both written and spoken\nWhat do we offer? \n• Challenging projects with which we are shaping the mobility of tomorrow. \n\n• Great team spirit within an international team \n\n• State-of-the-art global IT landscape and processes \n\n• 100% implementation of the Agile Working Model methodology \n\n• Wide range of personal & professional development opportunities \n\n• High level of job security \n\n• Dynamic and highly-motivating work environment",
    "extra": {
     "refreshed": "2026-12-08"
@@ -13368,17 +13747,17 @@
    "first_seen": "2026-12-08T07:41:59+00:00",
    "id": "f7c646bc7266",
    "is_core": true,
-   "last_changed": "2026-12-08T07:41:59+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_changed": "2026-12-19T07:54:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:274646": {
      "first_seen": "2026-12-08T07:41:59+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "274646",
      "source": "hipo",
      "status": "open",
-     "url": "https://www.hipo.ro/locuri-de-munca/locuri_de_munca/274646/BMW-TechWorks-Romania/Chief-Compliance-Officer"
+     "url": "https://www.hipo.ro/locuri-de-munca/locuri_de_munca/274646/BMW-TechWorks-Romania/Compliance-Officer"
     }
    },
    "location": "Hybrid, Romania",
@@ -13387,7 +13766,7 @@
    "remote": false,
    "remote_ro": false,
    "status": "active",
-   "title": "Chief Compliance Officer"
+   "title": "Compliance Officer"
   },
   "f9d2f42aa47a": {
    "category": "Adjacent",
@@ -13408,7 +13787,7 @@
    "listings": {
     "linkedin:4453427790": {
      "first_seen": "2026-10-29T15:58:29+00:00",
-     "last_checked": "2026-11-22T19:40:24+00:00",
+     "last_checked": "2026-12-19T07:54:57+00:00",
      "last_seen": "2026-11-19T21:35:58+00:00",
      "misses": 0,
      "native_id": "4453427790",
@@ -13567,11 +13946,11 @@
    "id": "faba24e96b52",
    "is_core": true,
    "last_changed": "2026-12-03T13:22:45+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:274550": {
      "first_seen": "2026-12-03T13:22:45+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "274550",
      "source": "hipo",
@@ -13734,13 +14113,13 @@
    "id": "fd4b8ea8113a",
    "is_core": true,
    "last_changed": "2026-11-20T20:17:31+00:00",
-   "last_seen": "2026-12-19T02:08:40+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "hipo:269673": {
      "closed_at": "2026-11-08T07:22:26+00:00",
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-08T07:22:26+00:00",
-     "last_seen": "2026-12-19T02:08:40+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "269673",
      "source": "hipo",
@@ -13807,11 +14186,11 @@
    "id": "fd9fa918838a",
    "is_core": true,
    "last_changed": "2026-12-16T01:12:57+00:00",
-   "last_seen": "2026-12-16T01:12:57+00:00",
+   "last_seen": "2026-12-19T07:54:57+00:00",
    "listings": {
     "linkedin:4501251140": {
      "first_seen": "2026-12-16T01:12:57+00:00",
-     "last_seen": "2026-12-16T01:12:57+00:00",
+     "last_seen": "2026-12-19T07:54:57+00:00",
      "misses": 0,
      "native_id": "4501251140",
      "source": "linkedin",
@@ -13867,9 +14246,9 @@
  "meta": {
   "ai_baseline_done": true,
   "baseline_done": true,
-  "last_run": "2026-12-19T02:08:40+00:00",
+  "last_run": "2026-12-19T07:54:57+00:00",
   "pending_alerts": [],
-  "runs": 197
+  "runs": 198
  },
  "sources": {
   "ai_sweep": {
@@ -13880,25 +14259,25 @@
    "last_ok": "2026-12-18T11:30:56+00:00"
   },
   "ats": {
-   "fail_streak": 9,
-   "last_attempt": "2026-12-19T02:08:40+00:00",
+   "fail_streak": 10,
+   "last_attempt": "2026-12-19T07:54:57+00:00",
    "last_count": 447,
    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://jobs.workable.com/api/v1/jobs?query=GDPR&location=Romania'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "last_ok": "2026-12-17T02:23:34+00:00"
   },
   "banks": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-19T02:08:40+00:00",
+   "last_attempt": "2026-12-19T07:54:57+00:00",
    "last_count": 257,
    "last_error": null,
-   "last_ok": "2026-12-19T02:08:40+00:00"
+   "last_ok": "2026-12-19T07:54:57+00:00"
   },
   "hipo": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-19T02:08:40+00:00",
-   "last_count": 399,
+   "last_attempt": "2026-12-19T07:54:57+00:00",
+   "last_count": 419,
    "last_error": null,
-   "last_ok": "2026-12-19T02:08:40+00:00"
+   "last_ok": "2026-12-19T07:54:57+00:00"
   },
   "juridice": {
    "fail_streak": 1,
@@ -13906,31 +14285,31 @@
    "last_error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://cariere.juridice.ro/wp-json/wp/v2/posts?search=compliance&after=2026-08-15T00%3A00%3A00&per_page=100&page=1&_fields=id%2Cdate%2Clink%2Ctitle%2Ccontent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/"
   },
   "linkedin": {
-   "fail_streak": 12,
-   "last_attempt": "2026-12-19T02:08:40+00:00",
-   "last_count": 239,
-   "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=AML&location=Romania&f_TPR=r604800&sortBy=DD&start=20'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-   "last_ok": "2026-12-16T01:12:57+00:00"
+   "fail_streak": 0,
+   "last_attempt": "2026-12-19T07:54:57+00:00",
+   "last_count": 216,
+   "last_error": null,
+   "last_ok": "2026-12-19T07:54:57+00:00"
   },
   "posturi_gov": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-19T02:08:40+00:00",
+   "last_attempt": "2026-12-19T07:54:57+00:00",
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-12-19T02:08:40+00:00"
+   "last_ok": "2026-12-19T07:54:57+00:00"
   },
   "sg": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-19T02:08:40+00:00",
+   "last_attempt": "2026-12-19T07:54:57+00:00",
    "last_count": 86,
    "last_error": null,
-   "last_ok": "2026-12-19T02:08:40+00:00"
+   "last_ok": "2026-12-19T07:54:57+00:00"
   },
   "workday": {
-   "fail_streak": 22,
-   "last_attempt": "2026-12-19T02:08:40+00:00",
+   "fail_streak": 23,
+   "last_attempt": "2026-12-19T07:54:57+00:00",
    "last_count": 939,
-   "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+   "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "last_ok": "2026-12-09T05:45:32+00:00"
   }
  }

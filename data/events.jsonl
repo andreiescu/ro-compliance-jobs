@@ -490,3 +490,21 @@
 {"ts": "2026-12-17T02:23:34+00:00", "job_id": "ca975cd4cf3a", "type": "NEW", "diff": {}, "notified": true, "silent": false}
 {"ts": "2026-12-17T09:47:13+00:00", "job_id": "f025b861cd02", "type": "REACTIVATED", "diff": {"via": "banks"}, "notified": true, "silent": false}
 {"ts": "2026-12-18T22:46:57+00:00", "job_id": "f025b861cd02", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "c295d6839d67", "type": "NEW", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "5eaa48ff68bf", "type": "NEW", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "161205eb2793", "type": "NEW", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "445d2adf9578", "type": "NEW", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "172342c19e22", "type": "NEW", "diff": {}, "notified": true, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "06ce4f088432", "type": "NEW", "diff": {}, "notified": true, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "2c04986b286f", "type": "NEW", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "2f0a40e5cf8e", "type": "NEW", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "366f8878fbdc", "type": "UPDATED", "diff": {"title": ["Junior Fraud Analyst", "Junior Fraud Analyst - Italian Speaking"], "location": ["Iaşi, Iaşi, Romania", "Iaşi, Romania"]}, "notified": false, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "5a0028bd9339", "type": "NEW", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "f7c646bc7266", "type": "UPDATED", "diff": {"title": ["Chief Compliance Officer", "Compliance Officer"]}, "notified": false, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "07114d0dc6bc", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "1b89ad19ceca", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "210454a02d0a", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "5d7e41637512", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "94088e09da9e", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "d768a95586e2", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T07:54:57+00:00", "job_id": "e172e48ca194", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
