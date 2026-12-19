@@ -509,3 +509,14 @@
 {"ts": "2026-12-19T07:54:57+00:00", "job_id": "d768a95586e2", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
 {"ts": "2026-12-19T07:54:57+00:00", "job_id": "e172e48ca194", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
 {"ts": "2026-12-19T10:56:33+00:00", "job_id": "6184a9d0ad49", "type": "NEW", "diff": {}, "notified": true, "silent": false}
+{"ts": "2026-12-19T14:10:53+00:00", "job_id": "22afd7330fd9", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T14:10:53+00:00", "job_id": "2fcad853e91b", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T14:10:53+00:00", "job_id": "3df41ceb6bec", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T14:10:53+00:00", "job_id": "3e59340eac2f", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T14:10:53+00:00", "job_id": "405c864f6e14", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T14:10:53+00:00", "job_id": "5a6e6c6586bd", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T14:10:53+00:00", "job_id": "8de087e6c91b", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T14:10:53+00:00", "job_id": "ac46db830cf4", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T14:10:53+00:00", "job_id": "b145423aa873", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T14:10:53+00:00", "job_id": "ca700464633b", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T14:10:53+00:00", "job_id": "fa069f1bc4dd", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
