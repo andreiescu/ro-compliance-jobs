@@ -508,3 +508,4 @@
 {"ts": "2026-12-19T07:54:57+00:00", "job_id": "94088e09da9e", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
 {"ts": "2026-12-19T07:54:57+00:00", "job_id": "d768a95586e2", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
 {"ts": "2026-12-19T07:54:57+00:00", "job_id": "e172e48ca194", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-19T10:56:33+00:00", "job_id": "6184a9d0ad49", "type": "NEW", "diff": {}, "notified": true, "silent": false}

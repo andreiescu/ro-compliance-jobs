@@ -5342,6 +5342,38 @@
    "status": "active",
    "title": "Group Chief Compliance & Legal Officer"
   },
+  "6184a9d0ad49": {
+   "category": "Compliance",
+   "city": "Remote - Worldwide",
+   "company": "Tether",
+   "content_hash": "1373bcf74e5c3443",
+   "description": "Full-time remote role building and maintaining rules and safeguards for conduct risk, fraud, market manipulation, customer protection and governance. Advises leadership on ethics and regulatory obligations, runs risk assessments and control testing, leads misconduct and fraud investigations, delivers ethics/conduct training, prepares board and regulator reports, tracks new regulations and supervises junior compliance staff. Requires a degree in law, business or finance and 5-8 years in financial-services compliance, conduct risk or ethics; CFE/ICA/CCEP-I preferred; fluent English.",
+   "extra": {},
+   "fingerprint": "tether|senior compliance specialist regulatory compliance|remote - worldwide",
+   "first_seen": "2026-12-19T10:56:33+00:00",
+   "id": "6184a9d0ad49",
+   "is_core": true,
+   "last_changed": "2026-12-19T10:56:33+00:00",
+   "last_seen": "2026-12-19T10:56:33+00:00",
+   "listings": {
+    "ai_sweep:9fe2a81abc68": {
+     "first_seen": "2026-12-19T10:56:33+00:00",
+     "last_seen": "2026-12-19T10:56:33+00:00",
+     "misses": 0,
+     "native_id": "9fe2a81abc68",
+     "source": "ai_sweep",
+     "status": "open",
+     "url": "https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance-3"
+    }
+   },
+   "location": "Remote - Worldwide",
+   "posted": null,
+   "primary": "ai_sweep:9fe2a81abc68",
+   "remote": true,
+   "remote_ro": true,
+   "status": "active",
+   "title": "Senior Compliance Specialist, Regulatory Compliance"
+  },
   "61bb0bafa3d4": {
    "category": "AML / KYC / FinCrime",
    "city": "Iași",
@@ -14246,17 +14278,17 @@
  "meta": {
   "ai_baseline_done": true,
   "baseline_done": true,
-  "last_run": "2026-12-19T07:54:57+00:00",
+  "last_run": "2026-12-19T10:56:33+00:00",
   "pending_alerts": [],
-  "runs": 198
+  "runs": 199
  },
  "sources": {
   "ai_sweep": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-18T11:30:56+00:00",
-   "last_count": 0,
+   "last_attempt": "2026-12-19T10:56:33+00:00",
+   "last_count": 1,
    "last_error": null,
-   "last_ok": "2026-12-18T11:30:56+00:00"
+   "last_ok": "2026-12-19T10:56:33+00:00"
   },
   "ats": {
    "fail_streak": 10,
