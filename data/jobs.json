@@ -51,11 +51,11 @@
    "id": "011696fdc193",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:273376": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "273376",
      "source": "hipo",
@@ -131,11 +131,11 @@
    "id": "02fd265958f7",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:272759": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "272759",
      "source": "hipo",
@@ -175,7 +175,7 @@
     },
     "linkedin:4502076670": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4502076670",
      "source": "linkedin",
@@ -422,11 +422,11 @@
    "id": "06ce4f088432",
    "is_core": true,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4503995661": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4503995661",
      "source": "linkedin",
@@ -570,17 +570,18 @@
    "first_seen": "2026-11-13T00:24:01+00:00",
    "id": "080e75d3cf6d",
    "is_core": false,
-   "last_changed": "2026-11-13T00:24:01+00:00",
+   "last_changed": "2026-12-20T17:46:34+00:00",
    "last_seen": "2026-11-19T21:35:58+00:00",
    "listings": {
     "linkedin:4490517907": {
+     "closed_at": "2026-12-20T17:46:34+00:00",
      "first_seen": "2026-11-13T00:24:01+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-19T21:35:58+00:00",
      "misses": 0,
      "native_id": "4490517907",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/research-engineer-privacy-and-anonymization-singapore-time-at-pragmatike-4490517907"
     }
    },
@@ -589,7 +590,7 @@
    "primary": "linkedin:4490517907",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Research Engineer, Privacy and Anonymization (Singapore Time)"
   },
   "0941ac763316": {
@@ -642,11 +643,11 @@
    "id": "0976483708dc",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:272264": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "272264",
      "source": "hipo",
@@ -721,17 +722,18 @@
    "first_seen": "2026-11-10T01:33:06+00:00",
    "id": "0dd8bd395a39",
    "is_core": false,
-   "last_changed": "2026-11-10T01:33:06+00:00",
+   "last_changed": "2026-12-20T17:46:34+00:00",
    "last_seen": "2026-11-10T17:52:44+00:00",
    "listings": {
     "linkedin:4489144305": {
+     "closed_at": "2026-12-20T17:46:34+00:00",
      "first_seen": "2026-11-10T01:33:06+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-10T17:52:44+00:00",
      "misses": 0,
      "native_id": "4489144305",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/data-analyst-regulatory-analytics-and-reporting-at-ink-foundation-4489144305"
     }
    },
@@ -740,7 +742,7 @@
    "primary": "linkedin:4489144305",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Data Analyst, Regulatory Analytics and Reporting"
   },
   "0e249de014bc": {
@@ -755,11 +757,11 @@
    "id": "0e249de014bc",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:271855": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "271855",
      "source": "hipo",
@@ -768,7 +770,7 @@
     },
     "hipo:273394": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "273394",
      "source": "hipo",
@@ -832,7 +834,7 @@
    "listings": {
     "linkedin:4486521985": {
      "first_seen": "2026-11-05T20:41:51+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-11T21:59:04+00:00",
      "misses": 0,
      "native_id": "4486521985",
@@ -873,17 +875,18 @@
    "first_seen": "2026-11-10T01:33:06+00:00",
    "id": "104c6ad36c18",
    "is_core": false,
-   "last_changed": "2026-11-10T01:33:06+00:00",
+   "last_changed": "2026-12-20T17:46:34+00:00",
    "last_seen": "2026-11-10T17:52:44+00:00",
    "listings": {
     "linkedin:4489145349": {
+     "closed_at": "2026-12-20T17:46:34+00:00",
      "first_seen": "2026-11-10T01:33:06+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-10T17:52:44+00:00",
      "misses": 0,
      "native_id": "4489145349",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/product-manager-ii-financial-crime-operations-at-ink-foundation-4489145349"
     }
    },
@@ -892,7 +895,7 @@
    "primary": "linkedin:4489145349",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Product Manager II - Financial Crime Operations"
   },
   "11dea86d0f11": {
@@ -955,12 +958,12 @@
    "id": "1273b4fe0de9",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "banks:unicredit:117156": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-12-13T17:39:12+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "unicredit:117156",
      "source": "banks",
@@ -1155,11 +1158,11 @@
    "id": "161205eb2793",
    "is_core": false,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4502929386": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4502929386",
      "source": "linkedin",
@@ -1274,12 +1277,12 @@
    "id": "172342c19e22",
    "is_core": true,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-20T06:20:22+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4494618527": {
      "first_seen": "2026-12-19T07:54:57+00:00",
      "last_checked": "2026-12-19T14:10:53+00:00",
-     "last_seen": "2026-12-20T06:20:22+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4494618527",
      "source": "linkedin",
@@ -1518,12 +1521,12 @@
    "id": "1b6ae446201c",
    "is_core": true,
    "last_changed": "2026-11-25T12:57:46+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4494344225": {
      "first_seen": "2026-11-25T12:57:46+00:00",
      "last_checked": "2026-12-09T20:58:38+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4494344225",
      "source": "linkedin",
@@ -1592,7 +1595,7 @@
    "listings": {
     "linkedin:4455798557": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-12-16T01:12:57+00:00",
      "misses": 0,
      "native_id": "4455798557",
@@ -1858,7 +1861,7 @@
    "id": "200a7477a24c",
    "is_core": true,
    "last_changed": "2026-11-16T20:31:27+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4490123568": {
      "closed_at": "2026-12-19T07:54:57+00:00",
@@ -1873,7 +1876,7 @@
     },
     "linkedin:4502314831": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4502314831",
      "source": "linkedin",
@@ -2141,7 +2144,7 @@
    "id": "23a8437f5cb1",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4474327785": {
      "first_seen": "2026-10-29T15:23:53+00:00",
@@ -2175,7 +2178,7 @@
     },
     "sg:26000HW1": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "26000HW1",
      "source": "sg",
@@ -2275,7 +2278,7 @@
    "listings": {
     "linkedin:4471748853": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-19T03:28:16+00:00",
      "misses": 0,
      "native_id": "4471748853",
@@ -2307,12 +2310,12 @@
    "id": "2a1c69e977fa",
    "is_core": true,
    "last_changed": "2026-11-16T20:31:27+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4490670141": {
      "first_seen": "2026-11-16T20:31:27+00:00",
      "last_checked": "2026-11-23T21:26:01+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4490670141",
      "source": "linkedin",
@@ -2468,11 +2471,11 @@
    "id": "2c04986b286f",
    "is_core": false,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4503969368": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4503969368",
      "source": "linkedin",
@@ -2502,17 +2505,18 @@
    "first_seen": "2026-11-12T18:57:54+00:00",
    "id": "2c1cb22fd2bb",
    "is_core": true,
-   "last_changed": "2026-11-12T18:57:54+00:00",
+   "last_changed": "2026-12-20T17:46:34+00:00",
    "last_seen": "2026-11-19T03:28:16+00:00",
    "listings": {
     "linkedin:4490330461": {
+     "closed_at": "2026-12-20T17:46:34+00:00",
      "first_seen": "2026-11-12T18:57:54+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-19T03:28:16+00:00",
      "misses": 0,
      "native_id": "4490330461",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/job-description-marketing-compliance-operations-specialist-m-f-x-at-csl-4490330461"
     }
    },
@@ -2521,7 +2525,7 @@
    "primary": "linkedin:4490330461",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Job Description Marketing Compliance & Operations Specialist (m/f/x)"
   },
   "2d0f17491417": {
@@ -2607,11 +2611,11 @@
    "id": "2f0a40e5cf8e",
    "is_core": false,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4501689018": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4501689018",
      "source": "linkedin",
@@ -2679,7 +2683,7 @@
    "id": "304b3bd52ff4",
    "is_core": true,
    "last_changed": "2026-11-23T21:26:01+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4494032207": {
      "first_seen": "2026-11-23T21:26:01+00:00",
@@ -2693,7 +2697,7 @@
     },
     "linkedin:4503220131": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4503220131",
      "source": "linkedin",
@@ -3131,12 +3135,12 @@
    "id": "366f8878fbdc",
    "is_core": false,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4495297816": {
      "first_seen": "2026-11-26T15:17:19+00:00",
      "last_checked": "2026-12-09T20:58:38+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4495297816",
      "source": "linkedin",
@@ -3166,11 +3170,11 @@
    "id": "36be4e9810d2",
    "is_core": false,
    "last_changed": "2026-12-11T20:51:27+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:274766": {
      "first_seen": "2026-12-11T20:51:27+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "274766",
      "source": "hipo",
@@ -3919,11 +3923,11 @@
    "id": "445d2adf9578",
    "is_core": false,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4503982318": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4503982318",
      "source": "linkedin",
@@ -4043,7 +4047,7 @@
    "id": "475d899948f1",
    "is_core": true,
    "last_changed": "2026-11-16T20:31:27+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4478897728": {
      "closed_at": "2026-11-14T17:07:39+00:00",
@@ -4069,7 +4073,7 @@
     },
     "linkedin:4502939182": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4502939182",
      "source": "linkedin",
@@ -4228,12 +4232,12 @@
    "id": "4b866a9beb74",
    "is_core": true,
    "last_changed": "2026-11-03T21:01:58+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4484693792": {
      "first_seen": "2026-11-03T21:01:58+00:00",
      "last_checked": "2026-12-09T20:58:38+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4484693792",
      "source": "linkedin",
@@ -4818,11 +4822,11 @@
    "id": "57e289e50e3e",
    "is_core": true,
    "last_changed": "2026-11-06T17:32:20+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:273765": {
      "first_seen": "2026-11-06T17:32:20+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "273765",
      "source": "hipo",
@@ -4921,11 +4925,11 @@
    "id": "5a0028bd9339",
    "is_core": false,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4503750750": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4503750750",
      "source": "linkedin",
@@ -5040,12 +5044,12 @@
    "id": "5b30a79382b0",
    "is_core": true,
    "last_changed": "2026-11-04T17:16:55+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4486088731": {
      "first_seen": "2026-11-04T17:16:55+00:00",
      "last_checked": "2026-12-09T20:58:38+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4486088731",
      "source": "linkedin",
@@ -5227,11 +5231,11 @@
    "id": "5eaa48ff68bf",
    "is_core": true,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4494200054": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4494200054",
      "source": "linkedin",
@@ -5480,11 +5484,11 @@
    "id": "6230bbe382e7",
    "is_core": true,
    "last_changed": "2026-12-16T01:12:57+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4499992066": {
      "first_seen": "2026-12-16T01:12:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4499992066",
      "source": "linkedin",
@@ -5514,11 +5518,11 @@
    "id": "626f81ae4577",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:272449": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "272449",
      "source": "hipo",
@@ -5601,7 +5605,7 @@
    "listings": {
     "linkedin:4492429290": {
      "first_seen": "2026-11-19T21:35:58+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-26T05:05:25+00:00",
      "misses": 0,
      "native_id": "4492429290",
@@ -5728,11 +5732,11 @@
    "id": "659d0e8cd590",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:270032": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "270032",
      "source": "hipo",
@@ -5878,11 +5882,11 @@
    "id": "68887808a86a",
    "is_core": true,
    "last_changed": "2026-12-16T01:12:57+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4502615032": {
      "first_seen": "2026-12-16T01:12:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4502615032",
      "source": "linkedin",
@@ -5914,11 +5918,11 @@
    "id": "6894c9047642",
    "is_core": false,
    "last_changed": "2026-12-03T13:22:45+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "sg:850": {
      "first_seen": "2026-12-03T13:22:45+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "850",
      "source": "sg",
@@ -6539,11 +6543,11 @@
    "id": "7659c2c69b91",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:272394": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "272394",
      "source": "hipo",
@@ -6574,12 +6578,12 @@
    "id": "76765eb5a25c",
    "is_core": true,
    "last_changed": "2026-11-04T17:16:55+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4487278949": {
      "first_seen": "2026-11-04T17:16:55+00:00",
      "last_checked": "2026-11-23T21:26:01+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4487278949",
      "source": "linkedin",
@@ -6714,12 +6718,12 @@
    "id": "7b02d31e4243",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4431885172": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-12-16T01:12:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4431885172",
      "source": "linkedin",
@@ -6749,13 +6753,13 @@
    "id": "7b12266a9dba",
    "is_core": false,
    "last_changed": "2026-12-11T20:51:27+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:274208": {
      "closed_at": "2026-12-02T10:50:46+00:00",
      "first_seen": "2026-11-19T21:35:58+00:00",
      "last_checked": "2026-12-02T10:50:46+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "274208",
      "source": "hipo",
@@ -6783,11 +6787,11 @@
    "id": "7b8acbb70871",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:272715": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "272715",
      "source": "hipo",
@@ -6940,17 +6944,18 @@
    "first_seen": "2026-10-29T15:23:53+00:00",
    "id": "7efb45774efb",
    "is_core": true,
-   "last_changed": "2026-10-29T15:23:53+00:00",
+   "last_changed": "2026-12-20T17:46:34+00:00",
    "last_seen": "2026-11-19T03:28:16+00:00",
    "listings": {
     "linkedin:4483553692": {
+     "closed_at": "2026-12-20T17:46:34+00:00",
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-19T03:28:16+00:00",
      "misses": 0,
      "native_id": "4483553692",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/regional-compliance-specialist-at-cisco-4483553692"
     }
    },
@@ -6959,7 +6964,7 @@
    "primary": "linkedin:4483553692",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Regional Compliance Specialist"
   },
   "7f10bcb5217b": {
@@ -7139,12 +7144,12 @@
    "id": "817c5d7ab071",
    "is_core": true,
    "last_changed": "2026-11-04T17:16:55+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4486545004": {
      "first_seen": "2026-11-04T22:41:09+00:00",
      "last_checked": "2026-11-26T05:05:25+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4486545004",
      "source": "linkedin",
@@ -7256,7 +7261,7 @@
    "listings": {
     "linkedin:4484539788": {
      "first_seen": "2026-10-30T01:01:03+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-05T12:20:58+00:00",
      "misses": 0,
      "native_id": "4484539788",
@@ -7582,12 +7587,12 @@
    "id": "854ea1458586",
    "is_core": false,
    "last_changed": "2026-11-13T16:23:40+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4480506306": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-26T05:05:25+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4480506306",
      "source": "linkedin",
@@ -7615,11 +7620,11 @@
    "id": "8575a115b67e",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "banks:raiffeisen:3881": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "raiffeisen:3881",
      "source": "banks",
@@ -7697,17 +7702,18 @@
    "first_seen": "2026-11-25T12:57:46+00:00",
    "id": "86c45b05231d",
    "is_core": true,
-   "last_changed": "2026-11-25T12:57:46+00:00",
+   "last_changed": "2026-12-20T17:46:34+00:00",
    "last_seen": "2026-11-26T05:05:25+00:00",
    "listings": {
     "linkedin:3541413801": {
+     "closed_at": "2026-12-20T17:46:34+00:00",
      "first_seen": "2026-11-25T12:57:46+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-26T05:05:25+00:00",
      "misses": 0,
      "native_id": "3541413801",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/anti-money-laundering-specialist-at-dals-games-3541413801"
     }
    },
@@ -7716,7 +7722,7 @@
    "primary": "linkedin:3541413801",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Anti-Money Laundering Specialist"
   },
   "872306d84f49": {
@@ -7808,12 +7814,12 @@
    "id": "8942369cced4",
    "is_core": true,
    "last_changed": "2026-12-09T20:58:38+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:274551": {
      "first_seen": "2026-12-12T11:04:43+00:00",
      "last_checked": "2026-12-16T12:22:48+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "274551",
      "source": "hipo",
@@ -7868,7 +7874,7 @@
    "listings": {
     "linkedin:4489088870": {
      "first_seen": "2026-11-12T11:07:15+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4489088870",
@@ -7877,13 +7883,14 @@
      "url": "https://ro.linkedin.com/jobs/view/compliance-analyst-at-verifone-4489088870"
     },
     "linkedin:4490302736": {
+     "closed_at": "2026-12-20T17:46:34+00:00",
      "first_seen": "2026-11-12T11:07:15+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-19T03:28:16+00:00",
      "misses": 0,
      "native_id": "4490302736",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/compliance-analyst-at-verifone-4490302736"
     }
    },
@@ -7982,7 +7989,7 @@
    "listings": {
     "linkedin:4481472131": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-04T09:13:00+00:00",
      "misses": 0,
      "native_id": "4481472131",
@@ -8137,11 +8144,11 @@
    "id": "8ea893db937e",
    "is_core": false,
    "last_changed": "2026-11-27T18:59:15+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "sg:503": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "503",
      "source": "sg",
@@ -8150,7 +8157,7 @@
     },
     "sg:510": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "510",
      "source": "sg",
@@ -8159,7 +8166,7 @@
     },
     "sg:520": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "520",
      "source": "sg",
@@ -8271,17 +8278,18 @@
    "first_seen": "2026-11-10T23:21:58+00:00",
    "id": "90a4895aafea",
    "is_core": false,
-   "last_changed": "2026-11-10T23:21:58+00:00",
+   "last_changed": "2026-12-20T17:46:34+00:00",
    "last_seen": "2026-11-17T13:25:49+00:00",
    "listings": {
     "linkedin:4489632734": {
+     "closed_at": "2026-12-20T17:46:34+00:00",
      "first_seen": "2026-11-10T23:21:58+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-17T13:25:49+00:00",
      "misses": 0,
      "native_id": "4489632734",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/fraud-analyst-at-allianz-partners-4489632734"
     }
    },
@@ -8290,7 +8298,7 @@
    "primary": "linkedin:4489632734",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Fraud Analyst"
   },
   "92a35c45bf93": {
@@ -8504,17 +8512,18 @@
    "first_seen": "2026-11-25T22:33:32+00:00",
    "id": "944ca7b1d062",
    "is_core": false,
-   "last_changed": "2026-11-25T22:33:32+00:00",
+   "last_changed": "2026-12-20T17:46:34+00:00",
    "last_seen": "2026-11-26T05:05:25+00:00",
    "listings": {
     "linkedin:4491909933": {
+     "closed_at": "2026-12-20T17:46:34+00:00",
      "first_seen": "2026-11-25T22:33:32+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-26T05:05:25+00:00",
      "misses": 0,
      "native_id": "4491909933",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/sox-compliance-financial-internal-audit-with-german-italian-at-genpact-4491909933"
     }
    },
@@ -8523,7 +8532,7 @@
    "primary": "linkedin:4491909933",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "SOX Compliance - Financial Internal Audit with German/Italian"
   },
   "94510c00ff9c": {
@@ -8896,12 +8905,12 @@
    "id": "98db5609c5d3",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4468161298": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-23T21:26:01+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4468161298",
      "source": "linkedin",
@@ -8970,11 +8979,11 @@
    "id": "995bc545c42b",
    "is_core": true,
    "last_changed": "2026-11-25T22:33:32+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "sg:399": {
      "first_seen": "2026-11-25T22:33:32+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "399",
      "source": "sg",
@@ -8983,7 +8992,7 @@
     },
     "sg:836": {
      "first_seen": "2026-12-02T10:50:46+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "836",
      "source": "sg",
@@ -9086,11 +9095,11 @@
    "id": "9b128f6551e5",
    "is_core": true,
    "last_changed": "2026-12-16T01:12:57+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4502668311": {
      "first_seen": "2026-12-16T01:12:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4502668311",
      "source": "linkedin",
@@ -9319,12 +9328,12 @@
    "id": "a28fb1dc9224",
    "is_core": false,
    "last_changed": "2026-11-04T17:16:55+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4486368960": {
      "first_seen": "2026-11-04T17:16:55+00:00",
      "last_checked": "2026-12-09T20:58:38+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4486368960",
      "source": "linkedin",
@@ -9638,11 +9647,11 @@
    "id": "ad455b50c031",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:272945": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "272945",
      "source": "hipo",
@@ -9674,7 +9683,7 @@
    "listings": {
     "linkedin:4479419909": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4479419909",
@@ -10003,12 +10012,12 @@
    "id": "b6501944296c",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4466192009": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-23T21:26:01+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4466192009",
      "source": "linkedin",
@@ -10189,12 +10198,12 @@
    "id": "b8f593cd46df",
    "is_core": true,
    "last_changed": "2026-11-08T19:42:59+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4396378842": {
      "first_seen": "2026-11-08T19:42:59+00:00",
      "last_checked": "2026-11-25T22:33:32+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4396378842",
      "source": "linkedin",
@@ -10394,13 +10403,13 @@
    "id": "bc1193d0c473",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:272925": {
      "closed_at": "2026-11-08T07:22:26+00:00",
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-08T07:22:26+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "272925",
      "source": "hipo",
@@ -10656,21 +10665,22 @@
    "id": "bfd0c8d8c823",
    "is_core": false,
    "last_changed": "2026-11-19T21:35:58+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4491385632": {
+     "closed_at": "2026-12-20T17:46:34+00:00",
      "first_seen": "2026-11-19T21:35:58+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-26T05:05:25+00:00",
      "misses": 0,
      "native_id": "4491385632",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/freelance-social-compliance-auditor-slcp-verifier-at-leadership-sustainability-4491385632"
     },
     "linkedin:4504329591": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4504329591",
      "source": "linkedin",
@@ -10770,11 +10780,11 @@
    "id": "c295d6839d67",
    "is_core": true,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4502933113": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4502933113",
      "source": "linkedin",
@@ -10922,11 +10932,11 @@
    "id": "c66d1785f9be",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:272705": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "272705",
      "source": "hipo",
@@ -10935,7 +10945,7 @@
     },
     "linkedin:4469777681": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-14T17:07:39+00:00",
      "misses": 0,
      "native_id": "4469777681",
@@ -11452,12 +11462,12 @@
    "id": "cdc9c595739a",
    "is_core": false,
    "last_changed": "2026-11-16T20:31:27+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4490657293": {
      "first_seen": "2026-11-16T20:31:27+00:00",
      "last_checked": "2026-11-23T21:26:01+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4490657293",
      "source": "linkedin",
@@ -11583,7 +11593,7 @@
    "listings": {
     "linkedin:4484454491": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-26T05:05:25+00:00",
      "misses": 0,
      "native_id": "4484454491",
@@ -11683,11 +11693,11 @@
    "id": "d267925e338c",
    "is_core": true,
    "last_changed": "2026-12-16T01:12:57+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4500706667": {
      "first_seen": "2026-12-16T01:12:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4500706667",
      "source": "linkedin",
@@ -12046,12 +12056,12 @@
    "id": "d7ec017db871",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4483137601": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-12-19T14:10:53+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4483137601",
      "source": "linkedin",
@@ -12301,17 +12311,18 @@
    "first_seen": "2026-10-29T15:23:53+00:00",
    "id": "da4718e47a1a",
    "is_core": false,
-   "last_changed": "2026-10-29T15:23:53+00:00",
+   "last_changed": "2026-12-20T17:46:34+00:00",
    "last_seen": "2026-11-13T07:58:08+00:00",
    "listings": {
     "linkedin:4461304851": {
+     "closed_at": "2026-12-20T17:46:34+00:00",
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-13T07:58:08+00:00",
      "misses": 0,
      "native_id": "4461304851",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/cybersecurity-compliance-advisor-at-lenovo-4461304851"
     }
    },
@@ -12320,7 +12331,7 @@
    "primary": "linkedin:4461304851",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Cybersecurity Compliance Advisor"
   },
   "db70288b9656": {
@@ -12334,17 +12345,18 @@
    "first_seen": "2026-10-29T15:23:53+00:00",
    "id": "db70288b9656",
    "is_core": false,
-   "last_changed": "2026-10-29T15:23:53+00:00",
+   "last_changed": "2026-12-20T17:46:34+00:00",
    "last_seen": "2026-11-01T07:33:12+00:00",
    "listings": {
     "linkedin:4482298315": {
+     "closed_at": "2026-12-20T17:46:34+00:00",
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-11-26T05:05:25+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-01T07:33:12+00:00",
      "misses": 0,
      "native_id": "4482298315",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/compliance-engineer-at-urbio-4482298315"
     }
    },
@@ -12353,7 +12365,7 @@
    "primary": "linkedin:4482298315",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Compliance Engineer"
   },
   "dbca63257e1c": {
@@ -12437,7 +12449,7 @@
    "id": "dc031993ce11",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:273119": {
      "closed_at": "2026-11-11T06:18:30+00:00",
@@ -12452,7 +12464,7 @@
     },
     "hipo:273991": {
      "first_seen": "2026-11-17T03:55:32+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "273991",
      "source": "hipo",
@@ -12546,7 +12558,7 @@
    "listings": {
     "linkedin:4471999949": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-19T03:28:16+00:00",
      "misses": 0,
      "native_id": "4471999949",
@@ -12629,7 +12641,7 @@
    "listings": {
     "linkedin:4482933972": {
      "first_seen": "2026-10-29T15:58:29+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-01T07:33:12+00:00",
      "misses": 0,
      "native_id": "4482933972",
@@ -12660,11 +12672,11 @@
    "id": "df00e5b4c6f7",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:272399": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "272399",
      "source": "hipo",
@@ -12731,11 +12743,11 @@
    "id": "df6c6008aaa6",
    "is_core": true,
    "last_changed": "2026-12-16T01:12:57+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4501721233": {
      "first_seen": "2026-12-16T01:12:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4501721233",
      "source": "linkedin",
@@ -12766,12 +12778,12 @@
    "id": "df8329a15656",
    "is_core": true,
    "last_changed": "2026-10-29T15:58:29+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4479153379": {
      "first_seen": "2026-11-06T17:32:20+00:00",
      "last_checked": "2026-11-26T15:17:19+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4479153379",
      "source": "linkedin",
@@ -13065,13 +13077,14 @@
      "url": "https://ro.linkedin.com/jobs/view/senior-product-marketing-management-fraud-at-worldline-4482745131"
     },
     "linkedin:4483735022": {
+     "closed_at": "2026-12-20T17:46:34+00:00",
      "first_seen": "2026-10-29T15:58:29+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-01T07:33:12+00:00",
      "misses": 0,
      "native_id": "4483735022",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/senior-product-marketing-management-fraud-at-hipo-ro-4483735022"
     }
    },
@@ -13133,17 +13146,18 @@
    "first_seen": "2026-11-10T17:52:44+00:00",
    "id": "e7dc33440868",
    "is_core": true,
-   "last_changed": "2026-11-10T17:52:44+00:00",
+   "last_changed": "2026-12-20T17:46:34+00:00",
    "last_seen": "2026-11-17T13:25:49+00:00",
    "listings": {
     "linkedin:4470275337": {
+     "closed_at": "2026-12-20T17:46:34+00:00",
      "first_seen": "2026-11-10T17:52:44+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-17T13:25:49+00:00",
      "misses": 0,
      "native_id": "4470275337",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/fincrime-analyst-external-dispute-resolutions-spanish-at-revolut-4470275337"
     }
    },
@@ -13152,7 +13166,7 @@
    "primary": "linkedin:4470275337",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "FinCrime Analyst (External Dispute Resolutions) - Spanish"
   },
   "ea6314d0bf12": {
@@ -13386,13 +13400,14 @@
    "last_seen": "2026-12-09T20:58:38+00:00",
    "listings": {
     "linkedin:4480240885": {
+     "closed_at": "2026-12-20T17:46:34+00:00",
      "first_seen": "2026-11-10T09:50:42+00:00",
-     "last_checked": "2026-11-26T05:05:25+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-17T03:55:32+00:00",
      "misses": 0,
      "native_id": "4480240885",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/senior-regulatory-affairs-associate-safety-labelling-home-or-office-based-at-parexel-4480240885"
     },
     "linkedin:4498611466": {
@@ -13469,7 +13484,7 @@
    "listings": {
     "linkedin:4476075630": {
      "first_seen": "2026-11-04T17:16:55+00:00",
-     "last_checked": "2026-11-26T15:17:19+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-05T03:31:20+00:00",
      "misses": 0,
      "native_id": "4476075630",
@@ -13536,17 +13551,18 @@
    "first_seen": "2026-10-29T15:23:53+00:00",
    "id": "f1c233f441e1",
    "is_core": true,
-   "last_changed": "2026-10-29T15:23:53+00:00",
+   "last_changed": "2026-12-20T17:46:34+00:00",
    "last_seen": "2026-11-04T09:13:00+00:00",
    "listings": {
     "linkedin:4483880095": {
+     "closed_at": "2026-12-20T17:46:34+00:00",
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-11-26T05:05:25+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-04T09:13:00+00:00",
      "misses": 0,
      "native_id": "4483880095",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/financial-crime-compliance-manager-aml-ctf-at-revolut-4483880095"
     }
    },
@@ -13555,7 +13571,7 @@
    "primary": "linkedin:4483880095",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Financial Crime Compliance Manager (AML/CTF)"
   },
   "f22ea08e0c52": {
@@ -13592,6 +13608,41 @@
    "remote_ro": true,
    "status": "active",
    "title": "Compliance Engineer"
+  },
+  "f275630ba48b": {
+   "category": "Adjacent",
+   "city": "Romania",
+   "company": "Jobgether",
+   "content_hash": "7f05a8a5c077bd7f",
+   "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Compliance Case Management and Quality Control Virtual Assistant based in Romania.\n\nWe are seeking a detail-oriented and proactive Virtual Assistant to support compliance case management and quality control operations for a property management-focused business. In this part-time remote role, you will oversee housing-code compliance cases from initial intake through documentation, submission, and final approval. You will verify case information, manage work orders, review repair evidence, and ensure all required documentation meets established standards. Working within structured procedures and using multiple digital platforms, you will help maintain accurate records and ensure compliance deadlines are consistently met. You will also identify documentation gaps, escalate potential issues, and coordinate with internal teams to support efficient case resolution. This opportunity is ideal for an organized professional who enjoys process-driven work and takes ownership of accuracy and operational quality.\n\nAccountabilities\n\nThe Compliance Case Management and Quality Control Virtual Assistant will manage administrative and operational compliance workflows, ensuring that each case is accurately documented, properly supported, and successfully processed through final closure. Key responsibilities include:\n\n• Review incoming housing-code violation notices and verify all relevant case information, including property addresses, unit numbers, notice references, cited violations, and deadlines. \n• Create, verify, and maintain work orders for individual violations while checking existing records to prevent duplicate entries. \n• Maintain accurate and up-to-date case information across designated business platforms and internal systems. \n• Prioritize cases according to repair deadlines, urgency, and operational requirements. \n• Review completed work orders and supporting documentation to ensure that all required repairs have been properly addressed. \n• Examine photographs, completion notes, and other evidence to confirm that they clearly demonstrate the required corrective actions. \n• Verify that supporting evidence is correctly associated with the corresponding violation and property. \n• Identify missing, unclear, incomplete, or insufficient documentation before submission. \n• Request additional evidence or corrections when documentation does not meet established requirements. \n• Escalate questionable information or potential compliance issues rather than making unsupported assumptions. \n• Assemble proof-of-repair documentation packages using established templates and submission procedures. \n• Submit completed documentation through relevant government and regulatory portals, selecting the appropriate submission or re-inspection options. \n• Record all submission activities accurately and monitor cases until final acceptance by the relevant agency. \n• Maintain clear records of outstanding requirements, upcoming deadlines, case progress, and necessary follow-up actions. \n• Communicate with internal team members and relevant client contacts through email and Slack to coordinate case updates and resolve operational issues. \n• Follow established Standard Operating Procedures (SOPs), maintain organized written notes, and prepare clear captions and escalation summaries. \n• Support additional compliance-processing and business administration activities as assigned. \n\nRequirements\n\nThe ideal candidate will have experience in operations, case management, quality control, or another process-driven environment, with excellent document verification skills and a strong commitment to accuracy. Candidates should demonstrate:\n\n• Previous experience in operations, case management, quality control, claims processing, compliance, or a similar administrative or operational function. \n• Strong document review and data verification abilities, with excellent attention to detail. \n• Excellent written English communication skills and the ability to prepare clear, accurate, and professional documentation. \n• Strong process discipline and the ability to follow established procedures consistently. \n• Experience managing deadlines, prioritizing multiple cases, and working toward measurable performance indicators (KPIs) is strongly preferred. \n• Ability to learn and navigate multiple web-based business platforms and digital systems. \n• Strong organizational skills and the ability to manage repetitive daily workflows without compromising accuracy. \n• Ability to review photographs and supporting documentation to determine whether evidence is complete and sufficient. \n• A proactive approach to identifying inconsistencies, escalating concerns, and resolving documentation gaps. \n• Ability to work independently, manage responsibilities without constant supervision, and remain accountable for assigned deliverables. \n• Experience in customer service or client communication is an advantage. \n• Familiarity with spreadsheets and basic image-handling tools is preferred. \n• Previous exposure to property management, facilities management, maintenance coordination, real estate operations, insurance claims, or regulatory compliance is an advantage but not mandatory. \n\nRequired Software And Technical Knowledge\n\n• Slack for internal communication and coordination. \n• Google Workspace for document management, collaboration, and productivity. \n• Microsoft Office / Microsoft 365 for spreadsheets, documentation, and administrative tasks. \n• Familiarity with web-based business platforms and online workflow management systems. \n• Ability to navigate government and compliance portals for case submissions and tracking. \n• Willingness to learn proprietary client systems, with training provided where necessary. \n\nWork Schedule And Engagement Requirements\n\n• Part-time commitment of approximately 20 hours per week, with the possibility of additional hours based on performance and business needs. \n• Scheduled working days are Monday through Friday, unless otherwise mutually agreed in writing. \n• Available working schedules are either 10:00 AM–2:00 PM ET or 2:00 PM–6:00 PM ET. \n• Working hours may be coordinated according to client requirements, time-zone compatibility, and contractor availability. \n• The engagement is structured under a Master Services Agreement and a Statement of Work. \n• This is an independent contractor opportunity and does not constitute an employment relationship. \n\nBenefits\n\n• Competitive Compensation: Receive competitive rates based on the agreed scope of services and engagement terms. \n• Weekly Payments: Benefit from a regular weekly payment schedule. \n• Professional Training: Access free training and upskilling opportunities to strengthen your professional capabilities. \n• Ongoing Support: Receive continuous guidance and assistance throughout your engagement. \n• Supportive Community: Become part of a vibrant professional community where contractors can connect, collaborate, and support one another. \n• Flexible Remote Work: Work remotely and collaborate with international clients while managing an agreed part-time schedule. \n• Growth Opportunities: Explore additional available roles and opportunities to expand your experience and professional development. \n\nHow Jobgether Works\n\nWe use an AI-powered matching process to ensure your application is reviewed quickly, objectively, and fairly against the role's core requirements. Our system identifies the top-fitting candidates, and this shortlist is then shared directly with the hiring company. The final decision and next steps (interviews, assessments) are managed by their internal team.\n\nWe appreciate your interest and wish you the best!\n\n Why Apply Through Jobgether?\n\nData Privacy Notice: By submitting your application, you acknowledge that Jobgether will process your personal data to evaluate your candidacy and share relevant information with the hiring employer. This processing is based on legitimate interest and pre-contractual measures under applicable data protection laws (including GDPR). You may exercise your rights (access, rectification, erasure, objection) at any time.\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
+   "extra": {
+    "employment_type": "Full-time",
+    "seniority": "Not Applicable"
+   },
+   "fingerprint": "jobgether|compliance case management and quality control virtual assistant|romania",
+   "first_seen": "2026-12-20T17:46:34+00:00",
+   "id": "f275630ba48b",
+   "is_core": false,
+   "last_changed": "2026-12-20T17:46:34+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
+   "listings": {
+    "linkedin:4501413868": {
+     "first_seen": "2026-12-20T17:46:34+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
+     "misses": 0,
+     "native_id": "4501413868",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/compliance-case-management-and-quality-control-virtual-assistant-at-jobgether-4501413868"
+    }
+   },
+   "location": "Romania",
+   "posted": "2026-12-15",
+   "primary": "linkedin:4501413868",
+   "remote": false,
+   "remote_ro": false,
+   "status": "active",
+   "title": "Compliance Case Management and Quality Control Virtual Assistant"
   },
   "f373013cc079": {
    "category": "Compliance",
@@ -13715,17 +13766,18 @@
    "first_seen": "2026-11-04T17:16:55+00:00",
    "id": "f5a3e5852dd2",
    "is_core": true,
-   "last_changed": "2026-11-04T17:16:55+00:00",
+   "last_changed": "2026-12-20T17:46:34+00:00",
    "last_seen": "2026-12-16T01:12:57+00:00",
    "listings": {
     "linkedin:4486364893": {
+     "closed_at": "2026-12-20T17:46:34+00:00",
      "first_seen": "2026-11-04T17:16:55+00:00",
-     "last_checked": "2026-11-26T05:05:25+00:00",
+     "last_checked": "2026-12-20T17:46:34+00:00",
      "last_seen": "2026-11-11T06:18:30+00:00",
      "misses": 0,
      "native_id": "4486364893",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/senior-digital-product-specialist-aml-txm-compliance-at-unicredit-4486364893"
     },
     "linkedin:4500716163": {
@@ -13745,7 +13797,7 @@
    "primary": "linkedin:4486364893",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Senior Digital Product Specialist_AML TxM_Compliance"
   },
   "f6138a47738e": {
@@ -13762,11 +13814,11 @@
    "id": "f6138a47738e",
    "is_core": true,
    "last_changed": "2026-11-12T18:57:54+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:273924": {
      "first_seen": "2026-11-12T18:57:54+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "273924",
      "source": "hipo",
@@ -13832,11 +13884,11 @@
    "id": "f7c646bc7266",
    "is_core": true,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:274646": {
      "first_seen": "2026-12-08T07:41:59+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "274646",
      "source": "hipo",
@@ -14031,11 +14083,11 @@
    "id": "faba24e96b52",
    "is_core": true,
    "last_changed": "2026-12-03T13:22:45+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:274550": {
      "first_seen": "2026-12-03T13:22:45+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "274550",
      "source": "hipo",
@@ -14198,13 +14250,13 @@
    "id": "fd4b8ea8113a",
    "is_core": true,
    "last_changed": "2026-11-20T20:17:31+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "hipo:269673": {
      "closed_at": "2026-11-08T07:22:26+00:00",
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-08T07:22:26+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "269673",
      "source": "hipo",
@@ -14271,11 +14323,11 @@
    "id": "fd9fa918838a",
    "is_core": true,
    "last_changed": "2026-12-16T01:12:57+00:00",
-   "last_seen": "2026-12-20T12:35:11+00:00",
+   "last_seen": "2026-12-20T17:46:34+00:00",
    "listings": {
     "linkedin:4501251140": {
      "first_seen": "2026-12-16T01:12:57+00:00",
-     "last_seen": "2026-12-20T12:35:11+00:00",
+     "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4501251140",
      "source": "linkedin",
@@ -14331,9 +14383,9 @@
  "meta": {
   "ai_baseline_done": true,
   "baseline_done": true,
-  "last_run": "2026-12-20T12:35:11+00:00",
+  "last_run": "2026-12-20T17:46:34+00:00",
   "pending_alerts": [],
-  "runs": 206
+  "runs": 207
  },
  "sources": {
   "ai_sweep": {
@@ -14344,25 +14396,25 @@
    "last_ok": "2026-12-20T10:59:53+00:00"
   },
   "ats": {
-   "fail_streak": 16,
-   "last_attempt": "2026-12-20T12:35:11+00:00",
+   "fail_streak": 17,
+   "last_attempt": "2026-12-20T17:46:34+00:00",
    "last_count": 447,
    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://jobs.workable.com/api/v1/jobs?query=GDPR&location=Romania'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "last_ok": "2026-12-17T02:23:34+00:00"
   },
   "banks": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-20T12:35:11+00:00",
+   "last_attempt": "2026-12-20T17:46:34+00:00",
    "last_count": 256,
    "last_error": null,
-   "last_ok": "2026-12-20T12:35:11+00:00"
+   "last_ok": "2026-12-20T17:46:34+00:00"
   },
   "hipo": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-20T12:35:11+00:00",
+   "last_attempt": "2026-12-20T17:46:34+00:00",
    "last_count": 377,
    "last_error": null,
-   "last_ok": "2026-12-20T12:35:11+00:00"
+   "last_ok": "2026-12-20T17:46:34+00:00"
   },
   "juridice": {
    "fail_streak": 1,
@@ -14371,30 +14423,30 @@
   },
   "linkedin": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-20T12:35:11+00:00",
-   "last_count": 218,
+   "last_attempt": "2026-12-20T17:46:34+00:00",
+   "last_count": 220,
    "last_error": null,
-   "last_ok": "2026-12-20T12:35:11+00:00"
+   "last_ok": "2026-12-20T17:46:34+00:00"
   },
   "posturi_gov": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-20T12:35:11+00:00",
+   "last_attempt": "2026-12-20T17:46:34+00:00",
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-12-20T12:35:11+00:00"
+   "last_ok": "2026-12-20T17:46:34+00:00"
   },
   "sg": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-20T12:35:11+00:00",
+   "last_attempt": "2026-12-20T17:46:34+00:00",
    "last_count": 86,
    "last_error": null,
-   "last_ok": "2026-12-20T12:35:11+00:00"
+   "last_ok": "2026-12-20T17:46:34+00:00"
   },
   "workday": {
-   "fail_streak": 29,
-   "last_attempt": "2026-12-20T12:35:11+00:00",
+   "fail_streak": 30,
+   "last_attempt": "2026-12-20T17:46:34+00:00",
    "last_count": 939,
-   "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+   "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "last_ok": "2026-12-09T05:45:32+00:00"
   }
  }
