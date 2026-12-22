@@ -573,3 +573,5 @@
 {"ts": "2026-12-21T17:58:20+00:00", "job_id": "9f59e5309b6c", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
 {"ts": "2026-12-21T17:58:20+00:00", "job_id": "faaf8392f6a7", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
 {"ts": "2026-12-21T17:58:20+00:00", "job_id": "fc2c8e650f7e", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-22T07:34:46+00:00", "job_id": "0b700c53b921", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-22T07:34:46+00:00", "job_id": "61bb0bafa3d4", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
