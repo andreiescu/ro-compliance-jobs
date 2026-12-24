@@ -590,3 +590,6 @@
 {"ts": "2026-12-24T10:20:43+00:00", "job_id": "3c12e6c27c58", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
 {"ts": "2026-12-24T10:20:43+00:00", "job_id": "7b12266a9dba", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
 {"ts": "2026-12-24T10:20:43+00:00", "job_id": "94ba7ae3690e", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-24T17:47:38+00:00", "job_id": "3625a2e7992a", "type": "UPDATED", "diff": {"title": ["Head of Product (Fraud)", "Lead Product Owner (Fraud)"]}, "notified": false, "silent": false}
+{"ts": "2026-12-24T17:47:38+00:00", "job_id": "011696fdc193", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
+{"ts": "2026-12-24T17:47:38+00:00", "job_id": "d2e3c577df5b", "type": "DEACTIVATED", "diff": {}, "notified": false, "silent": false}
