@@ -133,7 +133,7 @@
    "id": "02fd265958f7",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "hipo:272759": {
      "first_seen": "2026-10-29T15:23:53+00:00",
@@ -177,7 +177,7 @@
     },
     "linkedin:4502076670": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4502076670",
      "source": "linkedin",
@@ -424,11 +424,11 @@
    "id": "06ce4f088432",
    "is_core": true,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4503995661": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4503995661",
      "source": "linkedin",
@@ -837,7 +837,7 @@
    "listings": {
     "linkedin:4486521985": {
      "first_seen": "2026-11-05T20:41:51+00:00",
-     "last_checked": "2026-12-24T02:38:58+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-11T21:59:04+00:00",
      "misses": 0,
      "native_id": "4486521985",
@@ -961,12 +961,12 @@
    "id": "1273b4fe0de9",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "banks:unicredit:117156": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-12-13T17:39:12+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "unicredit:117156",
      "source": "banks",
@@ -1161,11 +1161,11 @@
    "id": "161205eb2793",
    "is_core": false,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4502929386": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4502929386",
      "source": "linkedin",
@@ -1528,7 +1528,7 @@
    "listings": {
     "linkedin:4494344225": {
      "first_seen": "2026-11-25T12:57:46+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4494344225",
@@ -1598,7 +1598,7 @@
    "listings": {
     "linkedin:4455798557": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-12-16T01:12:57+00:00",
      "misses": 0,
      "native_id": "4455798557",
@@ -1650,12 +1650,12 @@
    "id": "1dfdf6b92f93",
    "is_core": false,
    "last_changed": "2026-11-23T21:26:01+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4493615632": {
      "first_seen": "2026-11-23T21:26:01+00:00",
      "last_checked": "2026-12-09T20:58:38+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4493615632",
      "source": "linkedin",
@@ -2158,7 +2158,7 @@
    "id": "23a8437f5cb1",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4474327785": {
      "first_seen": "2026-10-29T15:23:53+00:00",
@@ -2171,13 +2171,14 @@
      "url": "https://ro.linkedin.com/jobs/view/compliance-level-2-controller-at-societe-generale-global-solution-centre-romania-4474327785"
     },
     "linkedin:4494124604": {
+     "closed_at": "2026-12-24T22:57:21+00:00",
      "first_seen": "2026-11-25T12:57:46+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4494124604",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/compliance-level-2-controller-at-societe-generale-global-solution-centre-romania-4494124604"
     },
     "linkedin:4498568215": {
@@ -2192,7 +2193,7 @@
     },
     "sg:26000HW1": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "26000HW1",
      "source": "sg",
@@ -2292,7 +2293,7 @@
    "listings": {
     "linkedin:4471748853": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-19T03:28:16+00:00",
      "misses": 0,
      "native_id": "4471748853",
@@ -2324,12 +2325,12 @@
    "id": "2a1c69e977fa",
    "is_core": true,
    "last_changed": "2026-11-16T20:31:27+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4490670141": {
      "first_seen": "2026-11-16T20:31:27+00:00",
      "last_checked": "2026-12-21T17:58:20+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4490670141",
      "source": "linkedin",
@@ -2485,11 +2486,11 @@
    "id": "2c04986b286f",
    "is_core": false,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4503969368": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4503969368",
      "source": "linkedin",
@@ -2713,7 +2714,7 @@
     },
     "linkedin:4503220131": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-12-23T09:58:29+00:00",
      "misses": 0,
      "native_id": "4503220131",
@@ -3044,12 +3045,12 @@
    "id": "3625a2e7992a",
    "is_core": false,
    "last_changed": "2026-12-24T17:47:38+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4296087214": {
      "first_seen": "2026-11-11T14:29:48+00:00",
      "last_checked": "2026-12-24T10:20:43+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4296087214",
      "source": "linkedin",
@@ -3152,12 +3153,12 @@
    "id": "366f8878fbdc",
    "is_core": false,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4495297816": {
      "first_seen": "2026-11-26T15:17:19+00:00",
      "last_checked": "2026-12-09T20:58:38+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4495297816",
      "source": "linkedin",
@@ -3222,12 +3223,12 @@
    "id": "37072b9da9f3",
    "is_core": true,
    "last_changed": "2026-12-09T20:58:38+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4497143001": {
      "first_seen": "2026-12-09T20:58:38+00:00",
      "last_checked": "2026-12-24T02:38:58+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4497143001",
      "source": "linkedin",
@@ -3453,12 +3454,12 @@
    "id": "39f8d5bcac8c",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4462307528": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-12-19T14:10:53+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4462307528",
      "source": "linkedin",
@@ -3539,7 +3540,7 @@
    "listings": {
     "linkedin:4494673537": {
      "first_seen": "2026-11-25T22:33:32+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4494673537",
@@ -3846,7 +3847,7 @@
    "first_seen": "2026-10-29T15:23:53+00:00",
    "id": "436369c3a82d",
    "is_core": true,
-   "last_changed": "2026-10-29T15:23:53+00:00",
+   "last_changed": "2026-12-24T22:57:21+00:00",
    "last_seen": "2026-11-26T15:17:19+00:00",
    "listings": {
     "linkedin:4482028407": {
@@ -3861,13 +3862,14 @@
      "url": "https://ro.linkedin.com/jobs/view/legal-advisor-data-regulatory-at-ramboll-4482028407"
     },
     "linkedin:4494429496": {
+     "closed_at": "2026-12-24T22:57:21+00:00",
      "first_seen": "2026-11-25T12:57:46+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4494429496",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/legal-advisor-data-regulatory-at-ramboll-4494429496"
     }
    },
@@ -3876,7 +3878,7 @@
    "primary": "linkedin:4482028407",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Legal Advisor - Data Regulatory"
   },
   "443c33f0dddc": {
@@ -3941,11 +3943,11 @@
    "id": "445d2adf9578",
    "is_core": false,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4503982318": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4503982318",
      "source": "linkedin",
@@ -3976,11 +3978,11 @@
    "id": "44d810fc9b3f",
    "is_core": true,
    "last_changed": "2026-12-22T15:54:42+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4504466066": {
      "first_seen": "2026-12-22T15:54:42+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4504466066",
      "source": "linkedin",
@@ -4012,11 +4014,11 @@
    "id": "44e414344966",
    "is_core": true,
    "last_changed": "2026-12-22T15:54:42+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "sg:26000LMA": {
      "first_seen": "2026-12-22T15:54:42+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "26000LMA",
      "source": "sg",
@@ -4052,7 +4054,7 @@
    "listings": {
     "linkedin:4446466803": {
      "first_seen": "2026-10-29T15:58:29+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-10-31T12:28:57+00:00",
      "misses": 0,
      "native_id": "4446466803",
@@ -4136,7 +4138,7 @@
    "id": "475d899948f1",
    "is_core": true,
    "last_changed": "2026-11-16T20:31:27+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4478897728": {
      "closed_at": "2026-11-14T17:07:39+00:00",
@@ -4162,7 +4164,7 @@
     },
     "linkedin:4502939182": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4502939182",
      "source": "linkedin",
@@ -4325,7 +4327,7 @@
    "listings": {
     "linkedin:4484693792": {
      "first_seen": "2026-11-03T21:01:58+00:00",
-     "last_checked": "2026-12-09T20:58:38+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-12-24T17:47:38+00:00",
      "misses": 0,
      "native_id": "4484693792",
@@ -4397,7 +4399,7 @@
    "listings": {
     "linkedin:4466229386": {
      "first_seen": "2026-10-30T19:23:52+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-12-20T12:35:11+00:00",
      "misses": 0,
      "native_id": "4466229386",
@@ -4429,13 +4431,14 @@
    "last_seen": "2026-12-09T05:45:32+00:00",
    "listings": {
     "linkedin:4483806826": {
+     "closed_at": "2026-12-24T22:57:21+00:00",
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-12-23T09:58:29+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-03T21:01:58+00:00",
      "misses": 0,
      "native_id": "4483806826",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/onboarding-customer-due-diligence-team-leader-with-german-at-accenture-romania-4483806826"
     },
     "workday:accenture:14842769": {
@@ -4522,12 +4525,12 @@
    "id": "4e701999b555",
    "is_core": false,
    "last_changed": "2026-11-25T12:57:46+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4493012865": {
      "first_seen": "2026-11-25T12:57:46+00:00",
      "last_checked": "2026-12-21T17:58:20+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4493012865",
      "source": "linkedin",
@@ -4606,7 +4609,7 @@
    "listings": {
     "linkedin:4493810111": {
      "first_seen": "2026-11-26T15:17:19+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4493810111",
@@ -4689,7 +4692,7 @@
     },
     "linkedin:4483441760": {
      "first_seen": "2026-10-30T14:09:44+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4483441760",
@@ -5320,11 +5323,11 @@
    "id": "5eaa48ff68bf",
    "is_core": true,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4494200054": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4494200054",
      "source": "linkedin",
@@ -5472,7 +5475,7 @@
    "listings": {
     "ai_sweep:9fe2a81abc68": {
      "first_seen": "2026-12-19T10:56:33+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-12-19T10:56:33+00:00",
      "misses": 0,
      "native_id": "9fe2a81abc68",
@@ -5857,8 +5860,8 @@
    "first_seen": "2026-10-29T15:58:29+00:00",
    "id": "668d92f08d16",
    "is_core": false,
-   "last_changed": "2026-11-07T20:55:51+00:00",
-   "last_seen": "2026-11-02T15:52:29+00:00",
+   "last_changed": "2026-12-24T22:57:21+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4475566730": {
      "closed_at": "2026-11-07T20:55:51+00:00",
@@ -5870,6 +5873,15 @@
      "source": "linkedin",
      "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/global-accounting-compliance-systems-accountant-at-sophos-4475566730"
+    },
+    "linkedin:4487339513": {
+     "first_seen": "2026-12-24T22:57:21+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
+     "misses": 0,
+     "native_id": "4487339513",
+     "source": "linkedin",
+     "status": "open",
+     "url": "https://ro.linkedin.com/jobs/view/global-accounting-compliance-systems-accountant-at-sophos-4487339513"
     }
    },
    "location": "Romania",
@@ -5877,7 +5889,7 @@
    "primary": "linkedin:4475566730",
    "remote": false,
    "remote_ro": false,
-   "status": "inactive",
+   "status": "active",
    "title": "Global Accounting Compliance Systems Accountant"
   },
   "66c4410ce2b9": {
@@ -6010,11 +6022,11 @@
    "id": "6894c9047642",
    "is_core": false,
    "last_changed": "2026-12-03T13:22:45+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "sg:850": {
      "first_seen": "2026-12-03T13:22:45+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "850",
      "source": "sg",
@@ -6222,7 +6234,7 @@
    "listings": {
     "linkedin:4485328063": {
      "first_seen": "2026-10-30T14:09:44+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4485328063",
@@ -6636,11 +6648,11 @@
    "id": "761b38309a21",
    "is_core": true,
    "last_changed": "2026-12-23T09:58:29+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4504605859": {
      "first_seen": "2026-12-23T09:58:29+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4504605859",
      "source": "linkedin",
@@ -6845,12 +6857,12 @@
    "id": "7b02d31e4243",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4431885172": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-12-16T01:12:57+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4431885172",
      "source": "linkedin",
@@ -6914,7 +6926,7 @@
    "id": "7b8acbb70871",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "hipo:272715": {
      "first_seen": "2026-10-29T15:23:53+00:00",
@@ -6928,7 +6940,7 @@
     "linkedin:4443147086": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-12-20T12:35:11+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4443147086",
      "source": "linkedin",
@@ -7388,7 +7400,7 @@
    "listings": {
     "linkedin:4484539788": {
      "first_seen": "2026-10-30T01:01:03+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-05T12:20:58+00:00",
      "misses": 0,
      "native_id": "4484539788",
@@ -7417,7 +7429,7 @@
    "id": "8209f37bfb28",
    "is_core": true,
    "last_changed": "2026-11-19T21:35:58+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4492510058": {
      "closed_at": "2026-12-21T17:58:20+00:00",
@@ -7432,7 +7444,7 @@
     },
     "linkedin:4503643290": {
      "first_seen": "2026-12-21T17:58:20+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4503643290",
      "source": "linkedin",
@@ -7726,12 +7738,12 @@
    "id": "854ea1458586",
    "is_core": false,
    "last_changed": "2026-11-13T16:23:40+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4480506306": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-26T05:05:25+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4480506306",
      "source": "linkedin",
@@ -7759,11 +7771,11 @@
    "id": "8575a115b67e",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "banks:raiffeisen:3881": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "raiffeisen:3881",
      "source": "banks",
@@ -8009,12 +8021,12 @@
    "id": "89db4dc60bc2",
    "is_core": true,
    "last_changed": "2026-11-12T11:07:15+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4489088870": {
      "first_seen": "2026-11-12T11:07:15+00:00",
      "last_checked": "2026-12-23T21:59:00+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4489088870",
      "source": "linkedin",
@@ -8127,13 +8139,14 @@
    "last_seen": "2026-12-09T05:45:32+00:00",
    "listings": {
     "linkedin:4481472131": {
+     "closed_at": "2026-12-24T22:57:21+00:00",
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-04T09:13:00+00:00",
      "misses": 0,
      "native_id": "4481472131",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/kyc-norms-and-processes-expert-at-ayvens-4481472131"
     },
     "linkedin:4483728495": {
@@ -8283,11 +8296,11 @@
    "id": "8ea893db937e",
    "is_core": false,
    "last_changed": "2026-11-27T18:59:15+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "sg:503": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "503",
      "source": "sg",
@@ -8296,7 +8309,7 @@
     },
     "sg:510": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "510",
      "source": "sg",
@@ -8305,7 +8318,7 @@
     },
     "sg:520": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "520",
      "source": "sg",
@@ -8936,11 +8949,11 @@
    "id": "96c37e0e4b57",
    "is_core": true,
    "last_changed": "2026-12-23T09:58:29+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4504632041": {
      "first_seen": "2026-12-23T09:58:29+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4504632041",
      "source": "linkedin",
@@ -8971,11 +8984,11 @@
    "id": "973168a7986a",
    "is_core": false,
    "last_changed": "2026-12-23T21:59:00+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4497617161": {
      "first_seen": "2026-12-23T21:59:00+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4497617161",
      "source": "linkedin",
@@ -9115,12 +9128,12 @@
    "id": "98db5609c5d3",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4468161298": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-11-23T21:26:01+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4468161298",
      "source": "linkedin",
@@ -9273,12 +9286,12 @@
    "id": "9b0007a746af",
    "is_core": false,
    "last_changed": "2026-11-10T23:21:58+00:00",
-   "last_seen": "2026-11-17T22:24:40+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4489639879": {
      "first_seen": "2026-11-10T23:21:58+00:00",
      "last_checked": "2026-12-24T17:47:38+00:00",
-     "last_seen": "2026-11-17T22:24:40+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4489639879",
      "source": "linkedin",
@@ -9287,7 +9300,7 @@
     }
    },
    "location": "Satu Mare, Satu Mare, Romania",
-   "posted": "2026-11-10",
+   "posted": "2026-12-24",
    "primary": "linkedin:4489639879",
    "remote": false,
    "remote_ro": false,
@@ -9382,11 +9395,11 @@
    "id": "9f51e7fd8eb3",
    "is_core": false,
    "last_changed": "2026-12-22T15:54:42+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4503182940": {
      "first_seen": "2026-12-22T15:54:42+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4503182940",
      "source": "linkedin",
@@ -9935,7 +9948,7 @@
    "listings": {
     "linkedin:4479419909": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4479419909",
@@ -10056,7 +10069,7 @@
    "listings": {
     "linkedin:4438722532": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-12-19T14:10:53+00:00",
      "misses": 0,
      "native_id": "4438722532",
@@ -10451,12 +10464,12 @@
    "id": "b8f593cd46df",
    "is_core": true,
    "last_changed": "2026-11-08T19:42:59+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4396378842": {
      "first_seen": "2026-11-08T19:42:59+00:00",
      "last_checked": "2026-11-25T22:33:32+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4396378842",
      "source": "linkedin",
@@ -10778,7 +10791,7 @@
    "listings": {
     "linkedin:4469152255": {
      "first_seen": "2026-11-02T15:52:29+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4469152255",
@@ -10886,7 +10899,7 @@
    "listings": {
     "linkedin:4485122374": {
      "first_seen": "2026-10-30T23:47:46+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4485122374",
@@ -10918,7 +10931,7 @@
    "id": "bfd0c8d8c823",
    "is_core": false,
    "last_changed": "2026-11-19T21:35:58+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4491385632": {
      "closed_at": "2026-12-20T17:46:34+00:00",
@@ -10933,7 +10946,7 @@
     },
     "linkedin:4504329591": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4504329591",
      "source": "linkedin",
@@ -11033,11 +11046,11 @@
    "id": "c295d6839d67",
    "is_core": true,
    "last_changed": "2026-12-19T07:54:57+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4502933113": {
      "first_seen": "2026-12-19T07:54:57+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4502933113",
      "source": "linkedin",
@@ -11185,7 +11198,7 @@
    "id": "c66d1785f9be",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "hipo:272705": {
      "first_seen": "2026-10-29T15:23:53+00:00",
@@ -11199,7 +11212,7 @@
     "linkedin:4469777681": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-12-20T17:46:34+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4469777681",
      "source": "linkedin",
@@ -11230,12 +11243,12 @@
    "id": "c7517fb8dfca",
    "is_core": true,
    "last_changed": "2026-11-07T20:55:51+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4470500416": {
      "first_seen": "2026-11-07T20:55:51+00:00",
      "last_checked": "2026-12-19T14:10:53+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4470500416",
      "source": "linkedin",
@@ -11641,17 +11654,18 @@
    "first_seen": "2026-11-25T12:57:46+00:00",
    "id": "cc46c2f54bf3",
    "is_core": true,
-   "last_changed": "2026-11-25T12:57:46+00:00",
+   "last_changed": "2026-12-24T22:57:21+00:00",
    "last_seen": "2026-11-26T15:17:19+00:00",
    "listings": {
     "linkedin:4494139597": {
+     "closed_at": "2026-12-24T22:57:21+00:00",
      "first_seen": "2026-11-25T12:57:46+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-26T15:17:19+00:00",
      "misses": 0,
      "native_id": "4494139597",
      "source": "linkedin",
-     "status": "open",
+     "status": "closed",
      "url": "https://ro.linkedin.com/jobs/view/legal-compliance-corporate-governance-specialist-m-f-d-at-cosco-shipping-europe-4494139597"
     }
    },
@@ -11660,7 +11674,7 @@
    "primary": "linkedin:4494139597",
    "remote": false,
    "remote_ro": false,
-   "status": "active",
+   "status": "inactive",
    "title": "Legal, Compliance & Corporate Governance Specialist (m/f/d)"
   },
   "cd11012a48d7": {
@@ -11715,12 +11729,12 @@
    "id": "cdc9c595739a",
    "is_core": false,
    "last_changed": "2026-11-16T20:31:27+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4490657293": {
      "first_seen": "2026-11-16T20:31:27+00:00",
      "last_checked": "2026-12-21T17:58:20+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4490657293",
      "source": "linkedin",
@@ -11846,7 +11860,7 @@
    "listings": {
     "linkedin:4484454491": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-26T05:05:25+00:00",
      "misses": 0,
      "native_id": "4484454491",
@@ -12311,12 +12325,12 @@
    "id": "d7ec017db871",
    "is_core": false,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4483137601": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-12-19T14:10:53+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4483137601",
      "source": "linkedin",
@@ -12814,7 +12828,7 @@
    "listings": {
     "linkedin:4471999949": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-19T03:28:16+00:00",
      "misses": 0,
      "native_id": "4471999949",
@@ -12897,7 +12911,7 @@
    "listings": {
     "linkedin:4482933972": {
      "first_seen": "2026-10-29T15:58:29+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-01T07:33:12+00:00",
      "misses": 0,
      "native_id": "4482933972",
@@ -12999,11 +13013,11 @@
    "id": "df6c6008aaa6",
    "is_core": true,
    "last_changed": "2026-12-16T01:12:57+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4501721233": {
      "first_seen": "2026-12-16T01:12:57+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4501721233",
      "source": "linkedin",
@@ -13038,7 +13052,7 @@
    "listings": {
     "linkedin:4479153379": {
      "first_seen": "2026-11-06T17:32:20+00:00",
-     "last_checked": "2026-12-23T21:59:00+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-12-20T17:46:34+00:00",
      "misses": 0,
      "native_id": "4479153379",
@@ -13440,11 +13454,11 @@
    "id": "e7ea1141da07",
    "is_core": true,
    "last_changed": "2026-12-22T15:54:42+00:00",
-   "last_seen": "2026-12-24T17:47:38+00:00",
+   "last_seen": "2026-12-24T22:57:21+00:00",
    "listings": {
     "linkedin:4505158985": {
      "first_seen": "2026-12-22T15:54:42+00:00",
-     "last_seen": "2026-12-24T17:47:38+00:00",
+     "last_seen": "2026-12-24T22:57:21+00:00",
      "misses": 0,
      "native_id": "4505158985",
      "source": "linkedin",
@@ -14147,7 +14161,7 @@
    "listings": {
     "linkedin:4470982867": {
      "first_seen": "2026-11-12T03:00:57+00:00",
-     "last_checked": "2026-12-23T09:58:29+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-11-12T11:07:15+00:00",
      "misses": 0,
      "native_id": "4470982867",
@@ -14434,7 +14448,7 @@
    "listings": {
     "linkedin:4465681686": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_checked": "2026-12-23T09:58:29+00:00",
+     "last_checked": "2026-12-24T22:57:21+00:00",
      "last_seen": "2026-12-09T20:58:38+00:00",
      "misses": 0,
      "native_id": "4465681686",
@@ -14680,9 +14694,9 @@
  "meta": {
   "ai_baseline_done": true,
   "baseline_done": true,
-  "last_run": "2026-12-24T17:47:38+00:00",
+  "last_run": "2026-12-24T22:57:21+00:00",
   "pending_alerts": [],
-  "runs": 226
+  "runs": 227
  },
  "sources": {
   "ai_sweep": {
@@ -14693,24 +14707,24 @@
    "last_ok": "2026-12-24T12:42:43+00:00"
   },
   "ats": {
-   "fail_streak": 32,
-   "last_attempt": "2026-12-24T17:47:38+00:00",
+   "fail_streak": 33,
+   "last_attempt": "2026-12-24T22:57:21+00:00",
    "last_count": 447,
    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://jobs.workable.com/api/v1/jobs?query=privacy&location=Romania'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "last_ok": "2026-12-17T02:23:34+00:00"
   },
   "banks": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-24T17:47:38+00:00",
+   "last_attempt": "2026-12-24T22:57:21+00:00",
    "last_count": 255,
    "last_error": null,
-   "last_ok": "2026-12-24T17:47:38+00:00"
+   "last_ok": "2026-12-24T22:57:21+00:00"
   },
   "hipo": {
-   "fail_streak": 0,
-   "last_attempt": "2026-12-24T17:47:38+00:00",
+   "fail_streak": 1,
+   "last_attempt": "2026-12-24T22:57:21+00:00",
    "last_count": 339,
-   "last_error": null,
+   "last_error": "only 0 results (was 339)",
    "last_ok": "2026-12-24T17:47:38+00:00"
   },
   "juridice": {
@@ -14720,30 +14734,30 @@
   },
   "linkedin": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-24T17:47:38+00:00",
-   "last_count": 145,
+   "last_attempt": "2026-12-24T22:57:21+00:00",
+   "last_count": 144,
    "last_error": null,
-   "last_ok": "2026-12-24T17:47:38+00:00"
+   "last_ok": "2026-12-24T22:57:21+00:00"
   },
   "posturi_gov": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-24T17:47:38+00:00",
+   "last_attempt": "2026-12-24T22:57:21+00:00",
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-12-24T17:47:38+00:00"
+   "last_ok": "2026-12-24T22:57:21+00:00"
   },
   "sg": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-24T17:47:38+00:00",
+   "last_attempt": "2026-12-24T22:57:21+00:00",
    "last_count": 85,
    "last_error": null,
-   "last_ok": "2026-12-24T17:47:38+00:00"
+   "last_ok": "2026-12-24T22:57:21+00:00"
   },
   "workday": {
-   "fail_streak": 45,
-   "last_attempt": "2026-12-24T17:47:38+00:00",
+   "fail_streak": 46,
+   "last_attempt": "2026-12-24T22:57:21+00:00",
    "last_count": 939,
-   "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ing.wd3.myworkdayjobs.com/wday/cxs/ing/ICSGBLCOR/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+   "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "last_ok": "2026-12-09T05:45:32+00:00"
   }
  }
