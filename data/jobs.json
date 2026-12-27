@@ -962,12 +962,12 @@
    "id": "1273b4fe0de9",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-27T14:34:01+00:00",
+   "last_seen": "2026-12-27T19:45:52+00:00",
    "listings": {
     "banks:unicredit:117156": {
      "first_seen": "2026-10-29T15:23:53+00:00",
      "last_checked": "2026-12-13T17:39:12+00:00",
-     "last_seen": "2026-12-27T14:34:01+00:00",
+     "last_seen": "2026-12-27T19:45:52+00:00",
      "misses": 0,
      "native_id": "unicredit:117156",
      "source": "banks",
@@ -1725,7 +1725,7 @@
    "listings": {
     "ai_sweep:92f57143e0b9": {
      "first_seen": "2026-11-08T12:04:27+00:00",
-     "last_checked": "2026-12-26T16:23:42+00:00",
+     "last_checked": "2026-12-27T19:45:52+00:00",
      "last_seen": "2026-11-08T12:04:27+00:00",
      "misses": 0,
      "native_id": "92f57143e0b9",
@@ -2160,7 +2160,7 @@
    "id": "23a8437f5cb1",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-27T14:34:01+00:00",
+   "last_seen": "2026-12-27T19:45:52+00:00",
    "listings": {
     "linkedin:4474327785": {
      "first_seen": "2026-10-29T15:23:53+00:00",
@@ -2195,7 +2195,7 @@
     },
     "sg:26000HW1": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-27T14:34:01+00:00",
+     "last_seen": "2026-12-27T19:45:52+00:00",
      "misses": 0,
      "native_id": "26000HW1",
      "source": "sg",
@@ -4063,11 +4063,11 @@
    "id": "44e414344966",
    "is_core": true,
    "last_changed": "2026-12-22T15:54:42+00:00",
-   "last_seen": "2026-12-27T14:34:01+00:00",
+   "last_seen": "2026-12-27T19:45:52+00:00",
    "listings": {
     "sg:26000LMA": {
      "first_seen": "2026-12-22T15:54:42+00:00",
-     "last_seen": "2026-12-27T14:34:01+00:00",
+     "last_seen": "2026-12-27T19:45:52+00:00",
      "misses": 0,
      "native_id": "26000LMA",
      "source": "sg",
@@ -6075,11 +6075,11 @@
    "id": "6894c9047642",
    "is_core": false,
    "last_changed": "2026-12-03T13:22:45+00:00",
-   "last_seen": "2026-12-27T14:34:01+00:00",
+   "last_seen": "2026-12-27T19:45:52+00:00",
    "listings": {
     "sg:850": {
      "first_seen": "2026-12-03T13:22:45+00:00",
-     "last_seen": "2026-12-27T14:34:01+00:00",
+     "last_seen": "2026-12-27T19:45:52+00:00",
      "misses": 0,
      "native_id": "850",
      "source": "sg",
@@ -7861,11 +7861,11 @@
    "id": "8575a115b67e",
    "is_core": true,
    "last_changed": "2026-10-29T15:23:53+00:00",
-   "last_seen": "2026-12-27T14:34:01+00:00",
+   "last_seen": "2026-12-27T19:45:52+00:00",
    "listings": {
     "banks:raiffeisen:3881": {
      "first_seen": "2026-10-29T15:23:53+00:00",
-     "last_seen": "2026-12-27T14:34:01+00:00",
+     "last_seen": "2026-12-27T19:45:52+00:00",
      "misses": 0,
      "native_id": "raiffeisen:3881",
      "source": "banks",
@@ -8386,11 +8386,11 @@
    "id": "8ea893db937e",
    "is_core": false,
    "last_changed": "2026-11-27T18:59:15+00:00",
-   "last_seen": "2026-12-27T14:34:01+00:00",
+   "last_seen": "2026-12-27T19:45:52+00:00",
    "listings": {
     "sg:503": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-27T14:34:01+00:00",
+     "last_seen": "2026-12-27T19:45:52+00:00",
      "misses": 0,
      "native_id": "503",
      "source": "sg",
@@ -8399,7 +8399,7 @@
     },
     "sg:510": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-27T14:34:01+00:00",
+     "last_seen": "2026-12-27T19:45:52+00:00",
      "misses": 0,
      "native_id": "510",
      "source": "sg",
@@ -8408,7 +8408,7 @@
     },
     "sg:520": {
      "first_seen": "2026-11-27T18:59:15+00:00",
-     "last_seen": "2026-12-27T14:34:01+00:00",
+     "last_seen": "2026-12-27T19:45:52+00:00",
      "misses": 0,
      "native_id": "520",
      "source": "sg",
@@ -12787,7 +12787,7 @@
    "listings": {
     "ai_sweep:dc1dd1d38cca": {
      "first_seen": "2026-11-10T13:40:38+00:00",
-     "last_checked": "2026-12-26T16:23:42+00:00",
+     "last_checked": "2026-12-27T19:45:52+00:00",
      "last_seen": "2026-11-10T13:40:38+00:00",
      "misses": 0,
      "native_id": "dc1dd1d38cca",
@@ -14792,9 +14792,9 @@
  "meta": {
   "ai_baseline_done": true,
   "baseline_done": true,
-  "last_run": "2026-12-27T14:34:01+00:00",
+  "last_run": "2026-12-27T19:45:52+00:00",
   "pending_alerts": [],
-  "runs": 241
+  "runs": 242
  },
  "sources": {
   "ai_sweep": {
@@ -14805,24 +14805,24 @@
    "last_ok": "2026-12-27T11:57:48+00:00"
   },
   "ats": {
-   "fail_streak": 44,
-   "last_attempt": "2026-12-27T14:34:01+00:00",
+   "fail_streak": 45,
+   "last_attempt": "2026-12-27T19:45:52+00:00",
    "last_count": 447,
    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://jobs.workable.com/api/v1/jobs?query=privacy&location=Romania'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "last_ok": "2026-12-17T02:23:34+00:00"
   },
   "banks": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-27T14:34:01+00:00",
+   "last_attempt": "2026-12-27T19:45:52+00:00",
    "last_count": 254,
    "last_error": null,
-   "last_ok": "2026-12-27T14:34:01+00:00"
+   "last_ok": "2026-12-27T19:45:52+00:00"
   },
   "hipo": {
-   "fail_streak": 0,
-   "last_attempt": "2026-12-27T14:34:01+00:00",
+   "fail_streak": 1,
+   "last_attempt": "2026-12-27T19:45:52+00:00",
    "last_count": 333,
-   "last_error": null,
+   "last_error": "only 0 results (was 333)",
    "last_ok": "2026-12-27T14:34:01+00:00"
   },
   "juridice": {
@@ -14831,29 +14831,29 @@
    "last_error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://cariere.juridice.ro/wp-json/wp/v2/posts?search=compliance&after=2026-08-15T00%3A00%3A00&per_page=100&page=1&_fields=id%2Cdate%2Clink%2Ctitle%2Ccontent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/"
   },
   "linkedin": {
-   "fail_streak": 2,
-   "last_attempt": "2026-12-27T14:34:01+00:00",
+   "fail_streak": 3,
+   "last_attempt": "2026-12-27T19:45:52+00:00",
    "last_count": 138,
-   "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=compliance&location=Romania&f_TPR=r604800&sortBy=DD&start=20'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+   "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=AML&location=Romania&f_TPR=r604800&sortBy=DD&start=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "last_ok": "2026-12-27T00:48:01+00:00"
   },
   "posturi_gov": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-27T14:34:01+00:00",
+   "last_attempt": "2026-12-27T19:45:52+00:00",
    "last_count": 0,
    "last_error": null,
-   "last_ok": "2026-12-27T14:34:01+00:00"
+   "last_ok": "2026-12-27T19:45:52+00:00"
   },
   "sg": {
    "fail_streak": 0,
-   "last_attempt": "2026-12-27T14:34:01+00:00",
+   "last_attempt": "2026-12-27T19:45:52+00:00",
    "last_count": 82,
    "last_error": null,
-   "last_ok": "2026-12-27T14:34:01+00:00"
+   "last_ok": "2026-12-27T19:45:52+00:00"
   },
   "workday": {
-   "fail_streak": 57,
-   "last_attempt": "2026-12-27T14:34:01+00:00",
+   "fail_streak": 58,
+   "last_attempt": "2026-12-27T19:45:52+00:00",
    "last_count": 939,
    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
    "last_ok": "2026-12-09T05:45:32+00:00"
